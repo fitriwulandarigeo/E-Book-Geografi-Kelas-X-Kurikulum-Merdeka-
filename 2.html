@@ -1,0 +1,1260 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pertemuan 2: Objek dan Aspek Geografi - Geografi Kelas X</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { font-family: 'Segoe UI', Tahoma, sans-serif; line-height: 1.7; color: #2c3e50; background: #f8f9fa; }
+  
+  /* NAVBAR */
+  nav { background: #1a5f7a; padding: 15px 5%; position: sticky; top: 0; z-index: 1000; box-shadow: 0 2px 10px rgba(0,0,0,0.1); }
+  nav ul { display: flex; justify-content: center; gap: 25px; list-style: none; flex-wrap: wrap; }
+  nav a { color: #fff; text-decoration: none; font-weight: 500; transition: 0.3s; }
+  nav a:hover { color: #ffd166; }
+  
+  /* HEADER */
+  .bab-header { background: linear-gradient(135deg, #1a5f7a 0%, #2d8b9e 100%); color: #fff; padding: 60px 5% 50px; text-align: center; }
+  .bab-header .label { display: inline-block; background: #ffd166; color: #1a5f7a; padding: 6px 18px; border-radius: 20px; font-weight: 600; margin-bottom: 15px; font-size: 0.9rem; }
+  .bab-header h1 { font-size: 2.4rem; margin-bottom: 12px; }
+  .bab-header p { font-size: 1.1rem; opacity: 0.95; max-width: 750px; margin: 0 auto 25px; }
+  .nav-btns { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
+  .nav-btn { padding: 10px 22px; border-radius: 25px; text-decoration: none; font-weight: 500; transition: 0.3s; display: inline-block; font-size: 0.95rem; }
+  .nav-btn-outline { border: 2px solid #fff; color: #fff; }
+  .nav-btn-outline:hover { background: #fff; color: #1a5f7a; }
+  .nav-btn-primary { background: #ffd166; color: #1a5f7a; }
+  .nav-btn-primary:hover { background: #ffbf47; }
+  
+  /* CONTENT */
+  .content { max-width: 1000px; margin: 0 auto; padding: 50px 5%; background: #fff; }
+  .content h2 { color: #1a5f7a; font-size: 1.8rem; margin: 35px 0 18px; padding-bottom: 10px; border-bottom: 3px solid #ffd166; }
+  .content h3 { color: #2d8b9e; font-size: 1.35rem; margin: 25px 0 12px; }
+  .content h4 { color: #e76f51; font-size: 1.1rem; margin: 18px 0 10px; }
+  .content p { margin-bottom: 15px; text-align: justify; }
+  .content ul, .content ol { margin: 12px 0 18px 25px; }
+  .content li { margin-bottom: 8px; }
+  
+  /* VIDEO BOX */
+  .video-box { background: #f0f7fa; border-left: 5px solid #1a5f7a; padding: 20px 25px; border-radius: 8px; margin: 25px 0; }
+  .video-box h4 { color: #1a5f7a; margin-bottom: 8px; }
+  .video-box .placeholder { background: #1a5f7a; color: #fff; padding: 60px 20px; text-align: center; border-radius: 8px; margin-top: 10px; }
+  .video-box .placeholder-icon { font-size: 3rem; margin-bottom: 10px; }
+  
+  /* CONCEPT BOX */
+  .concept-box { background: #fff8e1; border-left: 5px solid #ffd166; padding: 20px 25px; border-radius: 8px; margin: 25px 0; }
+  .concept-box h4 { color: #e76f51; margin-bottom: 12px; }
+  .concept-box p { margin-bottom: 10px; }
+  .concept-box strong { color: #1a5f7a; }
+  
+  /* STUDY CASE */
+  .case-box { background: #e8f5e9; border-left: 5px solid #4caf50; padding: 20px 25px; border-radius: 8px; margin: 25px 0; }
+  .case-box h4 { color: #2e7d32; margin-bottom: 10px; }
+  .case-box .label { background: #2e7d32; color: #fff; padding: 3px 10px; border-radius: 12px; font-size: 0.8rem; margin-right: 8px; }
+  
+  /* REFLECTION */
+  .reflection-box { background: #f3e5f5; border-left: 5px solid #9c27b0; padding: 20px 25px; border-radius: 8px; margin: 25px 0; }
+  .reflection-box h4 { color: #7b1fa2; margin-bottom: 10px; }
+  
+  /* QURAN BOX */
+  .quran-box { background: #e0f2f1; border-left: 5px solid #00897b; padding: 22px 25px; border-radius: 8px; margin: 25px 0; }
+  .quran-box h4 { color: #00695c; margin-bottom: 12px; }
+  .quran-box .arabic { font-family: 'Traditional Arabic', 'Scheherazade', serif; font-size: 1.6rem; text-align: right; direction: rtl; color: #1a5f7a; padding: 12px; background: #fff; border-radius: 6px; margin: 12px 0; line-height: 2; }
+  .quran-box .translation { font-style: italic; color: #555; padding: 10px; background: #fff; border-radius: 6px; margin-bottom: 10px; }
+  .quran-box .source { font-weight: 600; color: #00695c; }
+  
+  /* HADITH BOX */
+  .hadith-box { background: #fff3e0; border-left: 5px solid #ff9800; padding: 22px 25px; border-radius: 8px; margin: 25px 0; }
+  .hadith-box h4 { color: #e65100; margin-bottom: 12px; }
+  .hadith-box .arabic { font-family: 'Traditional Arabic', 'Scheherazade', serif; font-size: 1.5rem; text-align: right; direction: rtl; color: #1a5f7a; padding: 12px; background: #fff; border-radius: 6px; margin: 12px 0; line-height: 2; }
+  .hadith-box .translation { font-style: italic; color: #555; padding: 10px; background: #fff; border-radius: 6px; margin-bottom: 10px; }
+  .hadith-box .source { font-weight: 600; color: #e65100; }
+  
+  /* TIPS BOX */
+  .tips-box { background: #e3f2fd; border-left: 5px solid #2196f3; padding: 20px 25px; border-radius: 8px; margin: 25px 0; }
+  .tips-box h4 { color: #1565c0; margin-bottom: 10px; }
+  
+  /* WARNING BOX */
+  .warning-box { background: #ffebee; border-left: 5px solid #f44336; padding: 20px 25px; border-radius: 8px; margin: 25px 0; }
+  .warning-box h4 { color: #c62828; margin-bottom: 10px; }
+  
+  /* TABLE */
+  table { width: 100%; border-collapse: collapse; margin: 20px 0; background: #fff; border-radius: 8px; overflow: hidden; box-shadow: 0 2px 8px rgba(0,0,0,0.08); }
+  th { background: #1a5f7a; color: #fff; padding: 12px 15px; text-align: left; font-weight: 600; }
+  td { padding: 12px 15px; border-bottom: 1px solid #eee; }
+  tr:nth-child(even) td { background: #f8f9fa; }
+  tr:hover td { background: #e0f2f1; }
+  
+  /* REFERENCES */
+  .references { background: #f8f9fa; padding: 25px; border-radius: 8px; margin: 25px 0; }
+  .references ol { margin-left: 25px; }
+  .references li { margin-bottom: 10px; color: #555; }
+  
+  /* NAVIGATION BOTTOM */
+  .nav-bottom { display: flex; justify-content: space-between; align-items: center; padding: 25px 0; border-top: 2px solid #eee; margin-top: 40px; flex-wrap: wrap; gap: 12px; }
+  .nav-bottom a { color: #1a5f7a; text-decoration: none; font-weight: 500; }
+  .nav-bottom a:hover { color: #ffd166; }
+  
+  /* QUIZ SECTION */
+  .quiz-section { background: #fff; border-top: 5px solid #1a5f7a; padding: 50px 5%; max-width: 1000px; margin: 0 auto; }
+  .quiz-header { background: linear-gradient(135deg, #1a5f7a 0%, #2d8b9e 100%); color: #fff; padding: 30px; border-radius: 12px; text-align: center; margin-bottom: 30px; }
+  .quiz-header h2 { color: #fff; border: none; margin: 0 0 10px; }
+  .quiz-header p { opacity: 0.95; }
+  
+  .quiz-form { background: #f8f9fa; padding: 30px; border-radius: 12px; }
+  .quiz-form h3 { color: #1a5f7a; margin: 25px 0 15px; padding-bottom: 8px; border-bottom: 2px solid #ffd166; }
+  .quiz-form h3:first-child { margin-top: 0; }
+  
+  .form-group { margin-bottom: 18px; }
+  .form-group label { display: block; font-weight: 600; margin-bottom: 6px; color: #2c3e50; }
+  .form-group label .req { color: #e76f51; }
+  .form-group input, .form-group select, .form-group textarea { width: 100%; padding: 10px 14px; border: 1px solid #ddd; border-radius: 6px; font-size: 1rem; font-family: inherit; }
+  .form-group input:focus, .form-group select:focus, .form-group textarea:focus { outline: none; border-color: #1a5f7a; }
+  .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 15px; }
+  
+  .question { background: #fff; padding: 20px; border-radius: 8px; margin-bottom: 15px; box-shadow: 0 2px 5px rgba(0,0,0,0.05); }
+  .question p { font-weight: 600; margin-bottom: 12px; color: #1a5f7a; }
+  .question label { display: block; padding: 8px 12px; margin-bottom: 6px; cursor: pointer; border-radius: 4px; transition: 0.2s; }
+  .question label:hover { background: #e0f2f1; }
+  .question input[type="radio"] { margin-right: 8px; }
+  .question textarea { width: 100%; min-height: 100px; padding: 10px; border: 1px solid #ddd; border-radius: 6px; font-family: inherit; resize: vertical; }
+  
+  .btn-group { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 25px; }
+  .btn { padding: 12px 24px; border: none; border-radius: 25px; font-weight: 600; cursor: pointer; transition: 0.3s; font-size: 0.95rem; text-decoration: none; display: inline-block; }
+  .btn-primary { background: #1a5f7a; color: #fff; }
+  .btn-primary:hover { background: #2d8b9e; }
+  .btn-success { background: #4caf50; color: #fff; }
+  .btn-success:hover { background: #388e3c; }
+  .btn-warning { background: #ff9800; color: #fff; }
+  .btn-warning:hover { background: #f57c00; }
+  .btn-danger { background: #f44336; color: #fff; }
+  .btn-danger:hover { background: #d32f2f; }
+  .btn-info { background: #00bcd4; color: #fff; }
+  .btn-info:hover { background: #0097a7; }
+  
+  .result-box { background: #e8f5e9; padding: 25px; border-radius: 10px; margin-top: 25px; text-align: center; display: none; }
+  .result-box h3 { color: #2e7d32; margin-bottom: 15px; }
+  .result-score { font-size: 2.5rem; font-weight: 700; color: #1a5f7a; margin: 15px 0; }
+  .result-detail { color: #555; margin-bottom: 15px; }
+  
+  .alert { padding: 12px 18px; border-radius: 6px; margin: 15px 0; display: none; }
+  .alert-error { background: #ffebee; color: #c62828; border-left: 4px solid #f44336; }
+  .alert-success { background: #e8f5e9; color: #2e7d32; border-left: 4px solid #4caf50; }
+  
+  footer { background: #264653; color: #fff; text-align: center; padding: 30px 5%; margin-top: 50px; }
+  footer a { color: #ffd166; text-decoration: none; }
+  
+  @media (max-width: 768px) {
+    .form-row { grid-template-columns: 1fr; }
+    .bab-header h1 { font-size: 1.8rem; }
+    .content h2 { font-size: 1.5rem; }
+    table { font-size: 0.9rem; }
+    th, td { padding: 8px 10px; }
+  }
+</style>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav>
+  <ul>
+    <li><a href="index.html">Beranda</a></li>
+    <li><a href="index.html#about">Tentang</a></li>
+    <li><a href="index.html#toc">Daftar Bab</a></li>
+    <li><a href="index.html#author">Penulis</a></li>
+  </ul>
+</nav>
+
+<!-- HEADER -->
+<header class="bab-header" id="top">
+  <span class="label">GEOGRAFI KELAS X</span>
+  <h1>Pertemuan 2</h1>
+  <h2 style="color:#fff; border:none; font-size:2rem; margin:10px 0;">Objek dan Aspek Geografi</h2>
+  <p>Mengenal objek material dan formal geografi, memahami aspek fisik dan sosial, serta melihat keterkaitan antar lapisan bumi (geosfer) dalam perspektif sains dan Islam.</p>
+  <div class="nav-btns">
+    <a href="1.html" class="nav-btn nav-btn-outline">← Pertemuan 1</a>
+    <a href="#pendahuluan" class="nav-btn nav-btn-primary">Mulai Membaca</a>
+    <a href="3.html" class="nav-btn nav-btn-outline">Pertemuan 3 →</a>
+  </div>
+</header>
+
+<!-- CONTENT -->
+<main class="content" id="pendahuluan">
+
+  <h2>Pendahuluan</h2>
+  <p>
+    Setiap ilmu pengetahuan memiliki objek kajian yang membedakannya dari ilmu lain. Objek kajian 
+    inilah yang menjadi "medan tempur" para ilmuwan dalam mengembangkan teori, metode, dan aplikasi 
+    ilmu mereka. Begitu pula dengan geografi — ilmu yang mempelajari bumi dan isinya ini memiliki 
+    objek kajian yang khas dan unik.
+  </p>
+  <p>
+    Dalam geografi, objek kajian dibedakan menjadi dua, yaitu <strong>objek material</strong> dan 
+    <strong>objek formal</strong>. Objek material adalah "apa" yang dikaji (bahan kajian), sedangkan 
+    objek formal adalah "bagaimana" cara mengkajinya (sudut pandang). Pemahaman terhadap kedua objek 
+    ini merupakan fondasi penting sebelum mempelajari cabang-cabang geografi lebih lanjut.
+  </p>
+  <p>
+    Selain objek kajian, geografi juga memiliki dua aspek utama: <strong>aspek fisik</strong> yang 
+    mempelajari fenomena alam, dan <strong>aspek sosial</strong> (manusia) yang mempelajari aktivitas 
+    manusia di permukaan bumi. Kedua aspek ini saling berkaitan dan tidak dapat dipisahkan, karena 
+    manusia hidup dan berinteraksi dengan lingkungan alam sekitarnya.
+  </p>
+  <p>
+    Pertemuan ini akan mengajak Anda memahami secara mendalam objek material geografi (geosfer), 
+    objek formal geografi (sudut pandang keruangan, kelingkungan, dan kewilayahan), serta aspek 
+    fisik dan sosial geografi. Pemahaman ini akan menjadi bekal penting untuk mempelajari bab-bab 
+    selanjutnya.
+  </p>
+
+  <div class="video-box">
+    <h4>🎬 Video: Mengenal Objek dan Aspek Geografi</h4>
+    <p>Saksikan video animasi berikut untuk memahami perbedaan objek material, objek formal, serta aspek fisik dan sosial geografi.</p>
+    <div class="placeholder">
+      <div class="placeholder-icon">▶️</div>
+      <p>Sumber: YouTube / Kanal Pendidikan Geografi</p>
+      <p style="font-size:0.9rem; opacity:0.8;">Durasi: 15 menit</p>
+    </div>
+  </div>
+
+  <div class="concept-box">
+    <h4>🔑 Konsep Kunci</h4>
+    <p><strong>Objek Material:</strong> Bahan atau sasaran kajian geografi, yaitu geosfer (atmosfer, litosfer, hidrosfer, biosfer, antroposfer).</p>
+    <p><strong>Objek Formal:</strong> Sudut pandang atau cara pandang geografi dalam mengkaji objek material, meliputi pendekatan keruangan, kelingkungan, dan kewilayahan.</p>
+    <p><strong>Geosfer:</strong> Lapisan-lapisan bumi yang menjadi objek kajian geografi, terdiri dari atmosfer, litosfer, hidrosfer, biosfer, dan antroposfer.</p>
+    <p><strong>Aspek Fisik:</strong> Aspek geografi yang mempelajari fenomena alam (non-manusia) di permukaan bumi.</p>
+    <p><strong>Aspek Sosial:</strong> Aspek geografi yang mempelajari aktivitas, perilaku, dan hasil karya manusia di permukaan bumi.</p>
+  </div>
+
+  <div class="case-box">
+    <h4>📖 Studi Kasus 1: Banjir Jakarta dari Sudut Pandang Geografi</h4>
+    <p>
+      <span class="label">Fakta Lapangan</span>
+      Setiap musim hujan, Jakarta mengalami banjir yang merugikan miliaran rupiah. Fenomena ini dapat 
+      dikaji dari berbagai sudut pandang geografi:
+    </p>
+    <ul>
+      <li><strong>Objek Material (Geosfer):</strong> Hujan deras (atmosfer), permukaan tanah yang rendah (litosfer), luapan air sungai (hidrosfer), rusaknya habitat (biosfer), dan pemukiman yang terdampak (antroposfer).</li>
+      <li><strong>Objek Formal (Sudut Pandang):</strong> Keruangan (di mana banjir terjadi dan polanya), kelingkungan (hubungan antara curah hujan, drainase, dan banjir), kewilayahan (perbandingan banjir di Jakarta dengan kota lain).</li>
+      <li><strong>Aspek Fisik:</strong> Curah hujan, topografi, jenis tanah, aliran sungai.</li>
+      <li><strong>Aspek Sosial:</strong> Tata ruang kota, perilaku buang sampah, kebijakan pemerintah, kepadatan penduduk.</li>
+    </ul>
+    <p><strong>Pembelajaran:</strong> Satu fenomena (banjir) dapat dikaji melalui berbagai objek dan aspek geografi. Inilah kekuatan geografi sebagai ilmu yang komprehensif dan integratif.</p>
+  </div>
+
+  <div class="reflection-box">
+    <h4>💭 Refleksi untuk Siswa Indonesia</h4>
+    <p>
+      Indonesia terletak di <em>Ring of Fire</em> (Cincin Api Pasifik) dan pertemuan tiga lempeng tektonik 
+      besar, sehingga memiliki fenomena geosfer yang sangat kaya: gunung berapi, gempa bumi, tsunami, 
+      hutan tropis, terumbu karang, hingga keragaman budaya. Coba amati lingkungan sekitarmu — fenomena 
+      geosfer apa yang paling menonjol di daerahmu? Bagaimana fenomena tersebut memengaruhi kehidupan 
+      sehari-hari masyarakat?
+    </p>
+  </div>
+
+  <h2>2.1 Objek Material Geografi (Geosfer)</h2>
+  <p>
+    Objek material geografi adalah sasaran atau bahan kajian geografi. Objek material geografi 
+    disebut juga <strong>geosfer</strong>, yaitu lapisan-lapisan bumi yang menjadi tempat berlangsungnya 
+    kehidupan dan berbagai fenomena alam. Geosfer terdiri dari lima lapisan utama:
+  </p>
+
+  <h3>2.1.1 Atmosfer (Lapisan Udara)</h3>
+  <p>
+    Atmosfer adalah lapisan gas yang menyelimuti bumi, terdiri dari berbagai unsur gas seperti 
+    nitrogen (78%), oksigen (21%), argon (0,93%), karbon dioksida (0,04%), dan gas-gas lainnya. 
+    Atmosfer memiliki ketebalan sekitar 10.000 km dari permukaan bumi dan terbagi menjadi beberapa 
+    lapisan: troposfer, stratosfer, mesosfer, termosfer, dan eksosfer.
+  </p>
+  <ul>
+    <li><strong>Fungsi atmosfer:</strong> Melindungi bumi dari radiasi matahari berbahaya, mengatur suhu bumi, menyediakan oksigen untuk bernapas, dan menjadi media terjadinya cuaca dan iklim.</li>
+    <li><strong>Fenomena yang dikaji:</strong> Cuaca, iklim, angin, hujan, badai, perubahan iklim global, lapisan ozon, efek rumah kaca.</li>
+    <li><strong>Cabang ilmu terkait:</strong> Klimatologi dan meteorologi.</li>
+  </ul>
+
+  <h3>2.1.2 Litosfer (Lapisan Batuan/Kulit Bumi)</h3>
+  <p>
+    Litosfer berasal dari kata <em>lithos</em> (batuan) dan <em>sphaira</em> (lapisan/bola). Litosfer 
+    adalah lapisan kulit bumi paling luar yang terdiri dari batuan dan tanah, dengan ketebalan sekitar 
+    50-100 km. Litosfer terbagi menjadi lempeng-lempeng tektonik yang terus bergerak.
+  </p>
+  <ul>
+    <li><strong>Komposisi:</strong> Batuan beku, batuan sedimen, batuan metamorf, dan tanah.</li>
+    <li><strong>Fenomena yang dikaji:</strong> Gunung berapi, gempa bumi, pembentukan pegunungan, erosi, sedimentasi, jenis tanah.</li>
+    <li><strong>Cabang ilmu terkait:</strong> Geomorfologi, geologi, dan pedologi (ilmu tanah).</li>
+  </ul>
+
+  <h3>2.1.3 Hidrosfer (Lapisan Air)</h3>
+  <p>
+    Hidrosfer berasal dari kata <em>hydro</em> (air) dan <em>sphaira</em> (lapisan). Hidrosfer adalah 
+    seluruh perairan di permukaan bumi, baik yang berbentuk cair, padat (es), maupun gas (uap air). 
+    Sekitar 71% permukaan bumi tertutup oleh air.
+  </p>
+  <ul>
+    <li><strong>Komponen hidrosfer:</strong> Samudra, laut, sungai, danau, rawa, air tanah, gletser, dan uap air di atmosfer.</li>
+    <li><strong>Fenomena yang dikaji:</strong> Siklus hidrologi, arus laut, pasang surut, banjir, kekeringan, kualitas air.</li>
+    <li><strong>Cabang ilmu terkait:</strong> Hidrologi, oceanografi, dan limnologi.</li>
+  </ul>
+
+  <h3>2.1.4 Biosfer (Lapisan Kehidupan)</h3>
+  <p>
+    Biosfer berasal dari kata <em>bios</em> (kehidupan) dan <em>sphaira</em> (lapisan). Biosfer adalah 
+    lapisan bumi yang dihuni oleh makhluk hidup, meliputi bagian bawah atmosfer, permukaan litosfer, 
+    dan bagian atas hidrosfer. Biosfer merupakan tempat terjadinya interaksi antara makhluk hidup dengan 
+    lingkungannya (ekosistem).
+  </p>
+  <ul>
+    <li><strong>Komponen biosfer:</strong> Flora (tumbuhan), fauna (hewan), dan mikroorganisme.</li>
+    <li><strong>Fenomena yang dikaji:</strong> Persebaran flora dan fauna, keanekaragaman hayati, ekosistem, kerusakan habitat, konservasi.</li>
+    <li><strong>Cabang ilmu terkait:</strong> Biogeografi dan ekologi.</li>
+  </ul>
+
+  <h3>2.1.5 Antroposfer (Lapisan Manusia)</h3>
+  <p>
+    Antroposfer berasal dari kata <em>anthropos</em> (manusia) dan <em>sphaira</em> (lapisan). 
+    Antroposfer adalah lapisan bumi yang dihuni oleh manusia beserta aktivitasnya. Antroposfer 
+    menjadi objek kajian utama geografi manusia (human geography).
+  </p>
+  <ul>
+    <li><strong>Komponen antroposfer:</strong> Penduduk, budaya, ekonomi, politik, permukiman, teknologi.</li>
+    <li><strong>Fenomena yang dikaji:</strong> Kepadatan penduduk, migrasi, urbanisasi, aktivitas ekonomi, pola permukiman, budaya lokal.</li>
+    <li><strong>Cabang ilmu terkait:</strong> Geografi penduduk, geografi ekonomi, geografi budaya, geografi politik, dan geografi perkotaan.</li>
+  </ul>
+
+  <table>
+    <thead>
+      <tr>
+        <th>No</th>
+        <th>Lapisan Geosfer</th>
+        <th>Asal Kata</th>
+        <th>Definisi</th>
+        <th>Fenomena Kajian</th>
+        <th>Cabang Ilmu</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>1</td>
+        <td>Atmosfer</td>
+        <td>Atmos (uap) + sphaira</td>
+        <td>Lapisan udara yang menyelimuti bumi</td>
+        <td>Cuaca, iklim, angin, hujan</td>
+        <td>Klimatologi, Meteorologi</td>
+      </tr>
+      <tr>
+        <td>2</td>
+        <td>Litosfer</td>
+        <td>Lithos (batuan) + sphaira</td>
+        <td>Lapisan kulit bumi (batuan dan tanah)</td>
+        <td>Gunung berapi, gempa, erosi</td>
+        <td>Geomorfologi, Geologi</td>
+      </tr>
+      <tr>
+        <td>3</td>
+        <td>Hidrosfer</td>
+        <td>Hydro (air) + sphaira</td>
+        <td>Seluruh perairan di bumi</td>
+        <td>Sungai, laut, siklus air</td>
+        <td>Hidrologi, Oceanografi</td>
+      </tr>
+      <tr>
+        <td>4</td>
+        <td>Biosfer</td>
+        <td>Bios (kehidupan) + sphaira</td>
+        <td>Lapisan kehidupan (flora & fauna)</td>
+        <td>Ekosistem, biodiversitas</td>
+        <td>Biogeografi, Ekologi</td>
+      </tr>
+      <tr>
+        <td>5</td>
+        <td>Antroposfer</td>
+        <td>Anthropos (manusia) + sphaira</td>
+        <td>Lapisan manusia dan aktivitasnya</td>
+        <td>Populasi, budaya, ekonomi</td>
+        <td>Geografi Manusia</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <h2>2.2 Objek Formal Geografi (Sudut Pandang)</h2>
+  <p>
+    Jika objek material menjawab pertanyaan <em>"apa yang dikaji"</em>, maka objek formal menjawab 
+    pertanyaan <em>"bagaimana cara mengkajinya"</em>. Objek formal geografi adalah sudut pandang atau 
+    cara pandang geografi dalam menganalisis objek material. Terdapat tiga sudut pandang utama:
+  </p>
+
+  <h3>2.2.1 Sudut Pandang Keruangan (Spatial Approach)</h3>
+  <p>
+    Sudut pandang keruangan menekankan pada <strong>distribusi, pola, dan hubungan spasial</strong> 
+    fenomena di permukaan bumi. Geografi melihat di mana suatu fenomena berada, bagaimana polanya, 
+    dan bagaimana hubungan antar fenomena dalam ruang.
+  </p>
+  <ul>
+    <li><strong>Pertanyaan kunci:</strong> Di mana? Bagaimana polanya? Mengapa di sana?</li>
+    <li><strong>Contoh:</strong> Mengapa permukiman padat di dataran rendah dan jarang di pegunungan? Bagaimana pola persebaran gunung berapi di Indonesia?</li>
+    <li><strong>Konsep terkait:</strong> Lokasi, jarak, keterjangkauan, pola, morfologi, aglomerasi.</li>
+  </ul>
+
+  <h3>2.2.2 Sudut Pandang Kelingkungan (Ecological Approach)</h3>
+  <p>
+    Sudut pandang kelingkungan menekankan pada <strong>hubungan timbal balik antara manusia dengan 
+    lingkungannya</strong>. Geografi melihat bagaimana manusia memengaruhi lingkungan dan bagaimana 
+    lingkungan memengaruhi manusia.
+  </p>
+  <ul>
+    <li><strong>Pertanyaan kunci:</strong> Bagaimana interaksi manusia-lingkungan? Apa dampak aktivitas manusia terhadap alam?</li>
+    <li><strong>Contoh:</strong> Bagaimana deforestasi memengaruhi banjir? Bagaimana polusi udara memengaruhi kesehatan masyarakat kota?</li>
+    <li><strong>Konsep terkait:</strong> Interaksi, interdependensi, dampak lingkungan, keberlanjutan.</li>
+  </ul>
+
+  <h3>2.2.3 Sudut Pandang Kewilayahan (Regional Complex Approach)</h3>
+  <p>
+    Sudut pandang kewilayahan menekankan pada <strong>perbedaan dan persamaan karakteristik antar 
+    wilayah</strong>. Geografi membandingkan satu wilayah dengan wilayah lain untuk memahami keunikan 
+    dan persamaan masing-masing wilayah.
+  </p>
+  <ul>
+    <li><strong>Pertanyaan kunci:</strong> Apa perbedaan wilayah A dengan wilayah B? Mengapa berbeda? Bagaimana wilayah tersebut berinteraksi?</li>
+    <li><strong>Contoh:</strong> Mengapa iklim Jawa berbeda dengan Papua? Bagaimana perbedaan pola permukiman di pedesaan dan perkotaan?</li>
+    <li><strong>Konsep terkait:</strong> Region, diferensiasi areal, interaksi keruangan, perwilayahan.</li>
+  </ul>
+
+  <table>
+    <thead>
+      <tr>
+        <th>Aspek</th>
+        <th>Sudut Pandang Keruangan</th>
+        <th>Sudut Pandang Kelingkungan</th>
+        <th>Sudut Pandang Kewilayahan</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><strong>Fokus</strong></td>
+        <td>Distribusi dan pola fenomena dalam ruang</td>
+        <td>Interaksi manusia dengan lingkungan</td>
+        <td>Perbedaan dan persamaan antar wilayah</td>
+      </tr>
+      <tr>
+        <td><strong>Pertanyaan Kunci</strong></td>
+        <td>Di mana? Bagaimana polanya?</td>
+        <td>Bagaimana interaksi manusia-alam?</td>
+        <td>Apa perbedaan wilayah A dan B?</td>
+      </tr>
+      <tr>
+        <td><strong>Contoh Kajian</strong></td>
+        <td>Pola persebaran gunung berapi di Indonesia</td>
+        <td>Dampak deforestasi terhadap banjir</td>
+        <td>Perbedaan iklim Jawa dan Papua</td>
+      </tr>
+      <tr>
+        <td><strong>Konsep Utama</strong></td>
+        <td>Lokasi, jarak, pola, aglomerasi</td>
+        <td>Interaksi, dampak, keberlanjutan</td>
+        <td>Region, diferensiasi areal</td>
+      </tr>
+      <tr>
+        <td><strong>Contoh Fenomena</strong></td>
+        <td>Permukiman padat di dataran rendah</td>
+        <td>Polusi udara dan kesehatan masyarakat</td>
+        <td>Pola permukiman desa vs kota</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <h2>2.3 Aspek Fisik Geografi</h2>
+  <p>
+    Aspek fisik geografi mempelajari fenomena alam (non-manusia) yang terjadi di permukaan bumi. 
+    Aspek ini berkaitan erat dengan objek material geosfer (atmosfer, litosfer, hidrosfer, biosfer). 
+    Berikut adalah cabang-cabang geografi fisik:
+  </p>
+
+  <table>
+    <thead>
+      <tr>
+        <th>No</th>
+        <th>Cabang Geografi Fisik</th>
+        <th>Fokus Kajian</th>
+        <th>Contoh Fenomena</th>
+        <th>Relevansi dengan Geosfer</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>1</td>
+        <td>Klimatologi</td>
+        <td>Iklim dan pola cuaca jangka panjang</td>
+        <td>Perubahan iklim, El Niño, musim hujan</td>
+        <td>Atmosfer</td>
+      </tr>
+      <tr>
+        <td>2</td>
+        <td>Meteorologi</td>
+        <td>Cuaca dan atmosfer jangka pendek</td>
+        <td>Prakiraan cuaca, badai, angin</td>
+        <td>Atmosfer</td>
+      </tr>
+      <tr>
+        <td>3</td>
+        <td>Geomorfologi</td>
+        <td>Bentuk muka bumi dan proses pembentukannya</td>
+        <td>Gunung, lembah, erosi, sedimentasi</td>
+        <td>Litosfer</td>
+      </tr>
+      <tr>
+        <td>4</td>
+        <td>Hidrologi</td>
+        <td>Perairan darat (sungai, danau, air tanah)</td>
+        <td>Banjir, kekeringan, siklus air</td>
+        <td>Hidrosfer</td>
+      </tr>
+      <tr>
+        <td>5</td>
+        <td>Oceanografi</td>
+        <td>Perairan laut dan samudra</td>
+        <td>Arus laut, pasang surut, terumbu karang</td>
+        <td>Hidrosfer</td>
+      </tr>
+      <tr>
+        <td>6</td>
+        <td>Biogeografi</td>
+        <td>Persebaran makhluk hidup di bumi</td>
+        <td>Flora, fauna, ekosistem, biodiversitas</td>
+        <td>Biosfer</td>
+      </tr>
+      <tr>
+        <td>7</td>
+        <td>Pedologi</td>
+        <td>Tanah dan proses pembentukannya</td>
+        <td>Jenis tanah, kesuburan, erosi tanah</td>
+        <td>Litosfer</td>
+      </tr>
+      <tr>
+        <td>8</td>
+        <td>Vulkanologi</td>
+        <td>Gunung berapi dan aktivitasnya</td>
+        <td>Erupsi, magma, lava, abu vulkanik</td>
+        <td>Litosfer</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <h2>2.4 Aspek Sosial (Manusia) Geografi</h2>
+  <p>
+    Aspek sosial geografi mempelajari aktivitas, perilaku, dan hasil karya manusia di permukaan bumi. 
+    Aspek ini berkaitan erat dengan antroposfer. Berikut adalah cabang-cabang geografi sosial:
+  </p>
+
+  <table>
+    <thead>
+      <tr>
+        <th>No</th>
+        <th>Cabang Geografi Sosial</th>
+        <th>Fokus Kajian</th>
+        <th>Contoh Fenomena</th>
+        <th>Relevansi dengan Antroposfer</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>1</td>
+        <td>Geografi Kependudukan</td>
+        <td>Distribusi dan dinamika penduduk</td>
+        <td>Migrasi, urbanisasi, ledakan penduduk</td>
+        <td>Populasi manusia</td>
+      </tr>
+      <tr>
+        <td>2</td>
+        <td>Geografi Ekonomi</td>
+        <td>Aktivitas ekonomi dalam ruang</td>
+        <td>Perdagangan, industri, pertanian</td>
+        <td>Aktivitas ekonomi</td>
+      </tr>
+      <tr>
+        <td>3</td>
+        <td>Geografi Budaya</td>
+        <td>Budaya dan hubungannya dengan ruang</td>
+        <td>Bahasa, agama, adat istiadat</td>
+        <td>Budaya manusia</td>
+      </tr>
+      <tr>
+        <td>4</td>
+        <td>Geografi Politik</td>
+        <td>Politik dan kekuasaan dalam ruang</td>
+        <td>Perbatasan, geopolitik, pemilihan umum</td>
+        <td>Sistem politik</td>
+      </tr>
+      <tr>
+        <td>5</td>
+        <td>Geografi Perkotaan</td>
+        <td>Struktur dan dinamika kota</td>
+        <td>Urban sprawl, slum, CBD</td>
+        <td>Permukiman kota</td>
+      </tr>
+      <tr>
+        <td>6</td>
+        <td>Geografi Pedesaan</td>
+        <td>Karakteristik dan perkembangan desa</td>
+        <td>Pertanian tradisional, desa wisata</td>
+        <td>Permukiman desa</td>
+      </tr>
+      <tr>
+        <td>7</td>
+        <td>Geografi Kesehatan</td>
+        <td>Penyebaran penyakit dan kesehatan</td>
+        <td>Epidemi, akses layanan kesehatan</td>
+        <td>Kesehatan masyarakat</td>
+      </tr>
+      <tr>
+        <td>8</td>
+        <td>Geografi Transportasi</td>
+        <td>Sistem transportasi dan mobilitas</td>
+        <td>Jalan raya, pelabuhan, bandara</td>
+        <td>Infrastruktur mobilitas</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <div class="case-box">
+    <h4>📖 Studi Kasus 2: Gunung Merapi dari Berbagai Aspek Geografi</h4>
+    <p>
+      <span class="label">Fakta Lapangan</span>
+      Gunung Merapi di perbatasan Jawa Tengah dan DIY adalah salah satu gunung berapi paling aktif 
+      di dunia. Mari kita kaji dari berbagai aspek geografi:
+    </p>
+    <ul>
+      <li><strong>Aspek Fisik (Geomorfologi & Vulkanologi):</strong> Merapi terbentuk akibat subduksi lempeng Indo-Australia di bawah lempeng Eurasia. Erupsi terjadi setiap beberapa tahun dengan material lava, abu, dan awan panas.</li>
+      <li><strong>Aspek Sosial (Geografi Kependudukan):</strong> Ribuan penduduk tinggal di lereng Merapi karena tanahnya subur. Mereka harus siap mengungsi saat erupsi.</li>
+      <li><strong>Aspek Ekonomi:</strong> Pasir dan batu dari Merapi menjadi sumber mata pencaharian (penambang pasir). Tanah vulkanik yang subur mendukung pertanian.</li>
+      <li><strong>Aspek Budaya:</strong> Masyarakat sekitar Merapi memiliki tradisi <em>Sedekah Gunung</em> dan kepercayaan terhadap <em>Mbah Maridjan</em> (juru kunci Merapi).</li>
+      <li><strong>Aspek Politik:</strong> Pemerintah daerah harus membuat kebijakan mitigasi bencana, zona bahaya, dan rencana evakuasi.</li>
+    </ul>
+    <p><strong>Pembelajaran:</strong> Satu fenomena (gunung berapi) memiliki dimensi fisik dan sosial yang saling terkait. Geografi mengkaji keduanya secara integratif.</p>
+  </div>
+
+  <h2>2.5 Keterkaitan Antar Geosfer</h2>
+  <p>
+    Kelima lapisan geosfer (atmosfer, litosfer, hidrosfer, biosfer, antroposfer) tidak berdiri sendiri, 
+    melainkan saling berinteraksi dan memengaruhi satu sama lain. Interaksi ini menciptakan sistem 
+    bumi yang dinamis dan kompleks.
+  </p>
+
+  <div class="concept-box">
+    <h4>🔑 Contoh Keterkaitan Antar Geosfer: Siklus Air</h4>
+    <p><strong>Atmosfer → Hidrosfer:</strong> Penguapan air laut dan sungai ke atmosfer membentuk awan.</p>
+    <p><strong>Atmosfer → Litosfer:</strong> Hujan jatuh ke permukaan tanah, mengisi air tanah dan sungai.</p>
+    <p><strong>Hidrosfer → Biosfer:</strong> Air diperlukan oleh tumbuhan dan hewan untuk hidup.</p>
+    <p><strong>Biosfer → Atmosfer:</strong> Tumbuhan menghasilkan oksigen melalui fotosintesis.</p>
+    <p><strong>Antroposfer → Geosfer lain:</strong> Manusia menggunakan air (hidrosfer), menanam tumbuhan (biosfer), membangun di atas tanah (litosfer), dan memengaruhi udara (atmosfer).</p>
+  </div>
+
+  <h2>2.6 Perspektif Islam terhadap Objek dan Aspek Geografi</h2>
+  <p>
+    Islam sebagai agama yang rahmatan lil 'alamin sangat mendorong umatnya untuk mempelajari bumi 
+    dan isinya. Al-Quran dan Hadits banyak menyebutkan tentang fenomena geosfer dan pentingnya 
+    memahami tanda-tanda kebesaran Allah di alam semesta. Berikut adalah beberapa dalil yang relevan:
+  </p>
+
+  <div class="quran-box">
+    <h4>📖 QS. Ar-Rum [30]: 41 — Kerusakan di Darat dan Laut</h4>
+    <div class="arabic">ظَهَرَ الْفَسَادُ فِي الْبَرِّ وَالْبَحْرِ بِمَا كَسَبَتْ أَيْدِي النَّاسِ</div>
+    <div class="translation">"Telah tampak kerusakan di darat dan di laut disebabkan karena perbuatan tangan manusia..."</div>
+    <div class="source">— QS. Ar-Rum [30]: 41</div>
+    <p style="margin-top:12px;">
+      Ayat ini menjelaskan hubungan timbal balik antara manusia (antroposfer) dengan lingkungan 
+      (litosfer dan hidrosfer). Kerusakan lingkungan seperti polusi, deforestasi, dan pencemaran laut 
+      adalah akibat perbuatan manusia. Ini sejalan dengan aspek kelingkungan (ecological approach) 
+      dalam geografi.
+    </p>
+  </div>
+
+  <div class="quran-box">
+    <h4>📖 QS. Al-Baqarah [2]: 164 — Tanda-Tanda Kebesaran Allah di Alam</h4>
+    <div class="arabic">إِنَّ فِي خَلْقِ السَّمَاوَاتِ وَالْأَرْضِ وَاخْتِلَافِ اللَّيْلِ وَالنَّهَارِ وَالْفُلْكِ الَّتِي تَجْرِي فِي الْبَحْرِ بِمَا يَنْفَعُ النَّاسَ وَمَا أَنْزَلَ اللَّهُ مِنَ السَّمَاءِ مِنْ مَاءٍ فَأَحْيَا بِهِ الْأَرْضَ بَعْدَ مَوْتِهَا وَبَثَّ فِيهَا مِنْ كُلِّ دَابَّةٍ وَتَصْرِيفِ الرِّيَاحِ وَالسَّحَابِ الْمُسَخَّرِ بَيْنَ السَّمَاءِ وَالْأَرْضِ لَآيَاتٍ لِقَوْمٍ يَعْقِلُونَ</div>
+    <div class="translation">"Sesungguhnya dalam penciptaan langit dan bumi, silih bergantinya malam dan siang, bahtera yang berlayar di laut membawa apa yang berguna bagi manusia, dan apa yang Allah turunkan dari langit berupa air, lalu dengan air itu Dia hidupkan bumi sesudah mati (kering)-nya dan Dia sebarkan di bumi itu segala jenis hewan, dan pengisaran angin dan awan yang dikendalikan antara langit dan bumi; sungguh (terdapat) tanda-tanda (keesaan dan kebesaran Allah) bagi kaum yang memikirkan."</div>
+    <div class="source">— QS. Al-Baqarah [2]: 164</div>
+    <p style="margin-top:12px;">
+      Ayat ini secara komprehensif menyebutkan berbagai elemen geosfer: langit (atmosfer), bumi 
+      (litosfer), laut (hidrosfer), air hujan (siklus hidrologi), hewan (biosfer), angin (atmosfer), 
+      dan awan (atmosfer-hidrosfer). Ayat ini mendorong manusia untuk memikirkan (tadabbur) 
+      keterkaitan antar lapisan bumi — esensi dari ilmu geografi.
+    </p>
+  </div>
+
+  <div class="quran-box">
+    <h4>📖 QS. An-Nur [24]: 43 — Fenomena Awan dan Hujan</h4>
+    <div class="arabic">أَلَمْ تَرَ أَنَّ اللَّهَ يُزْجِي سَحَابًا ثُمَّ يُؤَلِّفُ بَيْنَهُ ثُمَّ يَجْعَلُهُ رُكَامًا فَتَرَى الْوَدْقَ يَخْرُجُ مِنْ خِلَالِهِ</div>
+    <div class="translation">"Apakah kamu tidak memperhatikan bahwa Allah mengarak awan, kemudian mengumpulkan antara (bagian-bagian)nya, kemudian menjadikannya bertindih-tindih, maka kamu lihat hujan keluar dari celah-celahnya..."</div>
+    <div class="source">— QS. An-Nur [24]: 43</div>
+    <p style="margin-top:12px;">
+      Ayat ini menjelaskan proses pembentukan awan dan hujan secara ilmiah — proses yang dalam 
+      geografi dipelajari dalam klimatologi dan meteorologi. Al-Quran telah menjelaskan fenomena 
+      atmosfer ini 1400 tahun sebelum ilmu meteorologi modern berkembang.
+    </p>
+  </div>
+
+  <div class="hadith-box">
+    <h4>📜 Hadits: Menjaga Kelestarian Lingkungan</h4>
+    <div class="arabic">إِنْ قَامَتِ السَّاعَةُ وَبِيَدِ أَحَدِكُمْ فَسِيلَةٌ، فَإِنِ اسْتَطَاعَ أَنْ لَا تَقُومَ حَتَّى يَغْرِسَهَا فَلْيَغْرِسْهَا</div>
+    <div class="translation">"Jika hari kiamat sudah ditetapkan sementara di tangan salah seorang dari kalian ada bibit kurma, maka jika ia mampu menanamnya sebelum kiamat terjadi, hendaklah ia menanamnya."</div>
+    <div class="source">— HR. Ahmad (Hadits Hasan)</div>
+    <p style="margin-top:12px;">
+      Hadits ini mengajarkan pentingnya menjaga kelestarian lingkungan (biosfer) dan melakukan 
+      penghijauan, bahkan di saat-saat terakhir kehidupan dunia. Ini sejalan dengan konsep 
+      pembangunan berkelanjutan (sustainable development) dalam geografi modern.
+    </p>
+  </div>
+
+  <div class="hadith-box">
+    <h4>📜 Hadits: Menghilangkan Gangguan dari Jalan</h4>
+    <div class="arabic">إِمَاطَةُ الْأَذَى عَنِ الطَّرِيقِ صَدَقَةٌ</div>
+    <div class="translation">"Menyingkirkan gangguan dari jalan adalah sedekah."</div>
+    <div class="source">— HR. Bukhari & Muslim</div>
+    <p style="margin-top:12px;">
+      Hadits ini mengajarkan kepedulian terhadap lingkungan sekitar (antroposfer dan litosfer). 
+      Menjaga kebersihan jalan, membuang sampah pada tempatnya, dan merawat infrastruktur adalah 
+      bentuk sedekah yang relevan dengan geografi perkotaan dan lingkungan.
+    </p>
+  </div>
+
+  <h2>2.7 Contoh Penerapan Objek dan Aspek Geografi di Indonesia</h2>
+  <p>
+    Indonesia sebagai negara kepulauan terbesar di dunia memiliki kekayaan geosfer yang luar biasa. 
+    Berikut adalah contoh penerapan objek dan aspek geografi dalam konteks Indonesia:
+  </p>
+
+  <table>
+    <thead>
+      <tr>
+        <th>Fenomena di Indonesia</th>
+        <th>Objek Material (Geosfer)</th>
+        <th>Objek Formal (Sudut Pandang)</th>
+        <th>Aspek yang Dominan</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Gunung berapi (Merapi, Krakatau, Sinabung)</td>
+        <td>Litosfer</td>
+        <td>Keruangan (lokasi), Kelingkungan (dampak)</td>
+        <td>Fisik (geomorfologi, vulkanologi)</td>
+      </tr>
+      <tr>
+        <td>Banjir Jakarta</td>
+        <td>Hidrosfer, Antroposfer</td>
+        <td>Kelingkungan, Kewilayahan</td>
+        <td>Fisik & Sosial</td>
+      </tr>
+      <tr>
+        <td>Deforestasi Kalimantan</td>
+        <td>Biosfer, Antroposfer</td>
+        <td>Kelingkungan</td>
+        <td>Fisik & Sosial</td>
+      </tr>
+      <tr>
+        <td>Mudik Lebaran</td>
+        <td>Antroposfer</td>
+        <td>Keruangan (pola migrasi)</td>
+        <td>Sosial (kependudukan)</td>
+      </tr>
+      <tr>
+        <td>Terumbu karang Raja Ampat</td>
+        <td>Hidrosfer, Biosfer</td>
+        <td>Kewilayahan</td>
+        <td>Fisik (oceanografi, biogeografi)</td>
+      </tr>
+      <tr>
+        <td>Urbanisasi ke Jakarta</td>
+        <td>Antroposfer</td>
+        <td>Keruangan, Kewilayahan</td>
+        <td>Sosial (kependudukan, perkotaan)</td>
+      </tr>
+      <tr>
+        <td>Musim kemarau panjang (El Niño)</td>
+        <td>Atmosfer</td>
+        <td>Keruangan, Kelingkungan</td>
+        <td>Fisik (klimatologi)</td>
+      </tr>
+      <tr>
+        <td>Budaya Ngaben di Bali</td>
+        <td>Antroposfer</td>
+        <td>Kewilayahan</td>
+        <td>Sosial (budaya)</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <div class="tips-box">
+    <h4>💡 Tips Membedakan Objek Material dan Formal</h4>
+    <ul>
+      <li><strong>Objek Material = "APA" yang dikaji.</strong> Jika pertanyaannya "apa yang dipelajari?", jawabannya adalah geosfer (atmosfer, litosfer, hidrosfer, biosfer, antroposfer).</li>
+      <li><strong>Objek Formal = "BAGAIMANA" cara mengkaji.</strong> Jika pertanyaannya "dari sudut pandang apa?", jawabannya adalah keruangan, kelingkungan, atau kewilayahan.</li>
+      <li><strong>Analogi sederhana:</strong> Objek material seperti "bahan masakan" (nasi, sayur, daging), objek formal seperti "cara memasak" (digoreng, direbus, dibakar).</li>
+      <li><strong>Hafalan cepat:</strong> "MATERIAL = ISI, FORMAL = CARA"</li>
+    </ul>
+  </div>
+
+  <div class="warning-box">
+    <h4>⚠️ Kesalahpahaman Umum tentang Objek dan Aspek Geografi</h4>
+    <ul>
+      <li>❌ <strong>Salah:</strong> Objek material dan objek formal geografi adalah sama.</li>
+      <li>✅ <strong>Benar:</strong> Objek material adalah "apa" yang dikaji (geosfer), objek formal adalah "bagaimana" cara mengkaji (sudut pandang).</li>
+      <li>❌ <strong>Salah:</strong> Geografi hanya mempelajari aspek fisik (alam).</li>
+      <li>✅ <strong>Benar:</strong> Geografi mempelajari aspek fisik DAN sosial (manusia) secara integratif.</li>
+      <li>❌ <strong>Salah:</strong> Antroposfer bukan bagian dari geosfer.</li>
+      <li>✅ <strong>Benar:</strong> Antroposfer (manusia) adalah salah satu lapisan geosfer yang menjadi objek kajian geografi manusia.</li>
+      <li>❌ <strong>Salah:</strong> Aspek fisik dan sosial geografi saling terpisah.</li>
+      <li>✅ <strong>Benar:</strong> Kedua aspek saling berkaitan dan tidak dapat dipisahkan (contoh: banjir melibatkan aspek fisik (hujan) dan sosial (tata ruang)).</li>
+    </ul>
+  </div>
+
+  <h2>Kesimpulan</h2>
+  <p>
+    Objek kajian geografi terdiri dari objek material (geosfer) dan objek formal (sudut pandang). 
+    Geosfer meliputi lima lapisan: atmosfer (udara), litosfer (batuan/tanah), hidrosfer (air), 
+    biosfer (kehidupan), dan antroposfer (manusia). Kelima lapisan ini saling berinteraksi membentuk 
+    sistem bumi yang dinamis.
+  </p>
+  <p>
+    Objek formal geografi terdiri dari tiga sudut pandang: keruangan (spatial), kelingkungan 
+    (ecological), dan kewilayahan (regional complex). Ketiga sudut pandang ini saling melengkapi 
+    dalam mengkaji fenomena geografi secara komprehensif.
+  </p>
+  <p>
+    Aspek geografi terbagi menjadi aspek fisik (mempelajari fenomena alam) dan aspek sosial 
+    (mempelajari aktivitas manusia). Kedua aspek ini tidak dapat dipisahkan karena manusia hidup 
+    dan berinteraksi dengan lingkungan alamnya. Pemahaman terhadap objek dan aspek geografi ini 
+    menjadi fondasi penting untuk mempelajari bab-bab selanjutnya.
+  </p>
+  <p>
+    Islam sebagai agama yang rahmatan lil 'alamin sangat mendorong umatnya untuk mempelajari 
+    bumi dan isinya. Al-Quran dan Hadits banyak menyebutkan fenomena geosfer dan pentingnya 
+    menjaga kelestarian lingkungan. Sebagai siswa geografi, kita diajak untuk tidak hanya memahami 
+    ilmu ini secara akademis, tetapi juga mengamalkan nilai-nilai keislaman dalam menjaga bumi 
+    sebagai amanah Allah SWT.
+  </p>
+
+  <div class="references">
+    <h3>📚 Daftar Pustaka</h3>
+    <ol>
+      <li>Bintarto, R. (1977). <em>Metode Analisa Geografi</em>. Jakarta: LP3ES.</li>
+      <li>Haggett, P. (2001). <em>Geography: A Global Synthesis</em>. Harlow: Prentice Hall.</li>
+      <li>Johnston, R. J., Gregory, D., Pratt, G., & Watts, M. (2000). <em>The Dictionary of Human Geography</em> (4th ed.). Oxford: Blackwell.</li>
+      <li>Nursid Sumaatmadja. (2007). <em>Studi Geografi: Suatu Pendekatan dan Analisa Keruangan</em>. Bandung: Alumni.</li>
+      <li>Strahler, A. N., & Strahler, A. H. (2006). <em>Introducing Physical Geography</em> (4th ed.). Hoboken: Wiley.</li>
+      <li>Yunus, H. S. (1997). <em>Pengantar Geografi</em>. Yogyakarta: Pustaka Pelajar.</li>
+      <li>Kementerian Agama RI. (2019). <em>Al-Quran dan Terjemahnya</em>. Jakarta: Kemenag RI.</li>
+      <li>Imam Bukhari. (846). <em>Sahih Bukhari</em>. Beirut: Dar Ibn Kathir.</li>
+      <li>Imam Muslim. (875). <em>Sahih Muslim</em>. Beirut: Dar Ihya al-Turath.</li>
+      <li>Imam Ahmad bin Hanbal. (855). <em>Musnad Ahmad</em>. Beirut: Muassasah al-Risalah.</li>
+    </ol>
+  </div>
+
+  <div class="nav-bottom">
+    <a href="1.html">← Pertemuan 1: Perkembangan Ilmu Geografi</a>
+    <a href="#top">↑ Ke Atas</a>
+    <a href="3.html">Pertemuan 3: Ruang Lingkup Geografi →</a>
+  </div>
+
+</main>
+
+<!-- QUIZ SECTION -->
+<section class="quiz-section" id="quiz">
+  <div class="quiz-header">
+    <h2>📋 Uji Formatif 2: Objek dan Aspek Geografi</h2>
+    <p>📝 Bagian A: Pilihan Ganda (10 soal, skor 10/soal) | ✍️ Bagian B: Essay (5 soal, skor 20/soal)</p>
+    <p style="margin-top:8px;">📚 Materi: Objek material (geosfer), objek formal (sudut pandang), aspek fisik & sosial</p>
+  </div>
+
+  <form class="quiz-form" id="quizForm" action="https://formsubmit.co/fitriwulandari.4985@guru.smp.belajar.id" method="POST">
+    
+    <!-- Hidden fields untuk FormSubmit.co -->
+    <input type="hidden" name="_subject" value="📋 Uji Formatif 2 - Objek dan Aspek Geografi (Geografi Kelas X)">
+    <input type="hidden" name="_captcha" value="false">
+    <input type="hidden" name="_template" value="table">
+    <input type="hidden" name="_next" value="">
+    <input type="hidden" name="Mata Pelajaran" value="Geografi Kelas X">
+    <input type="hidden" name="Bab" value="Bab 1 - Pertemuan 2: Objek dan Aspek Geografi">
+    <input type="hidden" name="Tanggal Pengerjaan" id="tanggalOtomatis">
+
+    <div class="alert alert-error" id="alertError">⚠️ Mohon lengkapi semua data dan jawaban terlebih dahulu!</div>
+    <div class="alert alert-success" id="alertSuccess">✅ Jawaban berhasil dikirim! Terima kasih telah mengerjakan uji formatif.</div>
+
+    <h3>📋 Data Peserta Ujian</h3>
+    <div class="form-row">
+      <div class="form-group">
+        <label>Nama Lengkap <span class="req">*</span></label>
+        <input type="text" name="Nama Lengkap" id="nama" required>
+      </div>
+      <div class="form-group">
+        <label>NIS (Nomor Induk Siswa) <span class="req">*</span></label>
+        <input type="text" name="NIS" id="nis" required>
+      </div>
+    </div>
+    <div class="form-row">
+      <div class="form-group">
+        <label>Kelas <span class="req">*</span></label>
+        <select name="Kelas" id="kelas" required>
+          <option value="">-- Pilih Kelas --</option>
+          <option value="X-1">X-1</option>
+          <option value="X-2">X-2</option>
+          <option value="X-3">X-3</option>
+          <option value="X-4">X-4</option>
+          <option value="X-5">X-5</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <label>Tanggal Ujian <span class="req">*</span></label>
+        <input type="date" name="Tanggal Ujian" id="tanggal" required>
+      </div>
+    </div>
+    <div class="form-row">
+      <div class="form-group">
+        <label>Nama Sekolah <span class="req">*</span></label>
+        <input type="text" name="Sekolah" id="sekolah" value="SMA IT ABI CENTER" required>
+      </div>
+      <div class="form-group">
+        <label>Email (opsional)</label>
+        <input type="email" name="Email Siswa" id="email" placeholder="email@contoh.com">
+      </div>
+    </div>
+
+    <h3>📋 Bagian A – Pilihan Ganda (10 soal × 10 poin = 100 poin)</h3>
+    <p style="color:#e76f51; font-weight:600;">⚠️ Mohon lengkapi semua 10 soal pilihan ganda!</p>
+
+    <div class="question">
+      <p>1. Objek material geografi adalah...</p>
+      <label><input type="radio" name="PG1" value="a"> a. Sudut pandang dalam mengkaji geografi</label>
+      <label><input type="radio" name="PG1" value="b"> b. Bahan atau sasaran kajian geografi (geosfer)</label>
+      <label><input type="radio" name="PG1" value="c"> c. Metode penelitian geografi</label>
+      <label><input type="radio" name="PG1" value="d"> d. Cabang-cabang ilmu geografi</label>
+    </div>
+
+    <div class="question">
+      <p>2. Lapisan geosfer yang terdiri dari batuan dan tanah disebut...</p>
+      <label><input type="radio" name="PG2" value="a"> a. Atmosfer</label>
+      <label><input type="radio" name="PG2" value="b"> b. Hidrosfer</label>
+      <label><input type="radio" name="PG2" value="c"> c. Litosfer</label>
+      <label><input type="radio" name="PG2" value="d"> d. Biosfer</label>
+    </div>
+
+    <div class="question">
+      <p>3. Cabang ilmu geografi yang mempelajari cuaca dan iklim jangka pendek adalah...</p>
+      <label><input type="radio" name="PG3" value="a"> a. Klimatologi</label>
+      <label><input type="radio" name="PG3" value="b"> b. Meteorologi</label>
+      <label><input type="radio" name="PG3" value="c"> c. Oceanografi</label>
+      <label><input type="radio" name="PG3" value="d"> d. Hidrologi</label>
+    </div>
+
+    <div class="question">
+      <p>4. Sudut pandang geografi yang menekankan pada hubungan timbal balik antara manusia dengan lingkungannya disebut...</p>
+      <label><input type="radio" name="PG4" value="a"> a. Sudut pandang keruangan</label>
+      <label><input type="radio" name="PG4" value="b"> b. Sudut pandang kelingkungan</label>
+      <label><input type="radio" name="PG4" value="c"> c. Sudut pandang kewilayahan</label>
+      <label><input type="radio" name="PG4" value="d"> d. Sudut pandang temporal</label>
+    </div>
+
+    <div class="question">
+      <p>5. Fenomena urbanisasi dan migrasi termasuk dalam kajian...</p>
+      <label><input type="radio" name="PG5" value="a"> a. Aspek fisik geografi</label>
+      <label><input type="radio" name="PG5" value="b"> b. Aspek sosial geografi</label>
+      <label><input type="radio" name="PG5" value="c"> c. Aspek atmosfer</label>
+      <label><input type="radio" name="PG5" value="d"> d. Aspek litosfer</label>
+    </div>
+
+    <div class="question">
+      <p>6. Lapisan geosfer yang dihuni oleh makhluk hidup (flora dan fauna) disebut...</p>
+      <label><input type="radio" name="PG6" value="a"> a. Atmosfer</label>
+      <label><input type="radio" name="PG6" value="b"> b. Litosfer</label>
+      <label><input type="radio" name="PG6" value="c"> c. Hidrosfer</label>
+      <label><input type="radio" name="PG6" value="d"> d. Biosfer</label>
+    </div>
+
+    <div class="question">
+      <p>7. Ayat Al-Quran yang menjelaskan kerusakan di darat dan laut akibat perbuatan manusia terdapat dalam...</p>
+      <label><input type="radio" name="PG7" value="a"> a. QS. Al-Baqarah: 164</label>
+      <label><input type="radio" name="PG7" value="b"> b. QS. Ar-Rum: 41</label>
+      <label><input type="radio" name="PG7" value="c"> c. QS. An-Nur: 43</label>
+      <label><input type="radio" name="PG7" value="d"> d. QS. Al-'Ankabut: 20</label>
+    </div>
+
+    <div class="question">
+      <p>8. Sudut pandang kewilayahan (regional complex approach) menekankan pada...</p>
+      <label><input type="radio" name="PG8" value="a"> a. Distribusi fenomena dalam ruang</label>
+      <label><input type="radio" name="PG8" value="b"> b. Interaksi manusia dengan lingkungan</label>
+      <label><input type="radio" name="PG8" value="c"> c. Perbedaan dan persamaan karakteristik antar wilayah</label>
+      <label><input type="radio" name="PG8" value="d"> d. Perubahan fenomena dari waktu ke waktu</label>
+    </div>
+
+    <div class="question">
+      <p>9. Cabang geografi yang mempelajari persebaran flora dan fauna di permukaan bumi adalah...</p>
+      <label><input type="radio" name="PG9" value="a"> a. Geomorfologi</label>
+      <label><input type="radio" name="PG9" value="b"> b. Biogeografi</label>
+      <label><input type="radio" name="PG9" value="c"> c. Hidrologi</label>
+      <label><input type="radio" name="PG9" value="d"> d. Pedologi</label>
+    </div>
+
+    <div class="question">
+      <p>10. Contoh keterkaitan antar geosfer dalam siklus air adalah...</p>
+      <label><input type="radio" name="PG10" value="a"> a. Hanya melibatkan hidrosfer</label>
+      <label><input type="radio" name="PG10" value="b"> b. Melibatkan atmosfer, hidrosfer, litosfer, dan biosfer</label>
+      <label><input type="radio" name="PG10" value="c"> c. Hanya melibatkan atmosfer dan litosfer</label>
+      <label><input type="radio" name="PG10" value="d"> d. Tidak melibatkan geosfer sama sekali</label>
+    </div>
+
+    <h3>✍️ Bagian B – Essay (5 soal × 20 poin = 100 poin)</h3>
+    <p style="color:#e76f51; font-weight:600;">⚠️ Mohon isi semua 5 soal essay dengan jawaban yang lengkap!</p>
+
+    <div class="question">
+      <p>1. Jelaskan perbedaan antara objek material dan objek formal geografi! Berikan masing-masing 3 contoh konkret!</p>
+      <textarea name="Essay 1" id="essay1" required placeholder="Tuliskan jawaban Anda di sini..."></textarea>
+    </div>
+
+    <div class="question">
+      <p>2. Deskripsikan kelima lapisan geosfer (atmosfer, litosfer, hidrosfer, biosfer, antroposfer) beserta fenomena yang dikaji dan cabang ilmu terkait!</p>
+      <textarea name="Essay 2" id="essay2" required placeholder="Tuliskan jawaban Anda di sini..."></textarea>
+    </div>
+
+    <div class="question">
+      <p>3. Bandingkan tiga sudut pandang geografi (keruangan, kelingkungan, kewilayahan)! Berikan contoh fenomena di Indonesia yang dapat dikaji dari ketiga sudut pandang tersebut!</p>
+      <textarea name="Essay 3" id="essay3" required placeholder="Tuliskan jawaban Anda di sini..."></textarea>
+    </div>
+
+    <div class="question">
+      <p>4. Analisis keterkaitan antar geosfer dalam fenomena banjir di Indonesia! Jelaskan peran masing-masing lapisan geosfer dan aspek fisik-sosial yang terlibat!</p>
+      <textarea name="Essay 4" id="essay4" required placeholder="Tuliskan jawaban Anda di sini..."></textarea>
+    </div>
+
+    <div class="question">
+      <p>5. Hubungkan minimal 2 dalil Al-Quran atau Hadits yang relevan dengan objek dan aspek geografi! Jelaskan bagaimana dalil tersebut mendorong umat Islam untuk mempelajari dan menjaga bumi!</p>
+      <textarea name="Essay 5" id="essay5" required placeholder="Tuliskan jawaban Anda di sini..."></textarea>
+    </div>
+
+    <div class="result-box" id="resultBox">
+      <h3>📊 Hasil Uji Formatif</h3>
+      <div class="result-score" id="totalScore">0</div>
+      <div class="result-detail" id="resultDetail">Bagian A (PG): 0/100 | Bagian B (Essay): 0/100 (dinilai manual)</div>
+      <p style="margin-top:15px; color:#555;">Nilai essay akan dinilai secara manual oleh guru. Total maksimal: 200 poin.</p>
+    </div>
+
+    <div class="btn-group">
+      <button type="submit" class="btn btn-primary">✉️ KIRIM JAWABAN & LIHAT HASIL</button>
+      <button type="button" class="btn btn-warning" onclick="unduhPDF()">📥 UNDUH PDF LENGKAP</button>
+      <button type="button" class="btn btn-info" onclick="unduhSkor()">📊 UNDUH SKOR SAJA</button>
+      <button type="button" class="btn btn-success" onclick="kirimEmailGuru()">✉️ KIRIM EMAIL GURU</button>
+      <button type="button" class="btn btn-danger" onclick="mulaiUlang()">🔄 MULAI ULANG</button>
+    </div>
+
+  </form>
+</section>
+
+<footer>
+  <p>© 2026 Fitri Wulandari — SMA IT ABI CENTER | Geografi Kelas X</p>
+  <p>📧 <a href="mailto:fitriwulandari.4985@guru.smp.belajar.id">fitriwulandari.4985@guru.smp.belajar.id</a></p>
+  <p style="margin-top:10px; font-style:italic; opacity:0.9;">"Sesungguhnya dalam penciptaan langit dan bumi... sungguh (terdapat) tanda-tanda (kebesaran Allah) bagi kaum yang memikirkan." — QS. Al-Baqarah: 164</p>
+</footer>
+
+<script>
+  // Set tanggal otomatis
+  document.getElementById('tanggalOtomatis').value = new Date().toLocaleDateString('id-ID', {
+    weekday: 'long', year: 'numeric', month: 'long', day: 'numeric'
+  });
+  document.getElementById('tanggal').valueAsDate = new Date();
+
+  // Kunci Jawaban PG
+  const kunciJawaban = {
+    PG1: 'b',   // Bahan atau sasaran kajian geografi (geosfer)
+    PG2: 'c',   // Litosfer
+    PG3: 'b',   // Meteorologi
+    PG4: 'b',   // Sudut pandang kelingkungan
+    PG5: 'b',   // Aspek sosial geografi
+    PG6: 'd',   // Biosfer
+    PG7: 'b',   // QS. Ar-Rum: 41
+    PG8: 'c',   // Perbedaan dan persamaan karakteristik antar wilayah
+    PG9: 'b',   // Biogeografi
+    PG10: 'b'   // Melibatkan atmosfer, hidrosfer, litosfer, dan biosfer
+  };
+
+  // Hitung skor PG
+  function hitungSkorPG() {
+    let skor = 0;
+    let terjawab = 0;
+    for (let i = 1; i <= 10; i++) {
+      const jawaban = document.querySelector(`input[name="PG${i}"]:checked`);
+      if (jawaban) {
+        terjawab++;
+        if (jawaban.value === kunciJawaban[`PG${i}`]) {
+          skor += 10;
+        }
+      }
+    }
+    return { skor, terjawab };
+  }
+
+  // Validasi form sebelum submit
+  document.getElementById('quizForm').addEventListener('submit', function(e) {
+    e.preventDefault();
+    
+    const alertError = document.getElementById('alertError');
+    const alertSuccess = document.getElementById('alertSuccess');
+    
+    // Validasi data peserta
+    const nama = document.getElementById('nama').value.trim();
+    const nis = document.getElementById('nis').value.trim();
+    const kelas = document.getElementById('kelas').value;
+    const tanggal = document.getElementById('tanggal').value;
+    
+    if (!nama || !nis || !kelas || !tanggal) {
+      alertError.style.display = 'block';
+      alertError.textContent = '⚠️ Mohon lengkapi data peserta (Nama, NIS, Kelas, Tanggal)!';
+      window.scrollTo({ top: document.getElementById('quiz').offsetTop, behavior: 'smooth' });
+      return;
+    }
+    
+    // Validasi PG
+    const { skor: skorPG, terjawab } = hitungSkorPG();
+    if (terjawab < 10) {
+      alertError.style.display = 'block';
+      alertError.textContent = `⚠️ Anda baru menjawab ${terjawab} dari 10 soal pilihan ganda. Mohon lengkapi semua soal!`;
+      window.scrollTo({ top: document.getElementById('quiz').offsetTop, behavior: 'smooth' });
+      return;
+    }
+    
+    // Validasi Essay
+    let essayTerjawab = 0;
+    for (let i = 1; i <= 5; i++) {
+      const essay = document.getElementById(`essay${i}`).value.trim();
+      if (essay.length > 20) essayTerjawab++;
+    }
+    if (essayTerjawab < 5) {
+      alertError.style.display = 'block';
+      alertError.textContent = `⚠️ Mohon isi semua 5 soal essay dengan jawaban yang lengkap (minimal 20 karakter)!`;
+      window.scrollTo({ top: document.getElementById('quiz').offsetTop, behavior: 'smooth' });
+      return;
+    }
+    
+    // Tampilkan hasil
+    alertError.style.display = 'none';
+    alertSuccess.style.display = 'block';
+    
+    const resultBox = document.getElementById('resultBox');
+    const totalScore = document.getElementById('totalScore');
+    const resultDetail = document.getElementById('resultDetail');
+    
+    resultBox.style.display = 'block';
+    totalScore.textContent = skorPG + '/100';
+    resultDetail.textContent = `Bagian A (PG): ${skorPG}/100 | Bagian B (Essay): dinilai manual (maks 100) | Total Maksimal: 200`;
+    
+    // Tambahkan skor ke form untuk dikirim via email
+    const inputSkor = document.createElement('input');
+    inputSkor.type = 'hidden';
+    inputSkor.name = 'Skor Pilihan Ganda';
+    inputSkor.value = skorPG + '/100';
+    this.appendChild(inputSkor);
+    
+    const inputTotal = document.createElement('input');
+    inputTotal.type = 'hidden';
+    inputTotal.name = 'Total Skor (PG + Essay Manual)';
+    inputTotal.value = skorPG + '/100 + Essay (dinilai guru)';
+    this.appendChild(inputTotal);
+    
+    // Submit form ke FormSubmit.co
+    const formData = new FormData(this);
+    fetch('https://formsubmit.co/ajax/fitriwulandari.4985@guru.smp.belajar.id', {
+      method: 'POST',
+      body: formData
+    })
+    .then(response => response.json())
+    .then(data => {
+      console.log('Sukses:', data);
+      alertSuccess.textContent = '✅ Jawaban berhasil dikirim ke email guru! Terima kasih telah mengerjakan uji formatif.';
+    })
+    .catch(error => {
+      console.error('Error:', error);
+      alertSuccess.textContent = '⚠️ Jawaban tersimpan lokal. Silakan coba kirim ulang atau screenshot hasil.';
+    });
+    
+    window.scrollTo({ top: resultBox.offsetTop, behavior: 'smooth' });
+  });
+
+  // Unduh PDF (simulasi - membuka print dialog)
+  function unduhPDF() {
+    window.print();
+  }
+
+  // Unduh Skor saja
+  function unduhSkor() {
+    const { skor } = hitungSkorPG();
+    const nama = document.getElementById('nama').value || 'Belum diisi';
+    const nis = document.getElementById('nis').value || 'Belum diisi';
+    const kelas = document.getElementById('kelas').value || 'Belum diisi';
+    
+    const content = `
+HASIL UJI FORMATIF 2
+OBJEK DAN ASPEK GEOGRAFI
+==========================
+Nama: ${nama}
+NIS: ${nis}
+Kelas: ${kelas}
+Tanggal: ${document.getElementById('tanggal').value}
+
+SKOR PILIHAN GANDA: ${skor}/100
+SKOR ESSAY: dinilai manual (maks 100)
+TOTAL MAKSIMAL: 200
+
+Detail Jawaban PG:
+${Array.from({length: 10}, (_, i) => {
+  const jwbn = document.querySelector(`input[name="PG${i+1}"]:checked`);
+  return `PG${i+1}: ${jwbn ? jwbn.value.toUpperCase() : 'Belum dijawab'} (Kunci: ${kunciJawaban[`PG${i+1}`].toUpperCase()})`;
+}).join('\n')}
+    `.trim();
+    
+    const blob = new Blob([content], { type: 'text/plain' });
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement('a');
+    a.href = url;
+    a.download = `Skor_UjiFormatif2_${nama.replace(/\s+/g, '_')}.txt`;
+    a.click();
+    URL.revokeObjectURL(url);
+  }
+
+  // Kirim Email Guru (mailto)
+  function kirimEmailGuru() {
+    const nama = document.getElementById('nama').value || 'Belum diisi';
+    const nis = document.getElementById('nis').value || 'Belum diisi';
+    const kelas = document.getElementById('kelas').value || 'Belum diisi';
+    const { skor } = hitungSkorPG();
+    
+    const subject = encodeURIComponent(`Uji Formatif 2 - ${nama} - Kelas ${kelas}`);
+    const body = encodeURIComponent(
+      `Yth. Ibu Fitri Wulandari,\n\n` +
+      `Berikut hasil Uji Formatif 2 saya:\n\n` +
+      `Nama: ${nama}\n` +
+      `NIS: ${nis}\n` +
+      `Kelas: ${kelas}\n` +
+      `Tanggal: ${document.getElementById('tanggal').value}\n` +
+      `Skor PG: ${skor}/100\n\n` +
+      `Mohon penilaian untuk bagian essay.\n\n` +
+      `Terima kasih.`
+    );
+    
+    window.location.href = `mailto:fitriwulandari.4985@guru.smp.belajar.id?subject=${subject}&body=${body}`;
+  }
+
+  // Mulai Ulang
+  function mulaiUlang() {
+    if (confirm('Apakah Anda yakin ingin mengulang uji formatif? Semua jawaban akan dihapus.')) {
+      document.getElementById('quizForm').reset();
+      document.getElementById('resultBox').style.display = 'none';
+      document.getElementById('alertError').style.display = 'none';
+      document.getElementById('alertSuccess').style.display = 'none';
+      document.getElementById('sekolah').value = 'SMA IT ABI CENTER';
+      document.getElementById('tanggal').valueAsDate = new Date();
+      window.scrollTo({ top: document.getElementById('quiz').offsetTop, behavior: 'smooth' });
+    }
+  }
+</script>
+
+</body>
+</html>

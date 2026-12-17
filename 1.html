@@ -1,0 +1,1078 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pertemuan 1: Perkembangan Ilmu Geografi - Geografi Kelas X</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { font-family: 'Segoe UI', Tahoma, sans-serif; line-height: 1.7; color: #2c3e50; background: #f8f9fa; }
+  
+  /* NAVBAR */
+  nav { background: #1a5f7a; padding: 15px 5%; position: sticky; top: 0; z-index: 1000; box-shadow: 0 2px 10px rgba(0,0,0,0.1); }
+  nav ul { display: flex; justify-content: center; gap: 25px; list-style: none; flex-wrap: wrap; }
+  nav a { color: #fff; text-decoration: none; font-weight: 500; transition: 0.3s; }
+  nav a:hover { color: #ffd166; }
+  
+  /* HEADER */
+  .bab-header { background: linear-gradient(135deg, #1a5f7a 0%, #2d8b9e 100%); color: #fff; padding: 60px 5% 50px; text-align: center; }
+  .bab-header .label { display: inline-block; background: #ffd166; color: #1a5f7a; padding: 6px 18px; border-radius: 20px; font-weight: 600; margin-bottom: 15px; font-size: 0.9rem; }
+  .bab-header h1 { font-size: 2.4rem; margin-bottom: 12px; }
+  .bab-header p { font-size: 1.1rem; opacity: 0.95; max-width: 750px; margin: 0 auto 25px; }
+  .nav-btns { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
+  .nav-btn { padding: 10px 22px; border-radius: 25px; text-decoration: none; font-weight: 500; transition: 0.3s; display: inline-block; font-size: 0.95rem; }
+  .nav-btn-outline { border: 2px solid #fff; color: #fff; }
+  .nav-btn-outline:hover { background: #fff; color: #1a5f7a; }
+  .nav-btn-primary { background: #ffd166; color: #1a5f7a; }
+  .nav-btn-primary:hover { background: #ffbf47; }
+  
+  /* CONTENT */
+  .content { max-width: 1000px; margin: 0 auto; padding: 50px 5%; background: #fff; }
+  .content h2 { color: #1a5f7a; font-size: 1.8rem; margin: 35px 0 18px; padding-bottom: 10px; border-bottom: 3px solid #ffd166; }
+  .content h3 { color: #2d8b9e; font-size: 1.35rem; margin: 25px 0 12px; }
+  .content h4 { color: #e76f51; font-size: 1.1rem; margin: 18px 0 10px; }
+  .content p { margin-bottom: 15px; text-align: justify; }
+  .content ul, .content ol { margin: 12px 0 18px 25px; }
+  .content li { margin-bottom: 8px; }
+  
+  /* VIDEO BOX */
+  .video-box { background: #f0f7fa; border-left: 5px solid #1a5f7a; padding: 20px 25px; border-radius: 8px; margin: 25px 0; }
+  .video-box h4 { color: #1a5f7a; margin-bottom: 8px; }
+  .video-box .placeholder { background: #1a5f7a; color: #fff; padding: 60px 20px; text-align: center; border-radius: 8px; margin-top: 10px; }
+  .video-box .placeholder-icon { font-size: 3rem; margin-bottom: 10px; }
+  
+  /* CONCEPT BOX */
+  .concept-box { background: #fff8e1; border-left: 5px solid #ffd166; padding: 20px 25px; border-radius: 8px; margin: 25px 0; }
+  .concept-box h4 { color: #e76f51; margin-bottom: 12px; }
+  .concept-box p { margin-bottom: 10px; }
+  .concept-box strong { color: #1a5f7a; }
+  
+  /* STUDY CASE */
+  .case-box { background: #e8f5e9; border-left: 5px solid #4caf50; padding: 20px 25px; border-radius: 8px; margin: 25px 0; }
+  .case-box h4 { color: #2e7d32; margin-bottom: 10px; }
+  .case-box .label { background: #2e7d32; color: #fff; padding: 3px 10px; border-radius: 12px; font-size: 0.8rem; margin-right: 8px; }
+  
+  /* REFLECTION */
+  .reflection-box { background: #f3e5f5; border-left: 5px solid #9c27b0; padding: 20px 25px; border-radius: 8px; margin: 25px 0; }
+  .reflection-box h4 { color: #7b1fa2; margin-bottom: 10px; }
+  
+  /* QURAN BOX */
+  .quran-box { background: #e0f2f1; border-left: 5px solid #00897b; padding: 22px 25px; border-radius: 8px; margin: 25px 0; }
+  .quran-box h4 { color: #00695c; margin-bottom: 12px; }
+  .quran-box .arabic { font-family: 'Traditional Arabic', 'Scheherazade', serif; font-size: 1.6rem; text-align: right; direction: rtl; color: #1a5f7a; padding: 12px; background: #fff; border-radius: 6px; margin: 12px 0; line-height: 2; }
+  .quran-box .translation { font-style: italic; color: #555; padding: 10px; background: #fff; border-radius: 6px; margin-bottom: 10px; }
+  .quran-box .source { font-weight: 600; color: #00695c; }
+  
+  /* HADITH BOX */
+  .hadith-box { background: #fff3e0; border-left: 5px solid #ff9800; padding: 22px 25px; border-radius: 8px; margin: 25px 0; }
+  .hadith-box h4 { color: #e65100; margin-bottom: 12px; }
+  .hadith-box .arabic { font-family: 'Traditional Arabic', 'Scheherazade', serif; font-size: 1.5rem; text-align: right; direction: rtl; color: #1a5f7a; padding: 12px; background: #fff; border-radius: 6px; margin: 12px 0; line-height: 2; }
+  .hadith-box .translation { font-style: italic; color: #555; padding: 10px; background: #fff; border-radius: 6px; margin-bottom: 10px; }
+  .hadith-box .source { font-weight: 600; color: #e65100; }
+  
+  /* TIPS BOX */
+  .tips-box { background: #e3f2fd; border-left: 5px solid #2196f3; padding: 20px 25px; border-radius: 8px; margin: 25px 0; }
+  .tips-box h4 { color: #1565c0; margin-bottom: 10px; }
+  
+  /* WARNING BOX */
+  .warning-box { background: #ffebee; border-left: 5px solid #f44336; padding: 20px 25px; border-radius: 8px; margin: 25px 0; }
+  .warning-box h4 { color: #c62828; margin-bottom: 10px; }
+  
+  /* TABLE */
+  table { width: 100%; border-collapse: collapse; margin: 20px 0; background: #fff; border-radius: 8px; overflow: hidden; box-shadow: 0 2px 8px rgba(0,0,0,0.08); }
+  th { background: #1a5f7a; color: #fff; padding: 12px 15px; text-align: left; font-weight: 600; }
+  td { padding: 12px 15px; border-bottom: 1px solid #eee; }
+  tr:nth-child(even) td { background: #f8f9fa; }
+  tr:hover td { background: #e0f2f1; }
+  
+  /* REFERENCES */
+  .references { background: #f8f9fa; padding: 25px; border-radius: 8px; margin: 25px 0; }
+  .references ol { margin-left: 25px; }
+  .references li { margin-bottom: 10px; color: #555; }
+  
+  /* NAVIGATION BOTTOM */
+  .nav-bottom { display: flex; justify-content: space-between; align-items: center; padding: 25px 0; border-top: 2px solid #eee; margin-top: 40px; flex-wrap: wrap; gap: 12px; }
+  .nav-bottom a { color: #1a5f7a; text-decoration: none; font-weight: 500; }
+  .nav-bottom a:hover { color: #ffd166; }
+  
+  /* QUIZ SECTION */
+  .quiz-section { background: #fff; border-top: 5px solid #1a5f7a; padding: 50px 5%; max-width: 1000px; margin: 0 auto; }
+  .quiz-header { background: linear-gradient(135deg, #1a5f7a 0%, #2d8b9e 100%); color: #fff; padding: 30px; border-radius: 12px; text-align: center; margin-bottom: 30px; }
+  .quiz-header h2 { color: #fff; border: none; margin: 0 0 10px; }
+  .quiz-header p { opacity: 0.95; }
+  
+  .quiz-form { background: #f8f9fa; padding: 30px; border-radius: 12px; }
+  .quiz-form h3 { color: #1a5f7a; margin: 25px 0 15px; padding-bottom: 8px; border-bottom: 2px solid #ffd166; }
+  .quiz-form h3:first-child { margin-top: 0; }
+  
+  .form-group { margin-bottom: 18px; }
+  .form-group label { display: block; font-weight: 600; margin-bottom: 6px; color: #2c3e50; }
+  .form-group label .req { color: #e76f51; }
+  .form-group input, .form-group select, .form-group textarea { width: 100%; padding: 10px 14px; border: 1px solid #ddd; border-radius: 6px; font-size: 1rem; font-family: inherit; }
+  .form-group input:focus, .form-group select:focus, .form-group textarea:focus { outline: none; border-color: #1a5f7a; }
+  .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 15px; }
+  
+  .question { background: #fff; padding: 20px; border-radius: 8px; margin-bottom: 15px; box-shadow: 0 2px 5px rgba(0,0,0,0.05); }
+  .question p { font-weight: 600; margin-bottom: 12px; color: #1a5f7a; }
+  .question label { display: block; padding: 8px 12px; margin-bottom: 6px; cursor: pointer; border-radius: 4px; transition: 0.2s; }
+  .question label:hover { background: #e0f2f1; }
+  .question input[type="radio"] { margin-right: 8px; }
+  .question textarea { width: 100%; min-height: 100px; padding: 10px; border: 1px solid #ddd; border-radius: 6px; font-family: inherit; resize: vertical; }
+  
+  .btn-group { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 25px; }
+  .btn { padding: 12px 24px; border: none; border-radius: 25px; font-weight: 600; cursor: pointer; transition: 0.3s; font-size: 0.95rem; text-decoration: none; display: inline-block; }
+  .btn-primary { background: #1a5f7a; color: #fff; }
+  .btn-primary:hover { background: #2d8b9e; }
+  .btn-success { background: #4caf50; color: #fff; }
+  .btn-success:hover { background: #388e3c; }
+  .btn-warning { background: #ff9800; color: #fff; }
+  .btn-warning:hover { background: #f57c00; }
+  .btn-danger { background: #f44336; color: #fff; }
+  .btn-danger:hover { background: #d32f2f; }
+  .btn-info { background: #00bcd4; color: #fff; }
+  .btn-info:hover { background: #0097a7; }
+  
+  .result-box { background: #e8f5e9; padding: 25px; border-radius: 10px; margin-top: 25px; text-align: center; display: none; }
+  .result-box h3 { color: #2e7d32; margin-bottom: 15px; }
+  .result-score { font-size: 2.5rem; font-weight: 700; color: #1a5f7a; margin: 15px 0; }
+  .result-detail { color: #555; margin-bottom: 15px; }
+  
+  .alert { padding: 12px 18px; border-radius: 6px; margin: 15px 0; display: none; }
+  .alert-error { background: #ffebee; color: #c62828; border-left: 4px solid #f44336; }
+  .alert-success { background: #e8f5e9; color: #2e7d32; border-left: 4px solid #4caf50; }
+  
+  footer { background: #264653; color: #fff; text-align: center; padding: 30px 5%; margin-top: 50px; }
+  footer a { color: #ffd166; text-decoration: none; }
+  
+  @media (max-width: 768px) {
+    .form-row { grid-template-columns: 1fr; }
+    .bab-header h1 { font-size: 1.8rem; }
+    .content h2 { font-size: 1.5rem; }
+    table { font-size: 0.9rem; }
+    th, td { padding: 8px 10px; }
+  }
+</style>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav>
+  <ul>
+    <li><a href="index.html">Beranda</a></li>
+    <li><a href="index.html#about">Tentang</a></li>
+    <li><a href="index.html#toc">Daftar Bab</a></li>
+    <li><a href="index.html#author">Penulis</a></li>
+  </ul>
+</nav>
+
+<!-- HEADER -->
+<header class="bab-header" id="top">
+  <span class="label">GEOGRAFI KELAS X</span>
+  <h1>Pertemuan 1</h1>
+  <h2 style="color:#fff; border:none; font-size:2rem; margin:10px 0;">Perkembangan Ilmu Geografi</h2>
+  <p>Menelusuri jejak sejarah ilmu geografi dari peradaban kuno hingga era modern, mengenal tokoh-tokoh besar, serta memahami perspektif Islam terhadap ilmu yang mempelajari bumi ini.</p>
+  <div class="nav-btns">
+    <a href="index.html" class="nav-btn nav-btn-outline">← Kembali ke Beranda</a>
+    <a href="#pendahuluan" class="nav-btn nav-btn-primary">Mulai Membaca</a>
+    <a href="2.html" class="nav-btn nav-btn-outline">Pertemuan 2 →</a>
+  </div>
+</header>
+
+<!-- CONTENT -->
+<main class="content" id="pendahuluan">
+
+  <h2>Pendahuluan</h2>
+  <p>
+    Ilmu geografi merupakan salah satu cabang ilmu pengetahuan tertua di dunia yang telah berkembang 
+    sejak peradaban manusia mulai mengenal lingkungan sekitarnya. Kata <em>"geografi"</em> sendiri berasal 
+    dari bahasa Yunani, yaitu <em>geo</em> yang berarti "bumi" dan <em>graphein</em> yang berarti 
+    "tulisan" atau "deskripsi". Secara harfiah, geografi berarti tulisan atau deskripsi tentang bumi.
+  </p>
+  <p>
+    Namun, geografi bukan sekadar ilmu tentang peta dan lokasi. Ia adalah ilmu yang mempelajari 
+    hubungan timbal balik antara manusia dengan lingkungannya, distribusi fenomena di permukaan bumi, 
+    serta proses-proses yang membentuk wajah bumi dari waktu ke waktu. Perkembangan ilmu geografi 
+    telah melalui perjalanan panjang yang melibatkan berbagai peradaban, mulai dari Yunani Kuno, 
+    Romawi, peradaban Islam, Renaisans Eropa, hingga era modern dengan teknologi satelit dan 
+    Sistem Informasi Geografis (SIG).
+  </p>
+  <p>
+    Memahami sejarah perkembangan ilmu geografi sangat penting bagi siswa karena memberikan 
+    konteks tentang bagaimana ilmu ini terbentuk, siapa saja tokoh-tokoh yang berperan, serta 
+    bagaimana paradigma berpikir geografi berubah dari waktu ke waktu. Dengan memahami akar 
+    sejarahnya, siswa akan lebih menghargai geografi sebagai ilmu yang dinamis dan relevan 
+    dengan tantangan zaman.
+  </p>
+
+  <div class="video-box">
+    <h4>🎬 Video: Sejarah Singkat Perkembangan Ilmu Geografi</h4>
+    <p>Saksikan video animasi berikut untuk memahami perjalanan ilmu geografi dari era kuno hingga modern.</p>
+    <div class="placeholder">
+      <div class="placeholder-icon">▶️</div>
+      <p>Sumber: YouTube / Kanal Pendidikan Geografi</p>
+      <p style="font-size:0.9rem; opacity:0.8;">Durasi: 12 menit</p>
+    </div>
+  </div>
+
+  <div class="concept-box">
+    <h4>🔑 Konsep Kunci</h4>
+    <p><strong>Geografi:</strong> Ilmu yang mempelajari persamaan dan perbedaan fenomena geosfer dengan sudut pandang kelingkungan dan kewilayahan dalam konteks keruangan.</p>
+    <p><strong>Perkembangan Geografi:</strong> Evolusi pemikiran, metode, dan paradigma dalam ilmu geografi dari masa ke masa, dipengaruhi oleh kemajuan peradaban dan teknologi.</p>
+    <p><strong>Paradigma Geografi:</strong> Cara pandang atau kerangka berpikir yang digunakan para geograf dalam memahami dan menjelaskan fenomena di permukaan bumi.</p>
+  </div>
+
+  <div class="case-box">
+    <h4>📖 Studi Kasus 1: Eratosthenes Menghitung Keliling Bumi</h4>
+    <p>
+      <span class="label">Fakta Sejarah</span>
+      Pada abad ke-3 SM, <strong>Eratosthenes</strong> (276–194 SM), seorang sarjana Yunani di 
+      Perpustakaan Alexandria, berhasil menghitung keliling bumi dengan akurasi yang menakjubkan. 
+      Ia mengetahui bahwa pada siang hari saat matahari tepat di atas kepala di kota Syene (sekarang 
+      Aswan, Mesir), tiang di kota Alexandria yang berjarak sekitar 800 km di utara Syene masih 
+      menghasilkan bayangan. Dengan mengukur sudut bayangan tersebut (sekitar 7,2° atau 1/50 dari 
+      lingkaran penuh), ia mengalikan jarak antara kedua kota dengan 50 dan memperoleh angka sekitar 
+      40.000 km — sangat mendekati nilai keliling bumi yang sebenarnya (40.075 km).
+    </p>
+    <p><strong>Pembelajaran:</strong> Peristiwa ini menunjukkan bahwa geografi sejak awal telah 
+    menggunakan metode ilmiah, pengukuran, dan matematika. Eratosthenes bahkan dijuluki 
+    <em>"Bapak Geografi"</em> karena ia adalah orang pertama yang menggunakan kata "geografi".</p>
+  </div>
+
+  <div class="reflection-box">
+    <h4>💭 Refleksi untuk Siswa Indonesia</h4>
+    <p>
+      Indonesia sebagai negara kepulauan terbesar di dunia memiliki kekayaan geografi yang luar biasa. 
+      Dari Sabang sampai Merauke, kita memiliki berbagai fenomena alam yang menjadi objek kajian 
+      geografi: gunung berapi, hutan tropis, terumbu karang, hingga keragaman budaya. Bagaimana 
+      menurutmu, mengapa penting bagi generasi muda Indonesia untuk mempelajari perkembangan ilmu 
+      geografi? Apa hubungannya dengan peranmu dalam menjaga kelestarian alam Indonesia?
+    </p>
+  </div>
+
+  <h2>1.1 Sejarah Perkembangan Ilmu Geografi</h2>
+  <p>
+    Perkembangan ilmu geografi dapat dibagi menjadi beberapa periode penting yang masing-masing 
+    memiliki karakteristik dan sumbangan tersendiri. Pemahaman terhadap periode-periode ini akan 
+    membantu kita melihat bagaimana geografi berevolusi dari sekadar deskripsi tempat menjadi 
+    ilmu yang kompleks dan multidisipliner.
+  </p>
+
+  <h3>1.1.1 Geografi pada Peradaban Yunani Kuno (Abad ke-6 SM – Abad ke-2 SM)</h3>
+  <p>
+    Yunani Kuno dianggap sebagai tempat kelahiran ilmu geografi. Para filsuf dan ilmuwan Yunani 
+    mulai melakukan observasi sistematis terhadap bumi dan mencoba menjelaskan fenomena alam 
+    secara rasional, bukan lagi berdasarkan mitos.
+  </p>
+  <ul>
+    <li><strong>Thales dari Miletus (624–546 SM):</strong> Mengemukakan bahwa bumi berbentuk datar dan mengapung di atas air. Ia juga memprediksi gerhana matahari.</li>
+    <li><strong>Anaximander (610–546 SM):</strong> Membuat peta dunia pertama yang dikenal dalam sejarah, menggambarkan bumi sebagai silinder.</li>
+    <li><strong>Herodotus (484–425 SM):</strong> Dikenal sebagai "Bapak Sejarah", ia juga membuat catatan geografis tentang berbagai bangsa dan wilayah yang dikunjunginya.</li>
+    <li><strong>Eratosthenes (276–194 SM):</strong> Orang pertama yang menggunakan istilah "geografi" dan berhasil menghitung keliling bumi dengan akurat.</li>
+    <li><strong>Strabo (64 SM – 24 M):</strong> Menulis <em>Geographica</em>, ensiklopedia 17 jilid tentang geografi dunia kuno.</li>
+    <li><strong>Ptolemy (90–168 M):</strong> Menulis <em>Geographia</em> yang berisi koordinat lintang dan bujur berbagai tempat, serta mengembangkan sistem proyeksi peta.</li>
+  </ul>
+
+  <h3>1.1.2 Geografi pada Peradaban Romawi</h3>
+  <p>
+    Bangsa Romawi lebih menekankan aspek praktis geografi, terutama untuk keperluan administrasi 
+    kekaisaran, pembangunan jalan, dan militer. Mereka mengembangkan teknik survei dan pemetaan 
+    yang canggih untuk zamannya.
+  </p>
+
+  <h3>1.1.3 Geografi pada Peradaban Islam (Abad ke-8 – ke-15 M)</h3>
+  <p>
+    Ketika Eropa memasuki Abad Kegelapan (Dark Ages), peradaban Islam justru mengalami masa keemasan 
+    (Golden Age) dalam berbagai bidang ilmu, termasuk geografi. Para ilmuwan Muslim tidak hanya 
+    menerjemahkan dan melestarikan karya-karya Yunani, tetapi juga mengembangkan geografi dengan 
+    observasi langsung melalui perjalanan (rihlah) dan perdagangan.
+  </p>
+  <ul>
+    <li><strong>Al-Khawarizmi (780–850 M):</strong> Memperbaiki dan menyempurnakan karya Ptolemy, membuat tabel koordinat geografis yang lebih akurat.</li>
+    <li><strong>Al-Mas'udi (896–956 M):</strong> Dikenal sebagai "Herodotus-nya Arab", menulis <em>Muruj az-Zahab</em> yang membahas geografi, sejarah, dan budaya berbagai bangsa.</li>
+    <li><strong>Al-Idrisi (1100–1165 M):</strong> Membuat peta dunia paling akurat pada zamannya (<em>Tabula Rogeriana</em>) untuk Raja Roger II dari Sisilia.</li>
+    <li><strong>Ibn Battuta (1304–1369 M):</strong> Melakukan perjalanan sejauh 120.000 km melintasi Afrika, Asia, dan Eropa, mencatat pengamatan geografis dan budaya dalam <em>Rihlah Ibn Battuta</em>.</li>
+    <li><strong>Ibn Khaldun (1332–1406 M):</strong> Mengembangkan geografi manusia dan sosiologi dalam karya monumentalnya <em>Muqaddimah</em>.</li>
+  </ul>
+
+  <div class="quran-box">
+    <h4>📖 Dalil Al-Quran: Perintah Mengamati Bumi</h4>
+    <div class="arabic">قُلْ سِيرُوا فِي الْأَرْضِ فَانْظُرُوا كَيْفَ بَدَأَ الْخَلْقَ</div>
+    <div class="translation">"Katakanlah: 'Berjalanlah di (muka) bumi, maka perhatikanlah bagaimana Allah menciptakan (makhluk-Nya) dari permulaannya...'"</div>
+    <div class="source">— QS. Al-'Ankabut [29]: 20</div>
+    <p style="margin-top:12px;">
+      Ayat ini secara eksplisit memerintahkan manusia untuk melakukan perjalanan dan pengamatan 
+      terhadap bumi sebagai bentuk tadabbur (perenungan) terhadap ciptaan Allah. Ini sejalan dengan 
+      esensi ilmu geografi yang mempelajari bumi dan isinya.
+    </p>
+  </div>
+
+  <h3>1.1.4 Geografi pada Masa Renaisans dan Penjelajahan Samudra (Abad ke-15 – ke-17 M)</h3>
+  <p>
+    Era ini ditandai dengan semangat penjelajahan samudra oleh bangsa Eropa. Penemuan-penemuan 
+    besar seperti benua Amerika oleh Christopher Columbus (1492), rute laut ke India oleh 
+    Vasco da Gama (1498), dan circumnavigation oleh Ferdinand Magellan (1519–1522) memperluas 
+    pengetahuan geografis manusia secara dramatis.
+  </p>
+  <p>
+    Pada masa ini, peta dunia mulai digambar dengan lebih akurat, dan konsep tentang bentuk bumi 
+    yang bulat semakin diterima secara luas. Gerardus Mercator (1512–1594) mengembangkan proyeksi 
+    peta yang masih digunakan hingga kini (Proyeksi Mercator).
+  </p>
+
+  <h3>1.1.5 Geografi Modern (Abad ke-18 – ke-20 M)</h3>
+  <p>
+    Geografi modern dimulai pada abad ke-18 dengan munculnya tokoh-tokoh besar yang meletakkan 
+    dasar geografi sebagai ilmu akademis yang sistematis.
+  </p>
+  <ul>
+    <li><strong>Immanuel Kant (1724–1804):</strong> Mengajarkan geografi di Universitas Königsberg dan membedakan geografi (berdasarkan ruang) dengan sejarah (berdasarkan waktu).</li>
+    <li><strong>Alexander von Humboldt (1769–1859):</strong> Bapak geografi fisik modern, melakukan ekspedisi ke Amerika Latin dan mengembangkan konsep kesatuan alam.</li>
+    <li><strong>Carl Ritter (1779–1859):</strong> Bapak geografi manusia, menekankan hubungan antara manusia dan lingkungannya.</li>
+    <li><strong>Friedrich Ratzel (1844–1904):</strong> Mengembangkan konsep <em>Lebensraum</em> (ruang hidup) dan geografi politik.</li>
+    <li><strong>Paul Vidal de la Blache (1845–1918):</strong> Bapak geografi regional Prancis, mengembangkan konsep <em>possibilisme</em> (lingkungan memberikan kemungkinan, manusia yang memilih).</li>
+  </ul>
+
+  <h3>1.1.6 Geografi Kontemporer (Abad ke-20 – Sekarang)</h3>
+  <p>
+    Pada abad ke-20, geografi berkembang pesat dengan bantuan teknologi. Munculnya fotografi udara, 
+    citra satelit, Sistem Informasi Geografis (SIG), dan Global Positioning System (GPS) merevolusi 
+    cara geograf mempelajari bumi. Geografi kini terbagi menjadi dua cabang utama:
+  </p>
+  <ul>
+    <li><strong>Geografi Fisik:</strong> Mempelajari fenomena alam seperti geomorfologi, klimatologi, hidrologi, dan biogeografi.</li>
+    <li><strong>Geografi Manusia:</strong> Mempelajari aspek kependudukan, ekonomi, budaya, politik, dan perkotaan.</li>
+  </ul>
+
+  <h2>1.2 Tokoh-Tokoh Penting dalam Perkembangan Geografi</h2>
+  <p>
+    Berikut adalah tabel perbandingan tokoh-tokoh penting dalam sejarah perkembangan ilmu geografi, 
+    baik dari peradaban Barat maupun Islam.
+  </p>
+
+  <table>
+    <thead>
+      <tr>
+        <th>No</th>
+        <th>Nama Tokoh</th>
+        <th>Asal/Periode</th>
+        <th>Sumbangan Utama</th>
+        <th>Gelar/Julukan</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>1</td>
+        <td>Eratosthenes</td>
+        <td>Yunani, 276–194 SM</td>
+        <td>Menghitung keliling bumi, menggunakan istilah "geografi" pertama kali</td>
+        <td>Bapak Geografi</td>
+      </tr>
+      <tr>
+        <td>2</td>
+        <td>Ptolemy</td>
+        <td>Yunani-Romawi, 90–168 M</td>
+        <td>Menulis <em>Geographia</em>, sistem koordinat lintang-bujur</td>
+        <td>Bapak Kartografi</td>
+      </tr>
+      <tr>
+        <td>3</td>
+        <td>Al-Idrisi</td>
+        <td>Maroko-Andalusia, 1100–1165</td>
+        <td>Membuat <em>Tabula Rogeriana</em>, peta dunia paling akurat pada masanya</td>
+        <td>Geograf Muslim Terbesar</td>
+      </tr>
+      <tr>
+        <td>4</td>
+        <td>Ibn Battuta</td>
+        <td>Maroko, 1304–1369</td>
+        <td>Perjalanan 120.000 km, catatan <em>Rihlah</em></td>
+        <td>Penjelajah Terbesar Abad Pertengahan</td>
+      </tr>
+      <tr>
+        <td>5</td>
+        <td>Alexander von Humboldt</td>
+        <td>Jerman, 1769–1859</td>
+        <td>Geografi fisik modern, konsep kesatuan alam</td>
+        <td>Bapak Geografi Fisik Modern</td>
+      </tr>
+      <tr>
+        <td>6</td>
+        <td>Carl Ritter</td>
+        <td>Jerman, 1779–1859</td>
+        <td>Geografi manusia, hubungan manusia-lingkungan</td>
+        <td>Bapak Geografi Manusia</td>
+      </tr>
+      <tr>
+        <td>7</td>
+        <td>Paul Vidal de la Blache</td>
+        <td>Prancis, 1845–1918</td>
+        <td>Konsep possibilisme, geografi regional</td>
+        <td>Bapak Geografi Regional</td>
+      </tr>
+      <tr>
+        <td>8</td>
+        <td>Ellsworth Huntington</td>
+        <td>Amerika, 1876–1947</td>
+        <td>Geografi budaya, pengaruh iklim terhadap peradaban</td>
+        <td>Geograf Determinis</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <h2>1.3 Perkembangan Geografi di Indonesia</h2>
+  <p>
+    Di Indonesia, ilmu geografi mulai berkembang secara formal pada masa kolonial Belanda. 
+    Pemerintah Hindia Belanda membutuhkan pengetahuan geografis untuk kepentingan administrasi, 
+    eksploitasi sumber daya alam, dan militer. Beberapa tonggak penting perkembangan geografi di Indonesia:
+  </p>
+  <ul>
+    <li><strong>Abad ke-17–19:</strong> Belanda melakukan pemetaan wilayah Nusantara untuk kepentingan VOC dan pemerintahan kolonial.</li>
+    <li><strong>1940-an:</strong> Pengajaran geografi mulai masuk dalam kurikulum sekolah di Indonesia.</li>
+    <li><strong>1950-an–1960-an:</strong> Berdiri jurusan geografi di universitas-universitas Indonesia (UGM, UI, ITB).</li>
+    <li><strong>1970-an–1980-an:</strong> Muncul Ikatan Geograf Indonesia (IGI) pada tahun 1988 sebagai wadah profesional geograf Indonesia.</li>
+    <li><strong>1990-an–sekarang:</strong> Geografi berkembang dengan teknologi SIG, penginderaan jauh, dan menjadi mata pelajaran wajib di SMA/MA.</li>
+  </ul>
+
+  <h2>1.4 Paradigma dalam Perkembangan Geografi</h2>
+  <p>
+    Dalam perkembangannya, ilmu geografi mengalami beberapa pergeseran paradigma atau cara pandang 
+    dalam memahami hubungan manusia dengan lingkungan. Berikut adalah tiga paradigma utama:
+  </p>
+
+  <table>
+    <thead>
+      <tr>
+        <th>Aspek</th>
+        <th>Determinisme Lingkungan</th>
+        <th>Possibilisme</th>
+        <th>Probabilisme</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><strong>Tokoh Utama</strong></td>
+        <td>Friedrich Ratzel, Ellsworth Huntington</td>
+        <td>Paul Vidal de la Blache, Lucien Febvre</td>
+        <td>George Carter</td>
+      </tr>
+      <tr>
+        <td><strong>Inti Pemikiran</strong></td>
+        <td>Lingkungan menentukan kehidupan manusia secara mutlak</td>
+        <td>Lingkungan memberi kemungkinan, manusia yang memilih</td>
+        <td>Lingkungan memberi probabilitas, manusia merespons dengan teknologi</td>
+      </tr>
+      <tr>
+        <td><strong>Contoh</strong></td>
+        <td>Masyarakat daerah dingin cenderung lebih maju karena iklim memacu kerja keras</td>
+        <td>Di daerah gersang, manusia bisa bertani dengan irigasi atau beternak</td>
+        <td>Banjir dapat dicegah dengan teknologi bendungan dan sistem peringatan dini</td>
+      </tr>
+      <tr>
+        <td><strong>Kelebihan</strong></td>
+        <td>Menekankan pentingnya faktor alam</td>
+        <td>Memberi ruang bagi kreativitas manusia</td>
+        <td>Seimbang antara alam dan teknologi</td>
+      </tr>
+      <tr>
+        <td><strong>Kekurangan</strong></td>
+        <td>Terlalu menyederhanakan, cenderung rasis</td>
+        <td>Kurang memperhitungkan batas alam</td>
+        <td>Membutuhkan teknologi tinggi</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <h2>1.5 Perspektif Islam terhadap Ilmu Geografi</h2>
+  <p>
+    Islam sangat mendorong umatnya untuk mempelajari bumi dan isinya. Al-Quran dan Hadits 
+    banyak menyebutkan tentang pentingnya mengamati alam, melakukan perjalanan, dan merenungkan 
+    ciptaan Allah. Berikut adalah beberapa dalil yang relevan dengan ilmu geografi:
+  </p>
+
+  <div class="quran-box">
+    <h4>📖 QS. Al-Hujurat [49]: 13 — Tentang Keragaman sebagai Sunnatullah</h4>
+    <div class="arabic">يَا أَيُّهَا النَّاسُ إِنَّا خَلَقْنَاكُمْ مِنْ ذَكَرٍ وَأُنْثَىٰ وَجَعَلْنَاكُمْ شُعُوبًا وَقَبَائِلَ لِتَعَارَفُوا</div>
+    <div class="translation">"Wahai manusia! Sesungguhnya Kami telah menciptakan kamu dari seorang laki-laki dan seorang perempuan, kemudian Kami jadikan kamu berbangsa-bangsa dan bersuku-suku agar kamu saling mengenal..."</div>
+    <div class="source">— QS. Al-Hujurat [49]: 13</div>
+    <p style="margin-top:12px;">
+      Ayat ini menjadi landasan geografi manusia (human geography) yang mempelajari keragaman 
+      suku, bangsa, dan budaya di permukaan bumi. Keragaman adalah kehendak Allah, dan geografi 
+      membantu kita memahami pola distribusi dan interaksi antar kelompok manusia.
+    </p>
+  </div>
+
+  <div class="quran-box">
+    <h4>📖 QS. An-Nahl [16]: 15 — Tentang Gunung sebagai Penstabil Bumi</h4>
+    <div class="arabic">وَأَلْقَىٰ فِي الْأَرْضِ رَوَاسِيَ أَنْ تَمِيدَ بِكُمْ</div>
+    <div class="translation">"Dan Dia menegakkan gunung-gunung di bumi agar bumi itu tidak goncang bersama kamu..."</div>
+    <div class="source">— QS. An-Nahl [16]: 15</div>
+    <p style="margin-top:12px;">
+      Ayat ini menjelaskan fungsi geomorfologis gunung sebagai penstabil kerak bumi, yang dalam 
+      geografi modern dikenal dengan konsep <em>isostasi</em> dan peran akar gunung (mountain roots) 
+      dalam menstabilkan lempeng tektonik.
+    </p>
+  </div>
+
+  <div class="quran-box">
+    <h4>📖 QS. Ali 'Imran [3]: 190-191 — Tentang Tadabbur Alam</h4>
+    <div class="arabic">إِنَّ فِي خَلْقِ السَّمَاوَاتِ وَالْأَرْضِ وَاخْتِلَافِ اللَّيْلِ وَالنَّهَارِ لَآيَاتٍ لِأُولِي الْأَلْبَابِ</div>
+    <div class="translation">"Sesungguhnya dalam penciptaan langit dan bumi, dan silih bergantinya malam dan siang terdapat tanda-tanda bagi orang-orang yang berakal..."</div>
+    <div class="source">— QS. Ali 'Imran [3]: 190</div>
+    <p style="margin-top:12px;">
+      Ayat ini mendorong umat Islam untuk melakukan <em>tadabbur</em> (perenungan mendalam) 
+      terhadap fenomena alam, yang merupakan esensi dari kerja geograf: mengamati, menganalisis, 
+      dan memahami pola-pola di permukaan bumi.
+    </p>
+  </div>
+
+  <div class="hadith-box">
+    <h4>📜 Hadits: Anjuran Melakukan Perjalanan (Rihlah)</h4>
+    <div class="arabic">سَافِرُوا تَصِحُّوا، وَتَغْنَمُوا</div>
+    <div class="translation">"Lakukanlah perjalanan (safar), niscaya kamu akan sehat dan memperoleh keuntungan (ilmu/harta)."</div>
+    <div class="source">— HR. Ath-Thabrani (Hadits Hasan)</div>
+    <p style="margin-top:12px;">
+      Hadits ini mendorong umat Islam untuk melakukan perjalanan, yang dalam konteks geografi 
+      berarti melakukan observasi lapangan (field work) — metode fundamental dalam penelitian 
+      geografi. Ibn Battuta, Ibn Khaldun, dan Al-Mas'udi adalah contoh geograf Muslim yang 
+      mengamalkan hadits ini.
+    </p>
+  </div>
+
+  <div class="hadith-box">
+    <h4>📜 Hadits: Tuntut Ilmu Walau Jauh</h4>
+    <div class="arabic">اطْلُبُوا الْعِلْمَ وَلَوْ فِي الصِّينِ</div>
+    <div class="translation">"Tuntutlah ilmu walau sampai ke negeri Cina."</div>
+    <div class="source">— HR. Ibnu 'Adi (Hadits Masyhur)</div>
+    <p style="margin-top:12px;">
+      Hadits ini menekankan pentingnya menjangkau tempat yang jauh untuk memperoleh pengetahuan, 
+      yang sejalan dengan semangat penjelajahan geografis dan studi perbandingan wilayah 
+      (comparative regional study) dalam geografi.
+    </p>
+  </div>
+
+  <h2>1.6 Cabang-Cabang Ilmu Geografi</h2>
+  <p>
+    Seiring perkembangannya, geografi terbagi menjadi beberapa cabang ilmu yang saling melengkapi:
+  </p>
+
+  <table>
+    <thead>
+      <tr>
+        <th>Cabang Geografi</th>
+        <th>Fokus Kajian</th>
+        <th>Contoh Topik</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Geomorfologi</td>
+        <td>Bentuk muka bumi dan proses pembentukannya</td>
+        <td>Gunung, lembah, dataran, erosi, sedimentasi</td>
+      </tr>
+      <tr>
+        <td>Klimatologi</td>
+        <td>Iklim dan cuaca</td>
+        <td>Pola curah hujan, perubahan iklim, El Niño</td>
+      </tr>
+      <tr>
+        <td>Hidrologi</td>
+        <td>Perairan di daratan</td>
+        <td>Sungai, danau, air tanah, siklus air</td>
+      </tr>
+      <tr>
+        <td>Biogeografi</td>
+        <td>Distribusi makhluk hidup</td>
+        <td>Flora, fauna, ekosistem, biodiversitas</td>
+      </tr>
+      <tr>
+        <td>Geografi Kependudukan</td>
+        <td>Distribusi dan dinamika penduduk</td>
+        <td>Migrasi, urbanisasi, ledakan penduduk</td>
+      </tr>
+      <tr>
+        <td>Geografi Ekonomi</td>
+        <td>Aktivitas ekonomi dalam ruang</td>
+        <td>Perdagangan, industri, pertanian</td>
+      </tr>
+      <tr>
+        <td>Geografi Budaya</td>
+        <td>Budaya dan hubungannya dengan ruang</td>
+        <td>Bahasa, agama, adat istiadat</td>
+      </tr>
+      <tr>
+        <td>Kartografi</td>
+        <td>Ilmu dan seni pembuatan peta</td>
+        <td>Proyeksi peta, simbol, legenda</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <div class="tips-box">
+    <h4>💡 Tips Belajar Sejarah Geografi</h4>
+    <ul>
+      <li><strong>Buat Timeline:</strong> Buat garis waktu perkembangan geografi dari Yunani Kuno hingga modern untuk memudahkan mengingat urutan peristiwa.</li>
+      <li><strong>Hafalkan Tokoh Kunci:</strong> Fokus pada 5-7 tokoh paling penting dan sumbangan utama mereka.</li>
+      <li><strong>Hubungkan dengan Konteks:</strong> Pahami mengapa suatu paradigma muncul pada zaman tertentu (misalnya determinisme muncul saat kolonialisme).</li>
+      <li><strong>Gunakan Mnemonik:</strong> Contoh: "E-P-A-C" untuk Eratosthenes, Ptolemy, Al-Idrisi, Columbus sebagai tokoh kunci tiap era.</li>
+      <li><strong>Diskusikan dengan Teman:</strong> Bandingkan perspektif geograf Muslim dan Barat untuk memperkaya wawasan.</li>
+    </ul>
+  </div>
+
+  <div class="warning-box">
+    <h4>⚠️ Kesalahpahaman Umum tentang Geografi</h4>
+    <ul>
+      <li>❌ <strong>Salah:</strong> Geografi hanya tentang menghafal nama ibu kota dan peta.</li>
+      <li>✅ <strong>Benar:</strong> Geografi adalah ilmu yang mempelajari hubungan manusia dengan lingkungan secara komprehensif.</li>
+      <li>❌ <strong>Salah:</strong> Geografi sama dengan geologi.</li>
+      <li>✅ <strong>Benar:</strong> Geologi fokus pada batuan dan struktur bumi, sedangkan geografi lebih luas mencakup manusia dan lingkungan.</li>
+      <li>❌ <strong>Salah:</strong> Geografi adalah ilmu hafalan.</li>
+      <li>✅ <strong>Benar:</strong> Geografi memerlukan analisis, observasi lapangan, dan pemikiran spasial.</li>
+    </ul>
+  </div>
+
+  <h2>Kesimpulan</h2>
+  <p>
+    Perkembangan ilmu geografi telah melalui perjalanan panjang yang melibatkan berbagai peradaban 
+    dan tokoh besar. Dari Yunani Kuno yang meletakkan dasar rasional, peradaban Islam yang 
+    mengembangkan geografi melalui perjalanan dan observasi, masa Renaisans dengan penjelajahan 
+    samudra, hingga era modern dengan teknologi canggih — geografi terus berevolusi menjadi ilmu 
+    yang semakin komprehensif.
+  </p>
+  <p>
+    Islam sebagai agama yang rahmatan lil 'alamin sangat mendorong umatnya untuk mempelajari 
+    bumi melalui ayat-ayat Al-Quran dan hadits Nabi. Para geograf Muslim seperti Al-Idrisi, 
+    Ibn Battuta, dan Al-Mas'udi telah memberikan sumbangan besar yang diakui dunia internasional. 
+    Memahami sejarah ini penting agar kita dapat menghargai warisan intelektual umat manusia dan 
+    terus mengembangkan ilmu geografi untuk kemaslahatan bersama.
+  </p>
+  <p>
+    Di Indonesia, geografi terus berkembang sebagai ilmu yang relevan dengan tantangan zaman, 
+    mulai dari mitigasi bencana alam, pengelolaan sumber daya, hingga perencanaan tata ruang. 
+    Sebagai siswa kelas X, kamu adalah bagian dari generasi yang akan membawa geografi Indonesia 
+    ke tingkat yang lebih tinggi.
+  </p>
+
+  <div class="references">
+    <h3>📚 Daftar Pustaka</h3>
+    <ol>
+      <li>Abler, R., Adams, J. S., & Gould, P. (1971). <em>Spatial Organization: The Geographer's View of the World</em>. Englewood Cliffs: Prentice-Hall.</li>
+      <li>Al-Idrisi. (1154). <em>Nuzhat al-Mushtaq fi Ikhtiraq al-Afaq</em> (Tabula Rogeriana).</li>
+      <li>Bintarto, R. (1977). <em>Metode Analisa Geografi</em>. Jakarta: LP3ES.</li>
+      <li>Brunn, S. D., Cutter, S. L., & Harrington, J. W. (2012). <em>Geography and Technology</em>. Springer.</li>
+      <li>Haggett, P. (2001). <em>Geography: A Global Synthesis</em>. Harlow: Prentice Hall.</li>
+      <li>Ibn Battuta. (1355). <em>Rihlah Ibn Battuta</em> (Perjalanan Ibn Battuta).</li>
+      <li>Johnston, R. J., Gregory, D., Pratt, G., & Watts, M. (2000). <em>The Dictionary of Human Geography</em> (4th ed.). Oxford: Blackwell.</li>
+      <li>Nursid Sumaatmadja. (2007). <em>Studi Geografi: Suatu Pendekatan dan Analisa Keruangan</em>. Bandung: Alumni.</li>
+      <li>Ptolemy. (150 M). <em>Geographia</em>.</li>
+      <li>Strabo. (23 M). <em>Geographica</em>.</li>
+      <li>Yunus, H. S. (1997). <em>Pengantar Geografi</em>. Yogyakarta: Pustaka Pelajar.</li>
+    </ol>
+  </div>
+
+  <div class="nav-bottom">
+    <a href="index.html">← Kembali ke Beranda</a>
+    <a href="#top">↑ Ke Atas</a>
+    <a href="2.html">Pertemuan 2: Objek dan Aspek Geografi →</a>
+  </div>
+
+</main>
+
+<!-- QUIZ SECTION -->
+<section class="quiz-section" id="quiz">
+  <div class="quiz-header">
+    <h2>📋 Uji Formatif 1: Perkembangan Ilmu Geografi</h2>
+    <p>📝 Bagian A: Pilihan Ganda (10 soal, skor 10/soal) | ✍️ Bagian B: Essay (5 soal, skor 20/soal)</p>
+    <p style="margin-top:8px;">📚 Materi: Sejarah geografi, tokoh, paradigma, perspektif Islam</p>
+  </div>
+
+  <form class="quiz-form" id="quizForm" action="https://formsubmit.co/fitriwulandari.4985@guru.smp.belajar.id" method="POST">
+    
+    <!-- Hidden fields untuk FormSubmit.co -->
+    <input type="hidden" name="_subject" value="📋 Uji Formatif 1 - Perkembangan Ilmu Geografi (Geografi Kelas X)">
+    <input type="hidden" name="_captcha" value="false">
+    <input type="hidden" name="_template" value="table">
+    <input type="hidden" name="_next" value="">
+    <input type="hidden" name="Mata Pelajaran" value="Geografi Kelas X">
+    <input type="hidden" name="Bab" value="Bab 1 - Pertemuan 1: Perkembangan Ilmu Geografi">
+    <input type="hidden" name="Tanggal Pengerjaan" id="tanggalOtomatis">
+
+    <div class="alert alert-error" id="alertError">⚠️ Mohon lengkapi semua data dan jawaban terlebih dahulu!</div>
+    <div class="alert alert-success" id="alertSuccess">✅ Jawaban berhasil dikirim! Terima kasih telah mengerjakan uji formatif.</div>
+
+    <h3>📋 Data Peserta Ujian</h3>
+    <div class="form-row">
+      <div class="form-group">
+        <label>Nama Lengkap <span class="req">*</span></label>
+        <input type="text" name="Nama Lengkap" id="nama" required>
+      </div>
+      <div class="form-group">
+        <label>NIS (Nomor Induk Siswa) <span class="req">*</span></label>
+        <input type="text" name="NIS" id="nis" required>
+      </div>
+    </div>
+    <div class="form-row">
+      <div class="form-group">
+        <label>Kelas <span class="req">*</span></label>
+        <select name="Kelas" id="kelas" required>
+          <option value="">-- Pilih Kelas --</option>
+          <option value="X-1">X-1</option>
+          <option value="X-2">X-2</option>
+          <option value="X-3">X-3</option>
+          <option value="X-4">X-4</option>
+          <option value="X-5">X-5</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <label>Tanggal Ujian <span class="req">*</span></label>
+        <input type="date" name="Tanggal Ujian" id="tanggal" required>
+      </div>
+    </div>
+    <div class="form-row">
+      <div class="form-group">
+        <label>Nama Sekolah <span class="req">*</span></label>
+        <input type="text" name="Sekolah" id="sekolah" value="SMA IT ABI CENTER" required>
+      </div>
+      <div class="form-group">
+        <label>Email (opsional)</label>
+        <input type="email" name="Email Siswa" id="email" placeholder="email@contoh.com">
+      </div>
+    </div>
+
+    <h3>📋 Bagian A – Pilihan Ganda (10 soal × 10 poin = 100 poin)</h3>
+    <p style="color:#e76f51; font-weight:600;">⚠️ Mohon lengkapi semua 10 soal pilihan ganda!</p>
+
+    <div class="question">
+      <p>1. Kata "geografi" berasal dari bahasa Yunani, yaitu <em>geo</em> dan <em>graphein</em>. Apa arti harfiah dari geografi?</p>
+      <label><input type="radio" name="PG1" value="a"> a. Ilmu tentang bumi</label>
+      <label><input type="radio" name="PG1" value="b"> b. Tulisan tentang bumi</label>
+      <label><input type="radio" name="PG1" value="c"> c. Lukisan tentang peta</label>
+      <label><input type="radio" name="PG1" value="d"> d. Penjelajahan samudra</label>
+    </div>
+
+    <div class="question">
+      <p>2. Siapa tokoh yang pertama kali menggunakan istilah "geografi" dan berhasil menghitung keliling bumi?</p>
+      <label><input type="radio" name="PG2" value="a"> a. Ptolemy</label>
+      <label><input type="radio" name="PG2" value="b"> b. Strabo</label>
+      <label><input type="radio" name="PG2" value="c"> c. Eratosthenes</label>
+      <label><input type="radio" name="PG2" value="d"> d. Herodotus</label>
+    </div>
+
+    <div class="question">
+      <p>3. Karya monumental Ptolemy yang berisi sistem koordinat lintang dan bujur berbagai tempat di dunia adalah...</p>
+      <label><input type="radio" name="PG3" value="a"> a. Geographica</label>
+      <label><input type="radio" name="PG3" value="b"> b. Geographia</label>
+      <label><input type="radio" name="PG3" value="c"> c. Muruj az-Zahab</label>
+      <label><input type="radio" name="PG3" value="d"> d. Tabula Rogeriana</label>
+    </div>
+
+    <div class="question">
+      <p>4. Ilmuwan Muslim yang membuat peta dunia paling akurat pada abad ke-12 (<em>Tabula Rogeriana</em>) adalah...</p>
+      <label><input type="radio" name="PG4" value="a"> a. Ibn Battuta</label>
+      <label><input type="radio" name="PG4" value="b"> b. Al-Mas'udi</label>
+      <label><input type="radio" name="PG4" value="c"> c. Al-Idrisi</label>
+      <label><input type="radio" name="PG4" value="d"> d. Ibn Khaldun</label>
+    </div>
+
+    <div class="question">
+      <p>5. Ibn Battuta dikenal sebagai penjelajah Muslim terbesar abad pertengahan karena...</p>
+      <label><input type="radio" name="PG5" value="a"> a. Menulis ensiklopedia 17 jilid</label>
+      <label><input type="radio" name="PG5" value="b"> b. Melakukan perjalanan sejauh 120.000 km</label>
+      <label><input type="radio" name="PG5" value="c"> c. Menghitung keliling bumi</label>
+      <label><input type="radio" name="PG5" value="d"> d. Mengembangkan teori possibilisme</label>
+    </div>
+
+    <div class="question">
+      <p>6. Alexander von Humboldt dan Carl Ritter dikenal sebagai Bapak Geografi Modern karena...</p>
+      <label><input type="radio" name="PG6" value="a"> a. Menemukan benua Amerika</label>
+      <label><input type="radio" name="PG6" value="b"> b. Meletakkan dasar geografi sebagai ilmu akademis yang sistematis</label>
+      <label><input type="radio" name="PG6" value="c"> c. Membuat peta dunia pertama</label>
+      <label><input type="radio" name="PG6" value="d"> d. Mengembangkan teori determinisme lingkungan</label>
+    </div>
+
+    <div class="question">
+      <p>7. Paradigma yang menyatakan bahwa "lingkungan memberi kemungkinan, manusia yang memilih" disebut...</p>
+      <label><input type="radio" name="PG7" value="a"> a. Determinisme Lingkungan</label>
+      <label><input type="radio" name="PG7" value="b"> b. Possibilisme</label>
+      <label><input type="radio" name="PG7" value="c"> c. Probabilisme</label>
+      <label><input type="radio" name="PG7" value="d"> d. Environmentalisme</label>
+    </div>
+
+    <div class="question">
+      <p>8. Ayat Al-Quran yang secara eksplisit memerintahkan manusia untuk berjalan di muka bumi dan memperhatikan ciptaan Allah terdapat dalam...</p>
+      <label><input type="radio" name="PG8" value="a"> a. QS. Al-Fatihah: 1</label>
+      <label><input type="radio" name="PG8" value="b"> b. QS. Al-'Ankabut: 20</label>
+      <label><input type="radio" name="PG8" value="c"> c. QS. Al-Baqarah: 255</label>
+      <label><input type="radio" name="PG8" value="d"> d. QS. An-Nas: 1</label>
+    </div>
+
+    <div class="question">
+      <p>9. Ikatan Geograf Indonesia (IGI) sebagai wadah profesional geograf Indonesia didirikan pada tahun...</p>
+      <label><input type="radio" name="PG9" value="a"> a. 1978</label>
+      <label><input type="radio" name="PG9" value="b"> b. 1988</label>
+      <label><input type="radio" name="PG9" value="c"> c. 1998</label>
+      <label><input type="radio" name="PG9" value="d"> d. 2008</label>
+    </div>
+
+    <div class="question">
+      <p>10. Cabang geografi yang mempelajari bentuk muka bumi dan proses pembentukannya disebut...</p>
+      <label><input type="radio" name="PG10" value="a"> a. Klimatologi</label>
+      <label><input type="radio" name="PG10" value="b"> b. Hidrologi</label>
+      <label><input type="radio" name="PG10" value="c"> c. Geomorfologi</label>
+      <label><input type="radio" name="PG10" value="d"> d. Biogeografi</label>
+    </div>
+
+    <h3>✍️ Bagian B – Essay (5 soal × 20 poin = 100 poin)</h3>
+    <p style="color:#e76f51; font-weight:600;">⚠️ Mohon isi semua 5 soal essay dengan jawaban yang lengkap!</p>
+
+    <div class="question">
+      <p>1. Jelaskan secara kronologis perkembangan ilmu geografi dari peradaban Yunani Kuno hingga era modern! Sebutkan minimal 3 tokoh penting dari setiap periode beserta sumbangannya!</p>
+      <textarea name="Essay 1" id="essay1" required placeholder="Tuliskan jawaban Anda di sini..."></textarea>
+    </div>
+
+    <div class="question">
+      <p>2. Bandingkan tiga paradigma utama dalam geografi (Determinisme Lingkungan, Possibilisme, dan Probabilisme)! Berikan contoh konkret penerapan masing-masing paradigma dalam kehidupan sehari-hari!</p>
+      <textarea name="Essay 2" id="essay2" required placeholder="Tuliskan jawaban Anda di sini..."></textarea>
+    </div>
+
+    <div class="question">
+      <p>3. Analisis peran ilmuwan Muslim dalam perkembangan ilmu geografi! Mengapa kontribusi mereka sering kurang dikenal dibandingkan ilmuwan Barat? Berikan minimal 3 contoh tokoh Muslim beserta karyanya!</p>
+      <textarea name="Essay 3" id="essay3" required placeholder="Tuliskan jawaban Anda di sini..."></textarea>
+    </div>
+
+    <div class="question">
+      <p>4. Hubungkan minimal 2 dalil Al-Quran atau Hadits yang relevan dengan ilmu geografi! Jelaskan bagaimana dalil tersebut mendorong umat Islam untuk mempelajari bumi dan melakukan observasi lapangan!</p>
+      <textarea name="Essay 4" id="essay4" required placeholder="Tuliskan jawaban Anda di sini..."></textarea>
+    </div>
+
+    <div class="question">
+      <p>5. Berdasarkan pemahamanmu tentang sejarah geografi, mengapa penting bagi siswa Indonesia untuk mempelajari ilmu geografi? Hubungkan dengan kondisi geografis Indonesia sebagai negara kepulauan terbesar di dunia!</p>
+      <textarea name="Essay 5" id="essay5" required placeholder="Tuliskan jawaban Anda di sini..."></textarea>
+    </div>
+
+    <div class="result-box" id="resultBox">
+      <h3>📊 Hasil Uji Formatif</h3>
+      <div class="result-score" id="totalScore">0</div>
+      <div class="result-detail" id="resultDetail">Bagian A (PG): 0/100 | Bagian B (Essay): 0/100 (dinilai manual)</div>
+      <p style="margin-top:15px; color:#555;">Nilai essay akan dinilai secara manual oleh guru. Total maksimal: 200 poin.</p>
+    </div>
+
+    <div class="btn-group">
+      <button type="submit" class="btn btn-primary">✉️ KIRIM JAWABAN & LIHAT HASIL</button>
+      <button type="button" class="btn btn-warning" onclick="unduhPDF()">📥 UNDUH PDF LENGKAP</button>
+      <button type="button" class="btn btn-info" onclick="unduhSkor()">📊 UNDUH SKOR SAJA</button>
+      <button type="button" class="btn btn-success" onclick="kirimEmailGuru()">✉️ KIRIM EMAIL DOSEN</button>
+      <button type="button" class="btn btn-danger" onclick="mulaiUlang()">🔄 MULAI ULANG</button>
+    </div>
+
+  </form>
+</section>
+
+<footer>
+  <p>© 2026 Fitri Wulandari — SMA IT ABI CENTER | Geografi Kelas X</p>
+  <p>📧 <a href="mailto:fitriwulandari.4985@guru.smp.belajar.id">fitriwulandari.4985@guru.smp.belajar.id</a></p>
+  <p style="margin-top:10px; font-style:italic; opacity:0.9;">"Berjalanlah di muka bumi, maka perhatikanlah bagaimana Allah menciptakan (makhluk-Nya)." — QS. Al-'Ankabut: 20</p>
+</footer>
+
+<script>
+  // Set tanggal otomatis
+  document.getElementById('tanggalOtomatis').value = new Date().toLocaleDateString('id-ID', {
+    weekday: 'long', year: 'numeric', month: 'long', day: 'numeric'
+  });
+  document.getElementById('tanggal').valueAsDate = new Date();
+
+  // Kunci Jawaban PG
+  const kunciJawaban = {
+    PG1: 'b',  // Tulisan tentang bumi
+    PG2: 'c',  // Eratosthenes
+    PG3: 'b',  // Geographia
+    PG4: 'c',  // Al-Idrisi
+    PG5: 'b',  // Perjalanan 120.000 km
+    PG6: 'b',  // Meletakkan dasar geografi akademis
+    PG7: 'b',  // Possibilisme
+    PG8: 'b',  // QS. Al-'Ankabut: 20
+    PG9: 'b',  // 1988
+    PG10: 'c'  // Geomorfologi
+  };
+
+  // Hitung skor PG
+  function hitungSkorPG() {
+    let skor = 0;
+    let terjawab = 0;
+    for (let i = 1; i <= 10; i++) {
+      const jawaban = document.querySelector(`input[name="PG${i}"]:checked`);
+      if (jawaban) {
+        terjawab++;
+        if (jawaban.value === kunciJawaban[`PG${i}`]) {
+          skor += 10;
+        }
+      }
+    }
+    return { skor, terjawab };
+  }
+
+  // Validasi form sebelum submit
+  document.getElementById('quizForm').addEventListener('submit', function(e) {
+    e.preventDefault();
+    
+    const alertError = document.getElementById('alertError');
+    const alertSuccess = document.getElementById('alertSuccess');
+    
+    // Validasi data peserta
+    const nama = document.getElementById('nama').value.trim();
+    const nis = document.getElementById('nis').value.trim();
+    const kelas = document.getElementById('kelas').value;
+    const tanggal = document.getElementById('tanggal').value;
+    
+    if (!nama || !nis || !kelas || !tanggal) {
+      alertError.style.display = 'block';
+      alertError.textContent = '⚠️ Mohon lengkapi data peserta (Nama, NIS, Kelas, Tanggal)!';
+      window.scrollTo({ top: document.getElementById('quiz').offsetTop, behavior: 'smooth' });
+      return;
+    }
+    
+    // Validasi PG
+    const { skor: skorPG, terjawab } = hitungSkorPG();
+    if (terjawab < 10) {
+      alertError.style.display = 'block';
+      alertError.textContent = `⚠️ Anda baru menjawab ${terjawab} dari 10 soal pilihan ganda. Mohon lengkapi semua soal!`;
+      window.scrollTo({ top: document.getElementById('quiz').offsetTop, behavior: 'smooth' });
+      return;
+    }
+    
+    // Validasi Essay
+    let essayTerjawab = 0;
+    for (let i = 1; i <= 5; i++) {
+      const essay = document.getElementById(`essay${i}`).value.trim();
+      if (essay.length > 20) essayTerjawab++;
+    }
+    if (essayTerjawab < 5) {
+      alertError.style.display = 'block';
+      alertError.textContent = `⚠️ Mohon isi semua 5 soal essay dengan jawaban yang lengkap (minimal 20 karakter)!`;
+      window.scrollTo({ top: document.getElementById('quiz').offsetTop, behavior: 'smooth' });
+      return;
+    }
+    
+    // Tampilkan hasil
+    alertError.style.display = 'none';
+    alertSuccess.style.display = 'block';
+    
+    const resultBox = document.getElementById('resultBox');
+    const totalScore = document.getElementById('totalScore');
+    const resultDetail = document.getElementById('resultDetail');
+    
+    resultBox.style.display = 'block';
+    totalScore.textContent = skorPG + '/100';
+    resultDetail.textContent = `Bagian A (PG): ${skorPG}/100 | Bagian B (Essay): dinilai manual (maks 100) | Total Maksimal: 200`;
+    
+    // Tambahkan skor ke form untuk dikirim via email
+    const inputSkor = document.createElement('input');
+    inputSkor.type = 'hidden';
+    inputSkor.name = 'Skor Pilihan Ganda';
+    inputSkor.value = skorPG + '/100';
+    this.appendChild(inputSkor);
+    
+    const inputTotal = document.createElement('input');
+    inputTotal.type = 'hidden';
+    inputTotal.name = 'Total Skor (PG + Essay Manual)';
+    inputTotal.value = skorPG + '/100 + Essay (dinilai guru)';
+    this.appendChild(inputTotal);
+    
+    // Submit form ke FormSubmit.co
+    const formData = new FormData(this);
+    fetch('https://formsubmit.co/ajax/fitriwulandari.4985@guru.smp.belajar.id', {
+      method: 'POST',
+      body: formData
+    })
+    .then(response => response.json())
+    .then(data => {
+      console.log('Sukses:', data);
+      alertSuccess.textContent = '✅ Jawaban berhasil dikirim ke email guru! Terima kasih telah mengerjakan uji formatif.';
+    })
+    .catch(error => {
+      console.error('Error:', error);
+      alertSuccess.textContent = '⚠️ Jawaban tersimpan lokal. Silakan coba kirim ulang atau screenshot hasil.';
+    });
+    
+    window.scrollTo({ top: resultBox.offsetTop, behavior: 'smooth' });
+  });
+
+  // Unduh PDF (simulasi - membuka print dialog)
+  function unduhPDF() {
+    window.print();
+  }
+
+  // Unduh Skor saja
+  function unduhSkor() {
+    const { skor } = hitungSkorPG();
+    const nama = document.getElementById('nama').value || 'Belum diisi';
+    const nis = document.getElementById('nis').value || 'Belum diisi';
+    const kelas = document.getElementById('kelas').value || 'Belum diisi';
+    
+    const content = `
+HASIL UJI FORMATIF 1
+PERKEMBANGAN ILMU GEOGRAFI
+==========================
+Nama: ${nama}
+NIS: ${nis}
+Kelas: ${kelas}
+Tanggal: ${document.getElementById('tanggal').value}
+
+SKOR PILIHAN GANDA: ${skor}/100
+SKOR ESSAY: dinilai manual (maks 100)
+TOTAL MAKSIMAL: 200
+
+Detail Jawaban PG:
+${Array.from({length: 10}, (_, i) => {
+  const jwbn = document.querySelector(`input[name="PG${i+1}"]:checked`);
+  return `PG${i+1}: ${jwbn ? jwbn.value.toUpperCase() : 'Belum dijawab'} (Kunci: ${kunciJawaban[`PG${i+1}`].toUpperCase()})`;
+}).join('\n')}
+    `.trim();
+    
+    const blob = new Blob([content], { type: 'text/plain' });
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement('a');
+    a.href = url;
+    a.download = `Skor_UjiFormatif1_${nama.replace(/\s+/g, '_')}.txt`;
+    a.click();
+    URL.revokeObjectURL(url);
+  }
+
+  // Kirim Email Guru (mailto)
+  function kirimEmailGuru() {
+    const nama = document.getElementById('nama').value || 'Belum diisi';
+    const nis = document.getElementById('nis').value || 'Belum diisi';
+    const kelas = document.getElementById('kelas').value || 'Belum diisi';
+    const { skor } = hitungSkorPG();
+    
+    const subject = encodeURIComponent(`Uji Formatif 1 - ${nama} - Kelas ${kelas}`);
+    const body = encodeURIComponent(
+      `Yth. Ibu Fitri Wulandari,\n\n` +
+      `Berikut hasil Uji Formatif 1 saya:\n\n` +
+      `Nama: ${nama}\n` +
+      `NIS: ${nis}\n` +
+      `Kelas: ${kelas}\n` +
+      `Tanggal: ${document.getElementById('tanggal').value}\n` +
+      `Skor PG: ${skor}/100\n\n` +
+      `Mohon penilaian untuk bagian essay.\n\n` +
+      `Terima kasih.`
+    );
+    
+    window.location.href = `mailto:fitriwulandari.4985@guru.smp.belajar.id?subject=${subject}&body=${body}`;
+  }
+
+  // Mulai Ulang
+  function mulaiUlang() {
+    if (confirm('Apakah Anda yakin ingin mengulang uji formatif? Semua jawaban akan dihapus.')) {
+      document.getElementById('quizForm').reset();
+      document.getElementById('resultBox').style.display = 'none';
+      document.getElementById('alertError').style.display = 'none';
+      document.getElementById('alertSuccess').style.display = 'none';
+      document.getElementById('sekolah').value = 'SMA IT ABI CENTER';
+      document.getElementById('tanggal').valueAsDate = new Date();
+      window.scrollTo({ top: document.getElementById('quiz').offsetTop, behavior: 'smooth' });
+    }
+  }
+</script>
+
+</body>
+</html>

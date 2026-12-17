@@ -1,0 +1,1348 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pertemuan 3: Ruang Lingkup Geografi - Geografi Kelas X</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { font-family: 'Segoe UI', Tahoma, sans-serif; line-height: 1.7; color: #2c3e50; background: #f8f9fa; }
+  
+  /* NAVBAR */
+  nav { background: #1a5f7a; padding: 15px 5%; position: sticky; top: 0; z-index: 1000; box-shadow: 0 2px 10px rgba(0,0,0,0.1); }
+  nav ul { display: flex; justify-content: center; gap: 25px; list-style: none; flex-wrap: wrap; }
+  nav a { color: #fff; text-decoration: none; font-weight: 500; transition: 0.3s; }
+  nav a:hover { color: #ffd166; }
+  
+  /* HEADER */
+  .bab-header { background: linear-gradient(135deg, #1a5f7a 0%, #2d8b9e 100%); color: #fff; padding: 60px 5% 50px; text-align: center; }
+  .bab-header .label { display: inline-block; background: #ffd166; color: #1a5f7a; padding: 6px 18px; border-radius: 20px; font-weight: 600; margin-bottom: 15px; font-size: 0.9rem; }
+  .bab-header h1 { font-size: 2.4rem; margin-bottom: 12px; }
+  .bab-header p { font-size: 1.1rem; opacity: 0.95; max-width: 750px; margin: 0 auto 25px; }
+  .nav-btns { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
+  .nav-btn { padding: 10px 22px; border-radius: 25px; text-decoration: none; font-weight: 500; transition: 0.3s; display: inline-block; font-size: 0.95rem; }
+  .nav-btn-outline { border: 2px solid #fff; color: #fff; }
+  .nav-btn-outline:hover { background: #fff; color: #1a5f7a; }
+  .nav-btn-primary { background: #ffd166; color: #1a5f7a; }
+  .nav-btn-primary:hover { background: #ffbf47; }
+  
+  /* CONTENT */
+  .content { max-width: 1000px; margin: 0 auto; padding: 50px 5%; background: #fff; }
+  .content h2 { color: #1a5f7a; font-size: 1.8rem; margin: 35px 0 18px; padding-bottom: 10px; border-bottom: 3px solid #ffd166; }
+  .content h3 { color: #2d8b9e; font-size: 1.35rem; margin: 25px 0 12px; }
+  .content h4 { color: #e76f51; font-size: 1.1rem; margin: 18px 0 10px; }
+  .content p { margin-bottom: 15px; text-align: justify; }
+  .content ul, .content ol { margin: 12px 0 18px 25px; }
+  .content li { margin-bottom: 8px; }
+  
+  /* VIDEO BOX */
+  .video-box { background: #f0f7fa; border-left: 5px solid #1a5f7a; padding: 20px 25px; border-radius: 8px; margin: 25px 0; }
+  .video-box h4 { color: #1a5f7a; margin-bottom: 8px; }
+  .video-box .placeholder { background: #1a5f7a; color: #fff; padding: 60px 20px; text-align: center; border-radius: 8px; margin-top: 10px; }
+  .video-box .placeholder-icon { font-size: 3rem; margin-bottom: 10px; }
+  
+  /* CONCEPT BOX */
+  .concept-box { background: #fff8e1; border-left: 5px solid #ffd166; padding: 20px 25px; border-radius: 8px; margin: 25px 0; }
+  .concept-box h4 { color: #e76f51; margin-bottom: 12px; }
+  .concept-box p { margin-bottom: 10px; }
+  .concept-box strong { color: #1a5f7a; }
+  
+  /* STUDY CASE */
+  .case-box { background: #e8f5e9; border-left: 5px solid #4caf50; padding: 20px 25px; border-radius: 8px; margin: 25px 0; }
+  .case-box h4 { color: #2e7d32; margin-bottom: 10px; }
+  .case-box .label { background: #2e7d32; color: #fff; padding: 3px 10px; border-radius: 12px; font-size: 0.8rem; margin-right: 8px; }
+  
+  /* REFLECTION */
+  .reflection-box { background: #f3e5f5; border-left: 5px solid #9c27b0; padding: 20px 25px; border-radius: 8px; margin: 25px 0; }
+  .reflection-box h4 { color: #7b1fa2; margin-bottom: 10px; }
+  
+  /* QURAN BOX */
+  .quran-box { background: #e0f2f1; border-left: 5px solid #00897b; padding: 22px 25px; border-radius: 8px; margin: 25px 0; }
+  .quran-box h4 { color: #00695c; margin-bottom: 12px; }
+  .quran-box .arabic { font-family: 'Traditional Arabic', 'Scheherazade', serif; font-size: 1.6rem; text-align: right; direction: rtl; color: #1a5f7a; padding: 12px; background: #fff; border-radius: 6px; margin: 12px 0; line-height: 2; }
+  .quran-box .translation { font-style: italic; color: #555; padding: 10px; background: #fff; border-radius: 6px; margin-bottom: 10px; }
+  .quran-box .source { font-weight: 600; color: #00695c; }
+  
+  /* HADITH BOX */
+  .hadith-box { background: #fff3e0; border-left: 5px solid #ff9800; padding: 22px 25px; border-radius: 8px; margin: 25px 0; }
+  .hadith-box h4 { color: #e65100; margin-bottom: 12px; }
+  .hadith-box .arabic { font-family: 'Traditional Arabic', 'Scheherazade', serif; font-size: 1.5rem; text-align: right; direction: rtl; color: #1a5f7a; padding: 12px; background: #fff; border-radius: 6px; margin: 12px 0; line-height: 2; }
+  .hadith-box .translation { font-style: italic; color: #555; padding: 10px; background: #fff; border-radius: 6px; margin-bottom: 10px; }
+  .hadith-box .source { font-weight: 600; color: #e65100; }
+  
+  /* TIPS BOX */
+  .tips-box { background: #e3f2fd; border-left: 5px solid #2196f3; padding: 20px 25px; border-radius: 8px; margin: 25px 0; }
+  .tips-box h4 { color: #1565c0; margin-bottom: 10px; }
+  
+  /* WARNING BOX */
+  .warning-box { background: #ffebee; border-left: 5px solid #f44336; padding: 20px 25px; border-radius: 8px; margin: 25px 0; }
+  .warning-box h4 { color: #c62828; margin-bottom: 10px; }
+  
+  /* TABLE */
+  table { width: 100%; border-collapse: collapse; margin: 20px 0; background: #fff; border-radius: 8px; overflow: hidden; box-shadow: 0 2px 8px rgba(0,0,0,0.08); }
+  th { background: #1a5f7a; color: #fff; padding: 12px 15px; text-align: left; font-weight: 600; }
+  td { padding: 12px 15px; border-bottom: 1px solid #eee; }
+  tr:nth-child(even) td { background: #f8f9fa; }
+  tr:hover td { background: #e0f2f1; }
+  
+  /* REFERENCES */
+  .references { background: #f8f9fa; padding: 25px; border-radius: 8px; margin: 25px 0; }
+  .references ol { margin-left: 25px; }
+  .references li { margin-bottom: 10px; color: #555; }
+  
+  /* NAVIGATION BOTTOM */
+  .nav-bottom { display: flex; justify-content: space-between; align-items: center; padding: 25px 0; border-top: 2px solid #eee; margin-top: 40px; flex-wrap: wrap; gap: 12px; }
+  .nav-bottom a { color: #1a5f7a; text-decoration: none; font-weight: 500; }
+  .nav-bottom a:hover { color: #ffd166; }
+  
+  /* QUIZ SECTION */
+  .quiz-section { background: #fff; border-top: 5px solid #1a5f7a; padding: 50px 5%; max-width: 1000px; margin: 0 auto; }
+  .quiz-header { background: linear-gradient(135deg, #1a5f7a 0%, #2d8b9e 100%); color: #fff; padding: 30px; border-radius: 12px; text-align: center; margin-bottom: 30px; }
+  .quiz-header h2 { color: #fff; border: none; margin: 0 0 10px; }
+  .quiz-header p { opacity: 0.95; }
+  
+  .quiz-form { background: #f8f9fa; padding: 30px; border-radius: 12px; }
+  .quiz-form h3 { color: #1a5f7a; margin: 25px 0 15px; padding-bottom: 8px; border-bottom: 2px solid #ffd166; }
+  .quiz-form h3:first-child { margin-top: 0; }
+  
+  .form-group { margin-bottom: 18px; }
+  .form-group label { display: block; font-weight: 600; margin-bottom: 6px; color: #2c3e50; }
+  .form-group label .req { color: #e76f51; }
+  .form-group input, .form-group select, .form-group textarea { width: 100%; padding: 10px 14px; border: 1px solid #ddd; border-radius: 6px; font-size: 1rem; font-family: inherit; }
+  .form-group input:focus, .form-group select:focus, .form-group textarea:focus { outline: none; border-color: #1a5f7a; }
+  .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 15px; }
+  
+  .question { background: #fff; padding: 20px; border-radius: 8px; margin-bottom: 15px; box-shadow: 0 2px 5px rgba(0,0,0,0.05); }
+  .question p { font-weight: 600; margin-bottom: 12px; color: #1a5f7a; }
+  .question label { display: block; padding: 8px 12px; margin-bottom: 6px; cursor: pointer; border-radius: 4px; transition: 0.2s; }
+  .question label:hover { background: #e0f2f1; }
+  .question input[type="radio"] { margin-right: 8px; }
+  .question textarea { width: 100%; min-height: 100px; padding: 10px; border: 1px solid #ddd; border-radius: 6px; font-family: inherit; resize: vertical; }
+  
+  .btn-group { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 25px; }
+  .btn { padding: 12px 24px; border: none; border-radius: 25px; font-weight: 600; cursor: pointer; transition: 0.3s; font-size: 0.95rem; text-decoration: none; display: inline-block; }
+  .btn-primary { background: #1a5f7a; color: #fff; }
+  .btn-primary:hover { background: #2d8b9e; }
+  .btn-success { background: #4caf50; color: #fff; }
+  .btn-success:hover { background: #388e3c; }
+  .btn-warning { background: #ff9800; color: #fff; }
+  .btn-warning:hover { background: #f57c00; }
+  .btn-danger { background: #f44336; color: #fff; }
+  .btn-danger:hover { background: #d32f2f; }
+  .btn-info { background: #00bcd4; color: #fff; }
+  .btn-info:hover { background: #0097a7; }
+  
+  .result-box { background: #e8f5e9; padding: 25px; border-radius: 10px; margin-top: 25px; text-align: center; display: none; }
+  .result-box h3 { color: #2e7d32; margin-bottom: 15px; }
+  .result-score { font-size: 2.5rem; font-weight: 700; color: #1a5f7a; margin: 15px 0; }
+  .result-detail { color: #555; margin-bottom: 15px; }
+  
+  .alert { padding: 12px 18px; border-radius: 6px; margin: 15px 0; display: none; }
+  .alert-error { background: #ffebee; color: #c62828; border-left: 4px solid #f44336; }
+  .alert-success { background: #e8f5e9; color: #2e7d32; border-left: 4px solid #4caf50; }
+  
+  footer { background: #264653; color: #fff; text-align: center; padding: 30px 5%; margin-top: 50px; }
+  footer a { color: #ffd166; text-decoration: none; }
+  
+  @media (max-width: 768px) {
+    .form-row { grid-template-columns: 1fr; }
+    .bab-header h1 { font-size: 1.8rem; }
+    .content h2 { font-size: 1.5rem; }
+    table { font-size: 0.9rem; }
+    th, td { padding: 8px 10px; }
+  }
+</style>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav>
+  <ul>
+    <li><a href="index.html">Beranda</a></li>
+    <li><a href="index.html#about">Tentang</a></li>
+    <li><a href="index.html#toc">Daftar Bab</a></li>
+    <li><a href="index.html#author">Penulis</a></li>
+  </ul>
+</nav>
+
+<!-- HEADER -->
+<header class="bab-header" id="top">
+  <span class="label">GEOGRAFI KELAS X</span>
+  <h1>Pertemuan 3</h1>
+  <h2 style="color:#fff; border:none; font-size:2rem; margin:10px 0;">Ruang Lingkup Geografi</h2>
+  <p>Memahami cakupan kajian geografi yang luas — dari geografi fisik, manusia, regional, hingga teknik — serta mengenal 10 konsep esensial dan keterkaitan geografi dengan ilmu-ilmu lain.</p>
+  <div class="nav-btns">
+    <a href="2.html" class="nav-btn nav-btn-outline">← Pertemuan 2</a>
+    <a href="#pendahuluan" class="nav-btn nav-btn-primary">Mulai Membaca</a>
+    <a href="4.html" class="nav-btn nav-btn-outline">Pertemuan 4 →</a>
+  </div>
+</header>
+
+<!-- CONTENT -->
+<main class="content" id="pendahuluan">
+
+  <h2>Pendahuluan</h2>
+  <p>
+    Setelah memahami sejarah perkembangan dan objek kajian geografi pada pertemuan sebelumnya, 
+    kini saatnya kita menelusuri lebih dalam tentang <strong>ruang lingkup geografi</strong> — 
+    seberapa luas sebenarnya cakupan ilmu ini? Apa saja yang dikaji? Bagaimana geografi 
+    berinteraksi dengan ilmu-ilmu lain?
+  </p>
+  <p>
+    Banyak orang mengira geografi hanya tentang menghafal nama ibu kota, sungai, dan gunung. 
+    Padahal, ruang lingkup geografi jauh lebih luas dan kompleks. Geografi mencakup kajian 
+    tentang atmosfer (cuaca dan iklim), litosfer (bentuk muka bumi), hidrosfer (perairan), 
+    biosfer (kehidupan), hingga antroposfer (aktivitas manusia). Geografi juga mempelajari 
+    keterkaitan antar fenomena tersebut dalam konteks keruangan.
+  </p>
+  <p>
+    Pertemuan ini akan membahas ruang lingkup geografi secara komprehensif, meliputi: 
+    (1) cabang-cabang utama geografi (fisik, manusia, regional, teknik), (2) 10 konsep 
+    esensial geografi, (3) pendekatan geografi, (4) keterkaitan geografi dengan ilmu lain, 
+    dan (5) perspektif Islam terhadap ruang lingkup geografi. Pemahaman ini penting sebagai 
+    fondasi untuk mempelajari bab-bab selanjutnya.
+  </p>
+
+  <div class="video-box">
+    <h4>🎬 Video: Ruang Lingkup Geografi yang Luas</h4>
+    <p>Saksikan video animasi berikut untuk memahami betapa luasnya cakupan ilmu geografi dan keterkaitannya dengan berbagai disiplin ilmu.</p>
+    <div class="placeholder">
+      <div class="placeholder-icon">▶️</div>
+      <p>Sumber: YouTube / Kanal Pendidikan Geografi</p>
+      <p style="font-size:0.9rem; opacity:0.8;">Durasi: 18 menit</p>
+    </div>
+  </div>
+
+  <div class="concept-box">
+    <h4>🔑 Konsep Kunci</h4>
+    <p><strong>Ruang Lingkup Geografi:</strong> Cakupan kajian ilmu geografi yang meliputi aspek fisik, manusia, regional, dan teknik.</p>
+    <p><strong>Geografi Fisik:</strong> Cabang geografi yang mempelajari fenomena alam di permukaan bumi.</p>
+    <p><strong>Geografi Manusia:</strong> Cabang geografi yang mempelajari aktivitas manusia dan hubungannya dengan lingkungan.</p>
+    <p><strong>Geografi Regional:</strong> Cabang geografi yang mempelajari karakteristik unik suatu wilayah secara komprehensif.</p>
+    <p><strong>Geografi Teknik:</strong> Cabang geografi yang mempelajari metode dan alat untuk menganalisis data geografi (kartografi, SIG, penginderaan jauh).</p>
+    <p><strong>Konsep Esensial Geografi:</strong> 10 konsep dasar yang menjadi fondasi pemahaman geografi (lokasi, jarak, keterjangkauan, pola, morfologi, aglomerasi, nilai kegunaan, interaksi, diferensiasi areal, keterkaitan keruangan).</p>
+  </div>
+
+  <div class="case-box">
+    <h4>📖 Studi Kasus 1: Gempa Bumi dan Tsunami Aceh 2004 dari Berbagai Ruang Lingkup Geografi</h4>
+    <p>
+      <span class="label">Fakta Lapangan</span>
+      Pada 26 Desember 2004, gempa berkekuatan 9,1 SR mengguncang lepas pantai Aceh, memicu tsunami 
+      setinggi 30 meter yang menewaskan lebih dari 230.000 orang di 14 negara. Peristiwa ini dapat 
+      dikaji dari berbagai ruang lingkup geografi:
+    </p>
+    <ul>
+      <li><strong>Geografi Fisik:</strong> Mengapa gempa terjadi? Bagaimana proses subduksi lempeng Indo-Australia dan Eurasia? Bagaimana tsunami terbentuk?</li>
+      <li><strong>Geografi Manusia:</strong> Bagaimana dampaknya terhadap penduduk? Bagaimana pola migrasi pengungsi? Bagaimana pemulihan ekonomi masyarakat?</li>
+      <li><strong>Geografi Regional:</strong> Mengapa Aceh lebih terdampak dibanding daerah lain? Bagaimana perbandingan dengan tsunami di Jepang 2011?</li>
+      <li><strong>Geografi Teknik:</strong> Bagaimana pemetaan daerah terdampak menggunakan citra satelit? Bagaimana SIG digunakan untuk perencanaan rekonstruksi?</li>
+    </ul>
+    <p><strong>Pembelajaran:</strong> Satu peristiwa bencana dapat dikaji dari berbagai ruang lingkup geografi. Inilah kekuatan geografi sebagai ilmu yang komprehensif dan multidisipliner.</p>
+  </div>
+
+  <div class="reflection-box">
+    <h4>💭 Refleksi untuk Siswa Indonesia</h4>
+    <p>
+      Indonesia adalah negara dengan ruang lingkup geografi yang sangat kaya. Kita memiliki 17.000+ 
+      pulau, 127 gunung berapi aktif, garis pantai terpanjang kedua di dunia, hutan tropis terbesar 
+      ketiga, dan keragaman budaya yang luar biasa. Coba pikirkan — dari ruang lingkup geografi mana 
+      yang paling menarik bagimu? Apakah kamu lebih tertarik pada gunung berapi (geografi fisik), 
+      budaya suku bangsa (geografi manusia), atau pembuatan peta (geografi teknik)?
+    </p>
+  </div>
+
+  <h2>3.1 Cabang-Cabang Utama Geografi</h2>
+  <p>
+    Berdasarkan Konferensi Geografi Internasional di Amsterdam tahun 1956, geografi terbagi 
+    menjadi tiga cabang utama: <strong>geografi fisik</strong>, <strong>geografi manusia</strong>, 
+    dan <strong>geografi regional</strong>. Seiring perkembangan teknologi, muncul cabang keempat 
+    yaitu <strong>geografi teknik</strong>. Berikut penjelasan masing-masing cabang:
+  </p>
+
+  <h3>3.1.1 Geografi Fisik (Physical Geography)</h3>
+  <p>
+    Geografi fisik mempelajari fenomena alam (non-manusia) yang terjadi di permukaan bumi. 
+    Fokus kajian geografi fisik adalah proses-proses alam yang membentuk wajah bumi dan 
+    memengaruhi kehidupan di dalamnya. Geografi fisik sangat erat kaitannya dengan ilmu-ilmu 
+    alam seperti geologi, meteorologi, dan biologi.
+  </p>
+  <ul>
+    <li><strong>Geomorfologi:</strong> Mempelajari bentuk muka bumi dan proses pembentukannya (gunung, lembah, dataran, erosi, sedimentasi).</li>
+    <li><strong>Klimatologi:</strong> Mempelajari iklim dan pola cuaca jangka panjang (perubahan iklim, El Niño, musim).</li>
+    <li><strong>Meteorologi:</strong> Mempelajari cuaca dan atmosfer jangka pendek (prakiraan cuaca, badai, angin).</li>
+    <li><strong>Hidrologi:</strong> Mempelajari perairan darat (sungai, danau, air tanah, siklus air).</li>
+    <li><strong>Oceanografi:</strong> Mempelajari perairan laut dan samudra (arus laut, pasang surut, terumbu karang).</li>
+    <li><strong>Biogeografi:</strong> Mempelajari persebaran makhluk hidup di bumi (flora, fauna, ekosistem).</li>
+    <li><strong>Pedologi:</strong> Mempelajari tanah dan proses pembentukannya (jenis tanah, kesuburan).</li>
+    <li><strong>Vulkanologi:</strong> Mempelajari gunung berapi dan aktivitasnya (erupsi, magma, lava).</li>
+    <li><strong>Seismologi:</strong> Mempelajari gempa bumi dan gelombang seismik.</li>
+    <li><strong>Glasiologi:</strong> Mempelajari gletser dan es di kutub.</li>
+  </ul>
+
+  <h3>3.1.2 Geografi Manusia (Human Geography)</h3>
+  <p>
+    Geografi manusia mempelajari aktivitas, perilaku, dan hasil karya manusia di permukaan bumi, 
+    serta hubungannya dengan lingkungan alam. Geografi manusia sangat erat kaitannya dengan 
+    ilmu-ilmu sosial seperti sosiologi, ekonomi, dan antropologi.
+  </p>
+  <ul>
+    <li><strong>Geografi Kependudukan:</strong> Mempelajari distribusi dan dinamika penduduk (migrasi, urbanisasi, ledakan penduduk).</li>
+    <li><strong>Geografi Ekonomi:</strong> Mempelajari aktivitas ekonomi dalam ruang (perdagangan, industri, pertanian).</li>
+    <li><strong>Geografi Budaya:</strong> Mempelajari budaya dan hubungannya dengan ruang (bahasa, agama, adat istiadat).</li>
+    <li><strong>Geografi Politik:</strong> Mempelajari politik dan kekuasaan dalam ruang (perbatasan, geopolitik).</li>
+    <li><strong>Geografi Perkotaan:</strong> Mempelajari struktur dan dinamika kota (urban sprawl, CBD, permukiman).</li>
+    <li><strong>Geografi Pedesaan:</strong> Mempelajari karakteristik dan perkembangan desa.</li>
+    <li><strong>Geografi Kesehatan:</strong> Mempelajari penyebaran penyakit dan akses layanan kesehatan.</li>
+    <li><strong>Geografi Transportasi:</strong> Mempelajari sistem transportasi dan mobilitas.</li>
+    <li><strong>Geografi Pariwisata:</strong> Mempelajari destinasi wisata dan dampaknya.</li>
+    <li><strong>Geografi Historis:</strong> Mempelajari perubahan ruang dari waktu ke waktu.</li>
+  </ul>
+
+  <h3>3.1.3 Geografi Regional (Regional Geography)</h3>
+  <p>
+    Geografi regional mempelajari karakteristik unik suatu wilayah secara komprehensif, 
+    menggabungkan aspek fisik dan manusia. Geografi regional melihat suatu wilayah sebagai 
+    satu kesatuan yang memiliki keunikan tersendiri.
+  </p>
+  <ul>
+    <li><strong>Geografi Regional Asia Tenggara:</strong> Mempelajari karakteristik negara-negara ASEAN.</li>
+    <li><strong>Geografi Regional Indonesia:</strong> Mempelajari perbedaan wilayah di Indonesia (Sumatra, Jawa, Kalimantan, Sulawesi, Papua).</li>
+    <li><strong>Geografi Regional Eropa:</strong> Mempelajari karakteristik negara-negara Eropa.</li>
+    <li><strong>Geografi Regional Afrika:</strong> Mempelajari benua Afrika dengan berbagai masalahnya.</li>
+    <li><strong>Geografi Regional Kutub:</strong> Mempelajari wilayah Arktik dan Antarktika.</li>
+  </ul>
+
+  <h3>3.1.4 Geografi Teknik (Technical Geography)</h3>
+  <p>
+    Geografi teknik mempelajari metode, alat, dan teknologi yang digunakan untuk menganalisis 
+    data geografi. Cabang ini berkembang pesat seiring kemajuan teknologi informasi dan 
+    komunikasi.
+  </p>
+  <ul>
+    <li><strong>Kartografi:</strong> Ilmu dan seni pembuatan peta (proyeksi, simbol, legenda).</li>
+    <li><strong>Penginderaan Jauh (Remote Sensing):</strong> Teknik memperoleh informasi tentang bumi dari jarak jauh menggunakan satelit atau pesawat.</li>
+    <li><strong>Sistem Informasi Geografis (SIG/GIS):</strong> Sistem komputer untuk mengumpulkan, menyimpan, menganalisis, dan menampilkan data geografis.</li>
+    <li><strong>Global Positioning System (GPS):</strong> Sistem navigasi berbasis satelit untuk menentukan posisi di permukaan bumi.</li>
+    <li><strong>Fotogrametri:</strong> Teknik pengukuran dari foto udara untuk pembuatan peta.</li>
+    <li><strong>Statistik Spasial:</strong> Metode statistik untuk menganalisis data keruangan.</li>
+  </ul>
+
+  <table>
+    <thead>
+      <tr>
+        <th>Cabang Geografi</th>
+        <th>Fokus Kajian</th>
+        <th>Contoh Topik</th>
+        <th>Ilmu Terkait</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><strong>Geografi Fisik</strong></td>
+        <td>Fenomena alam di permukaan bumi</td>
+        <td>Gunung berapi, iklim, sungai, ekosistem</td>
+        <td>Geologi, Meteorologi, Biologi</td>
+      </tr>
+      <tr>
+        <td><strong>Geografi Manusia</strong></td>
+        <td>Aktivitas manusia dan hubungannya dengan lingkungan</td>
+        <td>Migrasi, urbanisasi, budaya, ekonomi</td>
+        <td>Sosiologi, Ekonomi, Antropologi</td>
+      </tr>
+      <tr>
+        <td><strong>Geografi Regional</strong></td>
+        <td>Karakteristik unik suatu wilayah</td>
+        <td>ASEAN, Indonesia, Eropa, Afrika</td>
+        <td>Geopolitik, Sejarah, Budaya</td>
+      </tr>
+      <tr>
+        <td><strong>Geografi Teknik</strong></td>
+        <td>Metode dan alat analisis data geografi</td>
+        <td>Peta, citra satelit, SIG, GPS</td>
+        <td>Teknologi Informasi, Matematika</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <h2>3.2 Sepuluh Konsep Esensial Geografi</h2>
+  <p>
+    Dalam Seminar dan Lokakarya Ahli Geografi di Semarang tahun 1988, disepakati bahwa terdapat 
+    <strong>10 konsep esensial geografi</strong> yang menjadi fondasi pemahaman ilmu ini. 
+    Konsep-konsep ini digunakan untuk menganalisis dan menjelaskan fenomena geografi.
+  </p>
+
+  <h3>3.2.1 Konsep Lokasi (Location)</h3>
+  <p>
+    Konsep lokasi berkaitan dengan posisi suatu objek di permukaan bumi. Lokasi dibedakan 
+    menjadi dua:
+  </p>
+  <ul>
+    <li><strong>Lokasi Absolut:</strong> Posisi tetap berdasarkan koordinat lintang dan bujur. Contoh: Indonesia terletak di 6°LU–11°LS dan 95°BT–141°BT.</li>
+    <li><strong>Lokasi Relatif:</strong> Posisi yang ditentukan oleh objek lain di sekitarnya. Contoh: Indonesia terletak di antara dua benua (Asia dan Australia) dan dua samudra (Hindia dan Pasifik).</li>
+  </ul>
+
+  <h3>3.2.2 Konsep Jarak (Distance)</h3>
+  <p>
+    Konsep jarak berkaitan dengan ruang antara dua lokasi. Jarak dapat diukur secara:
+  </p>
+  <ul>
+    <li><strong>Jarak Absolut:</strong> Diukur dalam satuan panjang (km, meter). Contoh: Jakarta-Bandung berjarak 150 km.</li>
+    <li><strong>Jarak Relatif:</strong> Diukur dalam satuan waktu atau biaya. Contoh: Jakarta-Bandung membutuhkan waktu 3 jam dengan kereta cepat Whoosh.</li>
+  </ul>
+
+  <h3>3.2.3 Konsep Keterjangkauan (Accessibility)</h3>
+  <p>
+    Konsep keterjangkauan berkaitan dengan kemudahan mencapai suatu lokasi. Suatu lokasi 
+    dikatakan terjangkau jika mudah diakses dengan transportasi yang tersedia.
+  </p>
+  <ul>
+    <li><strong>Contoh:</strong> Pulau Jawa sangat terjangkau karena memiliki infrastruktur transportasi yang lengkap, sedangkan pedalaman Papua kurang terjangkau karena medan yang sulit.</li>
+  </ul>
+
+  <h3>3.2.4 Konsep Pola (Pattern)</h3>
+  <p>
+    Konsep pola berkaitan dengan susunan atau bentuk persebaran fenomena di permukaan bumi.
+  </p>
+  <ul>
+    <li><strong>Contoh:</strong> Pola persebaran gunung berapi di Indonesia membentuk garis melengkung (Ring of Fire). Pola permukiman di pedesaan cenderung mengelompok, sedangkan di perkotaan cenderung menyebar.</li>
+  </ul>
+
+  <h3>3.2.5 Konsep Morfologi (Morphology)</h3>
+  <p>
+    Konsep morfologi berkaitan dengan bentuk muka bumi dan proses pembentukannya.
+  </p>
+  <ul>
+    <li><strong>Contoh:</strong> Dataran rendah cocok untuk permukiman dan pertanian, sedangkan pegunungan cocok untuk perkebunan dan pariwisata.</li>
+  </ul>
+
+  <h3>3.2.6 Konsep Aglomerasi (Agglomeration)</h3>
+  <p>
+    Konsep aglomerasi berkaitan dengan pengelompokan fenomena di suatu tempat.
+  </p>
+  <ul>
+    <li><strong>Contoh:</strong> Kawasan industri di Cikarang, pusat perbelanjaan di Thamrin, permukiman etnis Tionghoa di Glodok (Jakarta), atau permukiman suku Badui di Banten.</li>
+  </ul>
+
+  <h3>3.2.7 Konsep Nilai Kegunaan (Utility Value)</h3>
+  <p>
+    Konsep nilai kegunaan berkaitan dengan manfaat suatu fenomena bagi manusia. Nilai 
+    kegunaan bersifat relatif — berbeda bagi setiap orang.
+  </p>
+  <ul>
+    <li><strong>Contoh:</strong> Pantai bagi nelayan bernilai sebagai tempat mencari ikan, bagi wisatawan sebagai tempat rekreasi, dan bagi developer sebagai lokasi properti.</li>
+  </ul>
+
+  <h3>3.2.8 Konsep Interaksi (Interaction)</h3>
+  <p>
+    Konsep interaksi berkaitan dengan hubungan timbal balik antara dua fenomena atau lebih.
+  </p>
+  <ul>
+    <li><strong>Contoh:</strong> Interaksi antara kota dan desa (urban-rural interaction) — desa menyediakan bahan pangan, kota menyediakan barang industri dan jasa.</li>
+  </ul>
+
+  <h3>3.2.9 Konsep Diferensiasi Areal (Areal Differentiation)</h3>
+  <p>
+    Konsep diferensiasi areal berkaitan dengan perbedaan karakteristik antar wilayah.
+  </p>
+  <ul>
+    <li><strong>Contoh:</strong> Wilayah pantai memiliki mata pencaharian nelayan, sedangkan wilayah pegunungan memiliki mata pencaharian petani. Budaya Jawa berbeda dengan budaya Batak.</li>
+  </ul>
+
+  <h3>3.2.10 Konsep Keterkaitan Keruangan (Spatial Interconnection)</h3>
+  <p>
+    Konsep keterkaitan keruangan berkaitan dengan hubungan antara satu fenomena dengan 
+    fenomena lain dalam ruang.
+  </p>
+  <ul>
+    <li><strong>Contoh:</strong> Hujan di pegunungan menyebabkan banjir di dataran rendah. Kebakaran hutan di Sumatra menyebabkan kabut asap di Singapura dan Malaysia.</li>
+  </ul>
+
+  <table>
+    <thead>
+      <tr>
+        <th>No</th>
+        <th>Konsep Esensial</th>
+        <th>Definisi Singkat</th>
+        <th>Contoh Konkret di Indonesia</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>1</td>
+        <td>Lokasi</td>
+        <td>Posisi suatu objek di permukaan bumi</td>
+        <td>Indonesia: 6°LU–11°LS, 95°BT–141°BT</td>
+      </tr>
+      <tr>
+        <td>2</td>
+        <td>Jarak</td>
+        <td>Ruang antara dua lokasi</td>
+        <td>Jakarta-Bandung: 150 km / 3 jam (Whoosh)</td>
+      </tr>
+      <tr>
+        <td>3</td>
+        <td>Keterjangkauan</td>
+        <td>Kemudahan mencapai suatu lokasi</td>
+        <td>Jawa mudah dijangkau, pedalaman Papua sulit</td>
+      </tr>
+      <tr>
+        <td>4</td>
+        <td>Pola</td>
+        <td>Susunan persebaran fenomena</td>
+        <td>Gunung berapi membentuk Ring of Fire</td>
+      </tr>
+      <tr>
+        <td>5</td>
+        <td>Morfologi</td>
+        <td>Bentuk muka bumi</td>
+        <td>Dataran rendah untuk pertanian, pegunungan untuk perkebunan</td>
+      </tr>
+      <tr>
+        <td>6</td>
+        <td>Aglomerasi</td>
+        <td>Pengelompokan fenomena</td>
+        <td>Kawasan industri Cikarang, Pecinan Glodok</td>
+      </tr>
+      <tr>
+        <td>7</td>
+        <td>Nilai Kegunaan</td>
+        <td>Manfaat fenomena bagi manusia</td>
+        <td>Pantai: nelayan, wisatawan, developer</td>
+      </tr>
+      <tr>
+        <td>8</td>
+        <td>Interaksi</td>
+        <td>Hubungan timbal balik antar fenomena</td>
+        <td>Desa-supply pangan, kota-supply industri</td>
+      </tr>
+      <tr>
+        <td>9</td>
+        <td>Diferensiasi Areal</td>
+        <td>Perbedaan karakteristik wilayah</td>
+        <td>Pantai-nelayan, pegunungan-petani</td>
+      </tr>
+      <tr>
+        <td>10</td>
+        <td>Keterkaitan Keruangan</td>
+        <td>Hubungan antar fenomena dalam ruang</td>
+        <td>Hujan di gunung → banjir di dataran rendah</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <h2>3.3 Pendekatan dalam Geografi</h2>
+  <p>
+    Untuk mengkaji fenomena geografi, para geograf menggunakan tiga pendekatan utama yang 
+    saling melengkapi. Pemahaman terhadap pendekatan ini penting untuk menganalisis masalah 
+    geografi secara komprehensif.
+  </p>
+
+  <h3>3.3.1 Pendekatan Keruangan (Spatial Approach)</h3>
+  <p>
+    Pendekatan keruangan menekankan pada analisis distribusi, pola, dan hubungan spasial 
+    fenomena di permukaan bumi. Pendekatan ini menjawab pertanyaan: <em>Di mana? Mengapa di 
+    sana? Bagaimana polanya?</em>
+  </p>
+  <ul>
+    <li><strong>Fokus:</strong> Lokasi, jarak, pola persebaran, interaksi keruangan.</li>
+    <li><strong>Contoh:</strong> Mengapa permukiman padat di dataran rendah? Bagaimana pola persebaran gunung berapi di Indonesia?</li>
+    <li><strong>Aplikasi:</strong> Perencanaan tata ruang, analisis lokasi industri, pemetaan daerah rawan bencana.</li>
+  </ul>
+
+  <h3>3.3.2 Pendekatan Kelingkungan (Ecological Approach)</h3>
+  <p>
+    Pendekatan kelingkungan menekankan pada hubungan timbal balik antara manusia dengan 
+    lingkungannya. Pendekatan ini menjawab pertanyaan: <em>Bagaimana interaksi manusia-alam? 
+    Apa dampak aktivitas manusia terhadap lingkungan?</em>
+  </p>
+  <ul>
+    <li><strong>Fokus:</strong> Interaksi manusia-lingkungan, dampak lingkungan, keberlanjutan.</li>
+    <li><strong>Contoh:</strong> Bagaimana deforestasi memengaruhi banjir? Bagaimana polusi udara memengaruhi kesehatan?</li>
+    <li><strong>Aplikasi:</strong> Analisis dampak lingkungan (AMDAL), konservasi alam, pembangunan berkelanjutan.</li>
+  </ul>
+
+  <h3>3.3.3 Pendekatan Kompleks Wilayah (Regional Complex Approach)</h3>
+  <p>
+    Pendekatan kompleks wilayah menekankan pada perbedaan dan persamaan karakteristik antar 
+    wilayah. Pendekatan ini menjawab pertanyaan: <em>Apa perbedaan wilayah A dengan B? Mengapa 
+    berbeda? Bagaimana interaksi antar wilayah?</em>
+  </p>
+  <ul>
+    <li><strong>Fokus:</strong> Diferensiasi areal, region, interaksi keruangan antar wilayah.</li>
+    <li><strong>Contoh:</strong> Mengapa iklim Jawa berbeda dengan Papua? Bagaimana perbedaan pola permukiman desa dan kota?</li>
+    <li><strong>Aplikasi:</strong> Perwilayahan (zoning), perencanaan pembangunan regional, analisis perbandingan wilayah.</li>
+  </ul>
+
+  <table>
+    <thead>
+      <tr>
+        <th>Aspek</th>
+        <th>Pendekatan Keruangan</th>
+        <th>Pendekatan Kelingkungan</th>
+        <th>Pendekatan Kompleks Wilayah</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><strong>Fokus Utama</strong></td>
+        <td>Distribusi dan pola fenomena dalam ruang</td>
+        <td>Interaksi manusia dengan lingkungan</td>
+        <td>Perbedaan dan persamaan antar wilayah</td>
+      </tr>
+      <tr>
+        <td><strong>Pertanyaan Kunci</strong></td>
+        <td>Di mana? Mengapa di sana? Bagaimana polanya?</td>
+        <td>Bagaimana interaksi manusia-alam?</td>
+        <td>Apa perbedaan wilayah A dan B?</td>
+      </tr>
+      <tr>
+        <td><strong>Contoh Kajian</strong></td>
+        <td>Pola persebaran gunung berapi di Indonesia</td>
+        <td>Dampak deforestasi terhadap banjir</td>
+        <td>Perbedaan iklim Jawa dan Papua</td>
+      </tr>
+      <tr>
+        <td><strong>Konsep Terkait</strong></td>
+        <td>Lokasi, jarak, pola, aglomerasi</td>
+        <td>Interaksi, dampak, keberlanjutan</td>
+        <td>Region, diferensiasi areal</td>
+      </tr>
+      <tr>
+        <td><strong>Aplikasi</strong></td>
+        <td>Tata ruang, analisis lokasi</td>
+        <td>AMDAL, konservasi</td>
+        <td>Perwilayahan, pembangunan regional</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <h2>3.4 Keterkaitan Geografi dengan Ilmu Lain</h2>
+  <p>
+    Geografi adalah ilmu yang bersifat <strong>integratif</strong> dan <strong>multidisipliner</strong>. 
+    Geografi tidak berdiri sendiri, melainkan berinteraksi dengan berbagai ilmu lain untuk 
+    memahami fenomena bumi secara komprehensif. Berikut adalah keterkaitan geografi dengan 
+    ilmu-ilmu lain:
+  </p>
+
+  <table>
+    <thead>
+      <tr>
+        <th>Ilmu Lain</th>
+        <th>Hubungan dengan Geografi</th>
+        <th>Contoh Kajian Bersama</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><strong>Geologi</strong></td>
+        <td>Mempelajari struktur dan komposisi bumi</td>
+        <td>Pembentukan gunung berapi, lempeng tektonik</td>
+      </tr>
+      <tr>
+        <td><strong>Meteorologi & Klimatologi</strong></td>
+        <td>Mempelajari cuaca dan iklim</td>
+        <td>Perubahan iklim global, El Niño, musim</td>
+      </tr>
+      <tr>
+        <td><strong>Oseanografi</strong></td>
+        <td>Mempelajari laut dan samudra</td>
+        <td>Arus laut, pasang surut, terumbu karang</td>
+      </tr>
+      <tr>
+        <td><strong>Biologi</strong></td>
+        <td>Mempelajari makhluk hidup</td>
+        <td>Persebaran flora dan fauna, ekosistem</td>
+      </tr>
+      <tr>
+        <td><strong>Sosiologi</strong></td>
+        <td>Mempelajari masyarakat</td>
+        <td>Interaksi sosial, stratifikasi, perubahan sosial</td>
+      </tr>
+      <tr>
+        <td><strong>Ekonomi</strong></td>
+        <td>Mempelajari aktivitas ekonomi</td>
+        <td>Perdagangan, industri, pertanian</td>
+      </tr>
+      <tr>
+        <td><strong>Antropologi</strong></td>
+        <td>Mempelajari budaya manusia</td>
+        <td>Suku bangsa, bahasa, adat istiadat</td>
+      </tr>
+      <tr>
+        <td><strong>Sejarah</strong></td>
+        <td>Mempelajari peristiwa masa lalu</td>
+        <td>Perubahan wilayah, migrasi historis</td>
+      </tr>
+      <tr>
+        <td><strong>Politik</strong></td>
+        <td>Mempelajari kekuasaan dan pemerintahan</td>
+        <td>Perbatasan, geopolitik, pemilihan umum</td>
+      </tr>
+      <tr>
+        <td><strong>Matematika & Statistika</strong></td>
+        <td>Alat analisis data</td>
+        <td>Statistik spasial, pemodelan geografis</td>
+      </tr>
+      <tr>
+        <td><strong>Teknologi Informasi</strong></td>
+        <td>Alat pengolahan data geografis</td>
+        <td>SIG, penginderaan jauh, GPS</td>
+      </tr>
+      <tr>
+        <td><strong>Astronomi</strong></td>
+        <td>Mempelajari benda langit</td>
+        <td>Rotasi dan revolusi bumi, gerhana</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <div class="concept-box">
+    <h4>🔑 Geografi sebagai "Jembatan" Ilmu</h4>
+    <p><strong>Geografi adalah ilmu jembatan (bridging science)</strong> yang menghubungkan ilmu-ilmu alam (natural sciences) dengan ilmu-ilmu sosial (social sciences). Inilah yang membuat geografi unik dan komprehensif.</p>
+    <p><strong>Contoh:</strong> Untuk memahami banjir Jakarta, geografi membutuhkan:</p>
+    <ul>
+      <li><strong>Geologi:</strong> Untuk memahami jenis tanah dan subsidence (penurunan tanah).</li>
+      <li><strong>Hidrologi:</strong> Untuk memahami aliran sungai dan drainase.</li>
+      <li><strong>Meteorologi:</strong> Untuk memahami pola curah hujan.</li>
+      <li><strong>Sosiologi:</strong> Untuk memahami perilaku buang sampah masyarakat.</li>
+      <li><strong>Ekonomi:</strong> Untuk memahami dampak ekonomi banjir.</li>
+      <li><strong>Politik:</strong> Untuk memahami kebijakan tata ruang.</li>
+    </ul>
+    <p>Tidak ada ilmu lain yang mampu mengintegrasikan semua aspek ini selain geografi!</p>
+  </div>
+
+  <h2>3.5 Ruang Lingkup Geografi dalam Konteks Indonesia</h2>
+  <p>
+    Indonesia sebagai negara kepulauan terbesar di dunia memiliki ruang lingkup geografi yang 
+    sangat kaya dan kompleks. Berikut adalah contoh penerapan ruang lingkup geografi dalam 
+    konteks Indonesia:
+  </p>
+
+  <table>
+    <thead>
+      <tr>
+        <th>Fenomena di Indonesia</th>
+        <th>Ruang Lingkup Geografi</th>
+        <th>Cabang Terkait</th>
+        <th>Konsep Esensial</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Gunung Merapi meletus</td>
+        <td>Geografi Fisik</td>
+        <td>Vulkanologi, Geomorfologi</td>
+        <td>Lokasi, Morfologi, Keterkaitan Keruangan</td>
+      </tr>
+      <tr>
+        <td>Mudik Lebaran</td>
+        <td>Geografi Manusia</td>
+        <td>Geografi Kependudukan, Transportasi</td>
+        <td>Jarak, Keterjangkauan, Interaksi</td>
+      </tr>
+      <tr>
+        <td>Banjir Jakarta</td>
+        <td>Geografi Fisik & Manusia</td>
+        <td>Hidrologi, Geografi Perkotaan</td>
+        <td>Lokasi, Pola, Keterkaitan Keruangan</td>
+      </tr>
+      <tr>
+        <td>Terumbu karang Raja Ampat</td>
+        <td>Geografi Fisik</td>
+        <td>Oceanografi, Biogeografi</td>
+        <td>Lokasi, Nilai Kegunaan, Diferensiasi Areal</td>
+      </tr>
+      <tr>
+        <td>Budaya Ngaben di Bali</td>
+        <td>Geografi Manusia</td>
+        <td>Geografi Budaya</td>
+        <td>Aglomerasi, Diferensiasi Areal</td>
+      </tr>
+      <tr>
+        <td>Pemetaan dengan citra satelit</td>
+        <td>Geografi Teknik</td>
+        <td>Penginderaan Jauh, SIG</td>
+        <td>Lokasi, Pola, Morfologi</td>
+      </tr>
+      <tr>
+        <td>Perbedaan iklim Jawa dan Papua</td>
+        <td>Geografi Regional</td>
+        <td>Klimatologi, Geografi Regional</td>
+        <td>Diferensiasi Areal, Keterkaitan Keruangan</td>
+      </tr>
+      <tr>
+        <td>Kawasan industri Cikarang</td>
+        <td>Geografi Manusia</td>
+        <td>Geografi Ekonomi, Perkotaan</td>
+        <td>Aglomerasi, Lokasi, Interaksi</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <h2>3.6 Perspektif Islam terhadap Ruang Lingkup Geografi</h2>
+  <p>
+    Islam sebagai agama yang rahmatan lil 'alamin sangat mendorong umatnya untuk mempelajari 
+    bumi dan isinya secara komprehensif. Al-Quran dan Hadits banyak menyebutkan tentang 
+    fenomena geografi dan pentingnya memahami tanda-tanda kebesaran Allah di alam semesta. 
+    Berikut adalah beberapa dalil yang relevan dengan ruang lingkup geografi:
+  </p>
+
+  <div class="quran-box">
+    <h4>📖 QS. Al-Ghasyiyah [88]: 17-20 — Perintah Mengamati Bumi</h4>
+    <div class="arabic">أَفَلَا يَنْظُرُونَ إِلَى الْإِبِلِ كَيْفَ خُلِقَتْ وَإِلَى السَّمَاءِ كَيْفَ رُفِعَتْ وَإِلَى الْجِبَالِ كَيْفَ نُصِبَتْ وَإِلَى الْأَرْضِ كَيْفَ سُطِحَتْ</div>
+    <div class="translation">"Maka apakah mereka tidak memperhatikan unta bagaimana dia diciptakan? Dan langit, bagaimana ia ditinggikan? Dan gunung-gunung bagaimana ia ditegakkan? Dan bumi bagaimana ia dihamparkan?"</div>
+    <div class="source">— QS. Al-Ghasyiyah [88]: 17-20</div>
+    <p style="margin-top:12px;">
+      Ayat ini secara eksplisit memerintahkan manusia untuk mengamati berbagai fenomena geografi: 
+      hewan (biosfer), langit/atmosfer (atmosfer), gunung (litosfer/morfologi), dan bumi (geosfer 
+      secara keseluruhan). Ini adalah landasan teologis bagi ruang lingkup geografi yang komprehensif.
+    </p>
+  </div>
+
+  <div class="quran-box">
+    <h4>📖 QS. Al-Baqarah [2]: 164 — Tanda-Tanda Kebesaran Allah di Alam</h4>
+    <div class="arabic">إِنَّ فِي خَلْقِ السَّمَاوَاتِ وَالْأَرْضِ وَاخْتِلَافِ اللَّيْلِ وَالنَّهَارِ وَالْفُلْكِ الَّتِي تَجْرِي فِي الْبَحْرِ بِمَا يَنْفَعُ النَّاسَ وَمَا أَنْزَلَ اللَّهُ مِنَ السَّمَاءِ مِنْ مَاءٍ فَأَحْيَا بِهِ الْأَرْضَ بَعْدَ مَوْتِهَا وَبَثَّ فِيهَا مِنْ كُلِّ دَابَّةٍ وَتَصْرِيفِ الرِّيَاحِ وَالسَّحَابِ الْمُسَخَّرِ بَيْنَ السَّمَاءِ وَالْأَرْضِ لَآيَاتٍ لِقَوْمٍ يَعْقِلُونَ</div>
+    <div class="translation">"Sesungguhnya dalam penciptaan langit dan bumi, silih bergantinya malam dan siang, bahtera yang berlayar di laut membawa apa yang berguna bagi manusia, dan apa yang Allah turunkan dari langit berupa air, lalu dengan air itu Dia hidupkan bumi sesudah mati (kering)-nya dan Dia sebarkan di bumi itu segala jenis hewan, dan pengisaran angin dan awan yang dikendalikan antara langit dan bumi; sungguh (terdapat) tanda-tanda (keesaan dan kebesaran Allah) bagi kaum yang memikirkan."</div>
+    <div class="source">— QS. Al-Baqarah [2]: 164</div>
+    <p style="margin-top:12px;">
+      Ayat ini secara komprehensif menyebutkan berbagai elemen ruang lingkup geografi: langit 
+      (atmosfer), bumi (litosfer), laut (hidrosfer/oceanografi), air hujan (siklus hidrologi), 
+      hewan (biosfer/biogeografi), angin (meteorologi), dan awan (klimatologi). Ayat ini 
+      mendorong manusia untuk memikirkan (tadabbur) keterkaitan antar elemen — esensi dari 
+      geografi sebagai ilmu integratif.
+    </p>
+  </div>
+
+  <div class="quran-box">
+    <h4>📖 QS. Fushshilat [41]: 53 — Tanda-Tanda di Ufuk dan Dalam Diri</h4>
+    <div class="arabic">سَنُرِيهِمْ آيَاتِنَا فِي الْآفَاقِ وَفِي أَنْفُسِهِمْ حَتَّىٰ يَتَبَيَّنَ لَهُمْ أَنَّهُ الْحَقُّ</div>
+    <div class="translation">"Kami akan memperlihatkan kepada mereka tanda-tanda (kebesaran) Kami di segenap ufuk dan pada diri mereka sendiri, sehingga jelas bagi mereka bahwa Al-Quran itu adalah benar..."</div>
+    <div class="source">— QS. Fushshilat [41]: 53</div>
+    <p style="margin-top:12px;">
+      Ayat ini menjelaskan bahwa tanda-tanda kebesaran Allah dapat dilihat di "ufuk" (alam semesta, 
+      ruang lingkup geografi fisik) dan "dalam diri" (manusia, ruang lingkup geografi manusia). 
+      Ini sejalan dengan pembagian geografi menjadi geografi fisik dan geografi manusia.
+    </p>
+  </div>
+
+  <div class="hadith-box">
+    <h4>📜 Hadits: Keutamaan Menuntut Ilmu</h4>
+    <div class="arabic">مَنْ سَلَكَ طَرِيقًا يَلْتَمِسُ فِيهِ عِلْمًا سَهَّلَ اللَّهُ لَهُ بِهِ طَرِيقًا إِلَى الْجَنَّةِ</div>
+    <div class="translation">"Barangsiapa menempuh jalan untuk mencari ilmu, maka Allah akan memudahkan baginya jalan menuju surga."</div>
+    <div class="source">— HR. Muslim no. 2699</div>
+    <p style="margin-top:12px;">
+      Hadits ini mendorong umat Islam untuk menuntut ilmu, termasuk ilmu geografi. Menjelajahi 
+      bumi untuk mempelajari fenomena alam dan manusia adalah bentuk ibadah yang mendapat 
+      pahala dari Allah SWT.
+    </p>
+  </div>
+
+  <div class="hadith-box">
+    <h4>📜 Hadits: Memakmurkan Bumi</h4>
+    <div class="arabic">مَا مِنْ مُسْلِمٍ يَغْرِسُ غَرْسًا أَوْ يَزْرَعُ زَرْعًا فَيَأْكُلُ مِنْهُ طَيْرٌ أَوْ إِنْسَانٌ أَوْ بَهِيمَةٌ إِلَّا كَانَ لَهُ بِهِ صَدَقَةٌ</div>
+    <div class="translation">"Tidaklah seorang muslim menanam tanaman atau bertani, lalu burung, manusia, atau hewan memakannya, kecuali itu menjadi sedekah baginya."</div>
+    <div class="source">— HR. Bukhari no. 2320</div>
+    <p style="margin-top:12px;">
+      Hadits ini relevan dengan geografi manusia dan geografi ekonomi — aktivitas pertanian, 
+      pengelolaan lahan, dan interaksi manusia dengan lingkungan adalah bentuk ibadah yang 
+      bernilai pahala.
+    </p>
+  </div>
+
+  <h2>3.7 Manfaat Mempelajari Ruang Lingkup Geografi</h2>
+  <p>
+    Memahami ruang lingkup geografi memiliki banyak manfaat bagi kehidupan sehari-hari dan 
+    pembangunan bangsa. Berikut adalah beberapa manfaat utama:
+  </p>
+  <ul>
+    <li><strong>Memahami lingkungan sekitar:</strong> Dengan memahami ruang lingkup geografi, kita dapat lebih menghargai dan memahami lingkungan tempat kita hidup.</li>
+    <li><strong>Mitigasi bencana alam:</strong> Pengetahuan tentang geografi fisik membantu kita memahami dan mengantisipasi bencana alam seperti gempa, tsunami, dan banjir.</li>
+    <li><strong>Perencanaan pembangunan:</strong> Geografi regional dan geografi manusia membantu pemerintah dalam perencanaan tata ruang dan pembangunan wilayah.</li>
+    <li><strong>Pengelolaan sumber daya alam:</strong> Geografi fisik dan geografi teknik membantu dalam eksplorasi dan pengelolaan sumber daya alam secara berkelanjutan.</li>
+    <li><strong>Pemahaman keragaman budaya:</strong> Geografi manusia membantu kita memahami dan menghargai keragaman budaya di Indonesia dan dunia.</li>
+    <li><strong>Karir profesional:</strong> Penguasaan geografi teknik (SIG, penginderaan jauh) membuka peluang karir di berbagai sektor.</li>
+    <li><strong>Kewarganegaraan global:</strong> Memahami geografi regional membantu kita menjadi warga dunia yang peduli terhadap isu global seperti perubahan iklim.</li>
+  </ul>
+
+  <div class="tips-box">
+    <h4>💡 Tips Menghafal 10 Konsep Esensial Geografi</h4>
+    <ul>
+      <li><strong>Gunakan Mnemonik:</strong> "Lo-Ja-Ke-Po-Mo-Ag-Ni-In-Di-Ke" (Lokasi, Jarak, Keterjangkauan, Pola, Morfologi, Aglomerasi, Nilai kegunaan, Interaksi, Diferensiasi areal, Keterkaitan keruangan).</li>
+      <li><strong>Buat Peta Konsep:</strong> Gambar peta konsep yang menghubungkan ke-10 konsep dengan contoh konkret di Indonesia.</li>
+      <li><strong>Hubungkan dengan Kehidupan Sehari-hari:</strong> Setiap kali kamu pergi ke suatu tempat, identifikasi konsep geografi apa yang berlaku.</li>
+      <li><strong>Kelompokkan:</strong> Bagi 10 konsep menjadi 3 kelompok: (1) Konsep Posisi (Lokasi, Jarak, Keterjangkauan), (2) Konsep Bentuk (Pola, Morfologi, Aglomerasi), (3) Konsep Hubungan (Nilai Kegunaan, Interaksi, Diferensiasi Areal, Keterkaitan Keruangan).</li>
+      <li><strong>Diskusikan dengan Teman:</strong> Buat kuis saling tanya dengan teman untuk menguji pemahaman.</li>
+    </ul>
+  </div>
+
+  <div class="warning-box">
+    <h4>⚠️ Kesalahpahaman Umum tentang Ruang Lingkup Geografi</h4>
+    <ul>
+      <li>❌ <strong>Salah:</strong> Geografi hanya tentang menghafal nama tempat di peta.</li>
+      <li>✅ <strong>Benar:</strong> Geografi adalah ilmu yang mempelajari hubungan manusia dengan lingkungan secara komprehensif, mencakup aspek fisik, manusia, regional, dan teknik.</li>
+      <li>❌ <strong>Salah:</strong> Geografi sama dengan geologi.</li>
+      <li>✅ <strong>Benar:</strong> Geologi hanya mempelajari batuan dan struktur bumi, sedangkan geografi lebih luas mencakup manusia, budaya, ekonomi, dan teknologi.</li>
+      <li>❌ <strong>Salah:</strong> Geografi fisik dan geografi manusia adalah dua ilmu yang terpisah.</li>
+      <li>✅ <strong>Benar:</strong> Kedua aspek saling berkaitan dan tidak dapat dipisahkan (contoh: banjir melibatkan aspek fisik (hujan) dan sosial (tata ruang)).</li>
+      <li>❌ <strong>Salah:</strong> 10 konsep esensial geografi hanya untuk dihafal.</li>
+      <li>✅ <strong>Benar:</strong> 10 konsep esensial adalah alat analisis untuk memahami fenomena geografi, bukan sekadar hafalan.</li>
+    </ul>
+  </div>
+
+  <h2>Kesimpulan</h2>
+  <p>
+    Ruang lingkup geografi sangat luas dan komprehensif, mencakup empat cabang utama: geografi 
+    fisik (fenomena alam), geografi manusia (aktivitas manusia), geografi regional (karakteristik 
+    wilayah), dan geografi teknik (metode dan alat analisis). Keempat cabang ini saling 
+    melengkapi dan tidak dapat dipisahkan.
+  </p>
+  <p>
+    Sepuluh konsep esensial geografi (lokasi, jarak, keterjangkauan, pola, morfologi, aglomerasi, 
+    nilai kegunaan, interaksi, diferensiasi areal, keterkaitan keruangan) merupakan fondasi 
+    pemahaman geografi yang harus dikuasai oleh setiap siswa. Konsep-konsep ini digunakan untuk 
+    menganalisis dan menjelaskan fenomena geografi dalam kehidupan sehari-hari.
+  </p>
+  <p>
+    Tiga pendekatan geografi (keruangan, kelingkungan, kompleks wilayah) memberikan kerangka 
+    berpikir yang komprehensif untuk mengkaji masalah geografi. Geografi juga berinteraksi 
+    dengan berbagai ilmu lain, menjadikannya ilmu yang integratif dan multidisipliner.
+  </p>
+  <p>
+    Islam sebagai agama yang rahmatan lil 'alamin sangat mendorong umatnya untuk mempelajari 
+    bumi dan isinya. Al-Quran dan Hadits banyak menyebutkan fenomena geografi dan pentingnya 
+    memahami tanda-tanda kebesaran Allah di alam semesta. Sebagai siswa geografi, kita diajak 
+    untuk tidak hanya memahami ilmu ini secara akademis, tetapi juga mengamalkan nilai-nilai 
+    keislaman dalam menjaga bumi sebagai amanah Allah SWT.
+  </p>
+  <p>
+    Di Indonesia, ruang lingkup geografi sangat kaya dan kompleks. Dari Sabang sampai Merauke, 
+    kita memiliki berbagai fenomena geografi yang menjadi objek kajian: gunung berapi, gempa bumi, 
+    tsunami, hutan tropis, terumbu karang, keragaman budaya, hingga tantangan pembangunan. 
+    Memahami ruang lingkup geografi ini penting untuk menjadi warga negara yang peduli terhadap 
+    lingkungan dan pembangunan bangsa.
+  </p>
+
+  <div class="references">
+    <h3>📚 Daftar Pustaka</h3>
+    <ol>
+      <li>Bintarto, R. (1977). <em>Metode Analisa Geografi</em>. Jakarta: LP3ES.</li>
+      <li>Briggs, D., Smithson, P., Addison, K., & Atkinson, K. (2016). <em>Fundamentals of the Physical Environment</em> (4th ed.). London: Routledge.</li>
+      <li>Haggett, P. (2001). <em>Geography: A Global Synthesis</em>. Harlow: Prentice Hall.</li>
+      <li>Johnston, R. J., Gregory, D., Pratt, G., & Watts, M. (2000). <em>The Dictionary of Human Geography</em> (4th ed.). Oxford: Blackwell.</li>
+      <li>Nursid Sumaatmadja. (2007). <em>Studi Geografi: Suatu Pendekatan dan Analisa Keruangan</em>. Bandung: Alumni.</li>
+      <li>Strahler, A. N., & Strahler, A. H. (2006). <em>Introducing Physical Geography</em> (4th ed.). Hoboken: Wiley.</li>
+      <li>Yunus, H. S. (1997). <em>Pengantar Geografi</em>. Yogyakarta: Pustaka Pelajar.</li>
+      <li>Kementerian Agama RI. (2019). <em>Al-Quran dan Terjemahnya</em>. Jakarta: Kemenag RI.</li>
+      <li>Imam Bukhari. (846). <em>Sahih Bukhari</em>. Beirut: Dar Ibn Kathir.</li>
+      <li>Imam Muslim. (875). <em>Sahih Muslim</em>. Beirut: Dar Ihya al-Turath.</li>
+      <li>Hasil Seminar dan Lokakarya Ahli Geografi. (1988). <em>Konsep Esensial Geografi</em>. Semarang: IGI.</li>
+    </ol>
+  </div>
+
+  <div class="nav-bottom">
+    <a href="2.html">← Pertemuan 2: Objek dan Aspek Geografi</a>
+    <a href="#top">↑ Ke Atas</a>
+    <a href="4.html">Pertemuan 4: Pendekatan dan Konsep Geografi →</a>
+  </div>
+
+</main>
+
+<!-- QUIZ SECTION -->
+<section class="quiz-section" id="quiz">
+  <div class="quiz-header">
+    <h2>📋 Uji Formatif 3: Ruang Lingkup Geografi</h2>
+    <p>📝 Bagian A: Pilihan Ganda (10 soal, skor 10/soal) | ✍️ Bagian B: Essay (5 soal, skor 20/soal)</p>
+    <p style="margin-top:8px;">📚 Materi: Cabang geografi, 10 konsep esensial, pendekatan, keterkaitan ilmu</p>
+  </div>
+
+  <form class="quiz-form" id="quizForm" action="https://formsubmit.co/fitriwulandari.4985@guru.smp.belajar.id" method="POST">
+    
+    <!-- Hidden fields untuk FormSubmit.co -->
+    <input type="hidden" name="_subject" value="📋 Uji Formatif 3 - Ruang Lingkup Geografi (Geografi Kelas X)">
+    <input type="hidden" name="_captcha" value="false">
+    <input type="hidden" name="_template" value="table">
+    <input type="hidden" name="_next" value="">
+    <input type="hidden" name="Mata Pelajaran" value="Geografi Kelas X">
+    <input type="hidden" name="Bab" value="Bab 1 - Pertemuan 3: Ruang Lingkup Geografi">
+    <input type="hidden" name="Tanggal Pengerjaan" id="tanggalOtomatis">
+
+    <div class="alert alert-error" id="alertError">⚠️ Mohon lengkapi semua data dan jawaban terlebih dahulu!</div>
+    <div class="alert alert-success" id="alertSuccess">✅ Jawaban berhasil dikirim! Terima kasih telah mengerjakan uji formatif.</div>
+
+    <h3>📋 Data Peserta Ujian</h3>
+    <div class="form-row">
+      <div class="form-group">
+        <label>Nama Lengkap <span class="req">*</span></label>
+        <input type="text" name="Nama Lengkap" id="nama" required>
+      </div>
+      <div class="form-group">
+        <label>NIS (Nomor Induk Siswa) <span class="req">*</span></label>
+        <input type="text" name="NIS" id="nis" required>
+      </div>
+    </div>
+    <div class="form-row">
+      <div class="form-group">
+        <label>Kelas <span class="req">*</span></label>
+        <select name="Kelas" id="kelas" required>
+          <option value="">-- Pilih Kelas --</option>
+          <option value="X-1">X-1</option>
+          <option value="X-2">X-2</option>
+          <option value="X-3">X-3</option>
+          <option value="X-4">X-4</option>
+          <option value="X-5">X-5</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <label>Tanggal Ujian <span class="req">*</span></label>
+        <input type="date" name="Tanggal Ujian" id="tanggal" required>
+      </div>
+    </div>
+    <div class="form-row">
+      <div class="form-group">
+        <label>Nama Sekolah <span class="req">*</span></label>
+        <input type="text" name="Sekolah" id="sekolah" value="SMA IT ABI CENTER" required>
+      </div>
+      <div class="form-group">
+        <label>Email (opsional)</label>
+        <input type="email" name="Email Siswa" id="email" placeholder="email@contoh.com">
+      </div>
+    </div>
+
+    <h3>📋 Bagian A – Pilihan Ganda (10 soal × 10 poin = 100 poin)</h3>
+    <p style="color:#e76f51; font-weight:600;">⚠️ Mohon lengkapi semua 10 soal pilihan ganda!</p>
+
+    <div class="question">
+      <p>1. Cabang geografi yang mempelajari fenomena alam di permukaan bumi disebut...</p>
+      <label><input type="radio" name="PG1" value="a"> a. Geografi manusia</label>
+      <label><input type="radio" name="PG1" value="b"> b. Geografi fisik</label>
+      <label><input type="radio" name="PG1" value="c"> c. Geografi regional</label>
+      <label><input type="radio" name="PG1" value="d"> d. Geografi teknik</label>
+    </div>
+
+    <div class="question">
+      <p>2. Ilmu yang mempelajari pembuatan peta disebut...</p>
+      <label><input type="radio" name="PG2" value="a"> a. Geomorfologi</label>
+      <label><input type="radio" name="PG2" value="b"> b. Kartografi</label>
+      <label><input type="radio" name="PG2" value="c"> c. Oceanografi</label>
+      <label><input type="radio" name="PG2" value="d"> d. Biogeografi</label>
+    </div>
+
+    <div class="question">
+      <p>3. Konsep geografi yang berkaitan dengan pengelompokan fenomena di suatu tempat disebut...</p>
+      <label><input type="radio" name="PG3" value="a"> a. Lokasi</label>
+      <label><input type="radio" name="PG3" value="b"> b. Jarak</label>
+      <label><input type="radio" name="PG3" value="c"> c. Aglomerasi</label>
+      <label><input type="radio" name="PG3" value="d"> d. Morfologi</label>
+    </div>
+
+    <div class="question">
+      <p>4. Pendekatan geografi yang menekankan pada hubungan timbal balik antara manusia dengan lingkungannya disebut...</p>
+      <label><input type="radio" name="PG4" value="a"> a. Pendekatan keruangan</label>
+      <label><input type="radio" name="PG4" value="b"> b. Pendekatan kelingkungan</label>
+      <label><input type="radio" name="PG4" value="c"> c. Pendekatan kompleks wilayah</label>
+      <label><input type="radio" name="PG4" value="d"> d. Pendekatan historis</label>
+    </div>
+
+    <div class="question">
+      <p>5. Konsep "nilai kegunaan" dalam geografi berarti...</p>
+      <label><input type="radio" name="PG5" value="a"> a. Harga suatu barang di pasar</label>
+      <label><input type="radio" name="PG5" value="b"> b. Manfaat suatu fenomena bagi manusia yang bersifat relatif</label>
+      <label><input type="radio" name="PG5" value="c"> c. Nilai ekonomis suatu wilayah</label>
+      <label><input type="radio" name="PG5" value="d"> d. Kualitas tanah untuk pertanian</label>
+    </div>
+
+    <div class="question">
+      <p>6. Cabang geografi yang mempelajari karakteristik unik suatu wilayah secara komprehensif disebut...</p>
+      <label><input type="radio" name="PG6" value="a"> a. Geografi fisik</label>
+      <label><input type="radio" name="PG6" value="b"> b. Geografi manusia</label>
+      <label><input type="radio" name="PG6" value="c"> c. Geografi regional</label>
+      <label><input type="radio" name="PG6" value="d"> d. Geografi teknik</label>
+    </div>
+
+    <div class="question">
+      <p>7. Ayat Al-Quran yang memerintahkan manusia untuk mengamati unta, langit, gunung, dan bumi terdapat dalam...</p>
+      <label><input type="radio" name="PG7" value="a"> a. QS. Al-Baqarah: 164</label>
+      <label><input type="radio" name="PG7" value="b"> b. QS. Al-Ghasyiyah: 17-20</label>
+      <label><input type="radio" name="PG7" value="c"> c. QS. Fushshilat: 53</label>
+      <label><input type="radio" name="PG7" value="d"> d. QS. Ar-Rum: 41</label>
+    </div>
+
+    <div class="question">
+      <p>8. Konsep geografi yang berkaitan dengan perbedaan karakteristik antar wilayah disebut...</p>
+      <label><input type="radio" name="PG8" value="a"> a. Interaksi</label>
+      <label><input type="radio" name="PG8" value="b"> b. Aglomerasi</label>
+      <label><input type="radio" name="PG8" value="c"> c. Diferensiasi areal</label>
+      <label><input type="radio" name="PG8" value="d"> d. Keterkaitan keruangan</label>
+    </div>
+
+    <div class="question">
+      <p>9. Sistem komputer untuk mengumpulkan, menyimpan, menganalisis, dan menampilkan data geografis disebut...</p>
+      <label><input type="radio" name="PG9" value="a"> a. GPS</label>
+      <label><input type="radio" name="PG9" value="b"> b. Remote Sensing</label>
+      <label><input type="radio" name="PG9" value="c"> c. SIG (Sistem Informasi Geografis)</label>
+      <label><input type="radio" name="PG9" value="d"> d. Fotogrametri</label>
+    </div>
+
+    <div class="question">
+      <p>10. Geografi disebut sebagai "ilmu jembatan" karena...</p>
+      <label><input type="radio" name="PG10" value="a"> a. Geografi hanya mempelajari jembatan fisik</label>
+      <label><input type="radio" name="PG10" value="b"> b. Geografi menghubungkan ilmu-ilmu alam dengan ilmu-ilmu sosial</label>
+      <label><input type="radio" name="PG10" value="c"> c. Geografi adalah ilmu tertua di dunia</label>
+      <label><input type="radio" name="PG10" value="d"> d. Geografi hanya mempelajari transportasi</label>
+    </div>
+
+    <h3>✍️ Bagian B – Essay (5 soal × 20 poin = 100 poin)</h3>
+    <p style="color:#e76f51; font-weight:600;">⚠️ Mohon isi semua 5 soal essay dengan jawaban yang lengkap!</p>
+
+    <div class="question">
+      <p>1. Jelaskan perbedaan antara geografi fisik, geografi manusia, geografi regional, dan geografi teknik! Berikan masing-masing 2 contoh cabang ilmu dan topik kajiannya!</p>
+      <textarea name="Essay 1" id="essay1" required placeholder="Tuliskan jawaban Anda di sini..."></textarea>
+    </div>
+
+    <div class="question">
+      <p>2. Sebutkan dan jelaskan 10 konsep esensial geografi! Berikan contoh konkret dari masing-masing konsep dalam kehidupan sehari-hari di Indonesia!</p>
+      <textarea name="Essay 2" id="essay2" required placeholder="Tuliskan jawaban Anda di sini..."></textarea>
+    </div>
+
+    <div class="question">
+      <p>3. Bandingkan tiga pendekatan geografi (keruangan, kelingkungan, kompleks wilayah)! Berikan contoh fenomena di Indonesia yang dapat dikaji dari ketiga pendekatan tersebut!</p>
+      <textarea name="Essay 3" id="essay3" required placeholder="Tuliskan jawaban Anda di sini..."></textarea>
+    </div>
+
+    <div class="question">
+      <p>4. Analisis keterkaitan geografi dengan minimal 5 ilmu lain! Jelaskan bagaimana geografi berinteraksi dengan ilmu-ilmu tersebut dalam mengkaji suatu fenomena!</p>
+      <textarea name="Essay 4" id="essay4" required placeholder="Tuliskan jawaban Anda di sini..."></textarea>
+    </div>
+
+    <div class="question">
+      <p>5. Hubungkan minimal 2 dalil Al-Quran atau Hadits yang relevan dengan ruang lingkup geografi! Jelaskan bagaimana dalil tersebut mendorong umat Islam untuk mempelajari bumi secara komprehensif!</p>
+      <textarea name="Essay 5" id="essay5" required placeholder="Tuliskan jawaban Anda di sini..."></textarea>
+    </div>
+
+    <div class="result-box" id="resultBox">
+      <h3>📊 Hasil Uji Formatif</h3>
+      <div class="result-score" id="totalScore">0</div>
+      <div class="result-detail" id="resultDetail">Bagian A (PG): 0/100 | Bagian B (Essay): 0/100 (dinilai manual)</div>
+      <p style="margin-top:15px; color:#555;">Nilai essay akan dinilai secara manual oleh guru. Total maksimal: 200 poin.</p>
+    </div>
+
+    <div class="btn-group">
+      <button type="submit" class="btn btn-primary">✉️ KIRIM JAWABAN & LIHAT HASIL</button>
+      <button type="button" class="btn btn-warning" onclick="unduhPDF()">📥 UNDUH PDF LENGKAP</button>
+      <button type="button" class="btn btn-info" onclick="unduhSkor()">📊 UNDUH SKOR SAJA</button>
+      <button type="button" class="btn btn-success" onclick="kirimEmailGuru()">✉️ KIRIM EMAIL GURU</button>
+      <button type="button" class="btn btn-danger" onclick="mulaiUlang()">🔄 MULAI ULANG</button>
+    </div>
+
+  </form>
+</section>
+
+<footer>
+  <p>© 2026 Fitri Wulandari — SMA IT ABI CENTER | Geografi Kelas X</p>
+  <p>📧 <a href="mailto:fitriwulandari.4985@guru.smp.belajar.id">fitriwulandari.4985@guru.smp.belajar.id</a></p>
+  <p style="margin-top:10px; font-style:italic; opacity:0.9;">"Maka apakah mereka tidak memperhatikan unta bagaimana dia diciptakan? Dan langit, bagaimana ia ditinggikan? Dan gunung-gunung bagaimana ia ditegakkan? Dan bumi bagaimana ia dihamparkan?" — QS. Al-Ghasyiyah: 17-20</p>
+</footer>
+
+<script>
+  // Set tanggal otomatis
+  document.getElementById('tanggalOtomatis').value = new Date().toLocaleDateString('id-ID', {
+    weekday: 'long', year: 'numeric', month: 'long', day: 'numeric'
+  });
+  document.getElementById('tanggal').valueAsDate = new Date();
+
+  // Kunci Jawaban PG
+  const kunciJawaban = {
+    PG1: 'b',   // Geografi fisik
+    PG2: 'b',   // Kartografi
+    PG3: 'c',   // Aglomerasi
+    PG4: 'b',   // Pendekatan kelingkungan
+    PG5: 'b',   // Manfaat suatu fenomena bagi manusia yang bersifat relatif
+    PG6: 'c',   // Geografi regional
+    PG7: 'b',   // QS. Al-Ghasyiyah: 17-20
+    PG8: 'c',   // Diferensiasi areal
+    PG9: 'c',   // SIG (Sistem Informasi Geografis)
+    PG10: 'b'   // Geografi menghubungkan ilmu-ilmu alam dengan ilmu-ilmu sosial
+  };
+
+  // Hitung skor PG
+  function hitungSkorPG() {
+    let skor = 0;
+    let terjawab = 0;
+    for (let i = 1; i <= 10; i++) {
+      const jawaban = document.querySelector(`input[name="PG${i}"]:checked`);
+      if (jawaban) {
+        terjawab++;
+        if (jawaban.value === kunciJawaban[`PG${i}`]) {
+          skor += 10;
+        }
+      }
+    }
+    return { skor, terjawab };
+  }
+
+  // Validasi form sebelum submit
+  document.getElementById('quizForm').addEventListener('submit', function(e) {
+    e.preventDefault();
+    
+    const alertError = document.getElementById('alertError');
+    const alertSuccess = document.getElementById('alertSuccess');
+    
+    // Validasi data peserta
+    const nama = document.getElementById('nama').value.trim();
+    const nis = document.getElementById('nis').value.trim();
+    const kelas = document.getElementById('kelas').value;
+    const tanggal = document.getElementById('tanggal').value;
+    
+    if (!nama || !nis || !kelas || !tanggal) {
+      alertError.style.display = 'block';
+      alertError.textContent = '⚠️ Mohon lengkapi data peserta (Nama, NIS, Kelas, Tanggal)!';
+      window.scrollTo({ top: document.getElementById('quiz').offsetTop, behavior: 'smooth' });
+      return;
+    }
+    
+    // Validasi PG
+    const { skor: skorPG, terjawab } = hitungSkorPG();
+    if (terjawab < 10) {
+      alertError.style.display = 'block';
+      alertError.textContent = `⚠️ Anda baru menjawab ${terjawab} dari 10 soal pilihan ganda. Mohon lengkapi semua soal!`;
+      window.scrollTo({ top: document.getElementById('quiz').offsetTop, behavior: 'smooth' });
+      return;
+    }
+    
+    // Validasi Essay
+    let essayTerjawab = 0;
+    for (let i = 1; i <= 5; i++) {
+      const essay = document.getElementById(`essay${i}`).value.trim();
+      if (essay.length > 20) essayTerjawab++;
+    }
+    if (essayTerjawab < 5) {
+      alertError.style.display = 'block';
+      alertError.textContent = `⚠️ Mohon isi semua 5 soal essay dengan jawaban yang lengkap (minimal 20 karakter)!`;
+      window.scrollTo({ top: document.getElementById('quiz').offsetTop, behavior: 'smooth' });
+      return;
+    }
+    
+    // Tampilkan hasil
+    alertError.style.display = 'none';
+    alertSuccess.style.display = 'block';
+    
+    const resultBox = document.getElementById('resultBox');
+    const totalScore = document.getElementById('totalScore');
+    const resultDetail = document.getElementById('resultDetail');
+    
+    resultBox.style.display = 'block';
+    totalScore.textContent = skorPG + '/100';
+    resultDetail.textContent = `Bagian A (PG): ${skorPG}/100 | Bagian B (Essay): dinilai manual (maks 100) | Total Maksimal: 200`;
+    
+    // Tambahkan skor ke form untuk dikirim via email
+    const inputSkor = document.createElement('input');
+    inputSkor.type = 'hidden';
+    inputSkor.name = 'Skor Pilihan Ganda';
+    inputSkor.value = skorPG + '/100';
+    this.appendChild(inputSkor);
+    
+    const inputTotal = document.createElement('input');
+    inputTotal.type = 'hidden';
+    inputTotal.name = 'Total Skor (PG + Essay Manual)';
+    inputTotal.value = skorPG + '/100 + Essay (dinilai guru)';
+    this.appendChild(inputTotal);
+    
+    // Submit form ke FormSubmit.co
+    const formData = new FormData(this);
+    fetch('https://formsubmit.co/ajax/fitriwulandari.4985@guru.smp.belajar.id', {
+      method: 'POST',
+      body: formData
+    })
+    .then(response => response.json())
+    .then(data => {
+      console.log('Sukses:', data);
+      alertSuccess.textContent = '✅ Jawaban berhasil dikirim ke email guru! Terima kasih telah mengerjakan uji formatif.';
+    })
+    .catch(error => {
+      console.error('Error:', error);
+      alertSuccess.textContent = '⚠️ Jawaban tersimpan lokal. Silakan coba kirim ulang atau screenshot hasil.';
+    });
+    
+    window.scrollTo({ top: resultBox.offsetTop, behavior: 'smooth' });
+  });
+
+  // Unduh PDF (simulasi - membuka print dialog)
+  function unduhPDF() {
+    window.print();
+  }
+
+  // Unduh Skor saja
+  function unduhSkor() {
+    const { skor } = hitungSkorPG();
+    const nama = document.getElementById('nama').value || 'Belum diisi';
+    const nis = document.getElementById('nis').value || 'Belum diisi';
+    const kelas = document.getElementById('kelas').value || 'Belum diisi';
+    
+    const content = `
+HASIL UJI FORMATIF 3
+RUANG LINGKUP GEOGRAFI
+==========================
+Nama: ${nama}
+NIS: ${nis}
+Kelas: ${kelas}
+Tanggal: ${document.getElementById('tanggal').value}
+
+SKOR PILIHAN GANDA: ${skor}/100
+SKOR ESSAY: dinilai manual (maks 100)
+TOTAL MAKSIMAL: 200
+
+Detail Jawaban PG:
+${Array.from({length: 10}, (_, i) => {
+  const jwbn = document.querySelector(`input[name="PG${i+1}"]:checked`);
+  return `PG${i+1}: ${jwbn ? jwbn.value.toUpperCase() : 'Belum dijawab'} (Kunci: ${kunciJawaban[`PG${i+1}`].toUpperCase()})`;
+}).join('\n')}
+    `.trim();
+    
+    const blob = new Blob([content], { type: 'text/plain' });
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement('a');
+    a.href = url;
+    a.download = `Skor_UjiFormatif3_${nama.replace(/\s+/g, '_')}.txt`;
+    a.click();
+    URL.revokeObjectURL(url);
+  }
+
+  // Kirim Email Guru (mailto)
+  function kirimEmailGuru() {
+    const nama = document.getElementById('nama').value || 'Belum diisi';
+    const nis = document.getElementById('nis').value || 'Belum diisi';
+    const kelas = document.getElementById('kelas').value || 'Belum diisi';
+    const { skor } = hitungSkorPG();
+    
+    const subject = encodeURIComponent(`Uji Formatif 3 - ${nama} - Kelas ${kelas}`);
+    const body = encodeURIComponent(
+      `Yth. Ibu Fitri Wulandari,\n\n` +
+      `Berikut hasil Uji Formatif 3 saya:\n\n` +
+      `Nama: ${nama}\n` +
+      `NIS: ${nis}\n` +
+      `Kelas: ${kelas}\n` +
+      `Tanggal: ${document.getElementById('tanggal').value}\n` +
+      `Skor PG: ${skor}/100\n\n` +
+      `Mohon penilaian untuk bagian essay.\n\n` +
+      `Terima kasih.`
+    );
+    
+    window.location.href = `mailto:fitriwulandari.4985@guru.smp.belajar.id?subject=${subject}&body=${body}`;
+  }
+
+  // Mulai Ulang
+  function mulaiUlang() {
+    if (confirm('Apakah Anda yakin ingin mengulang uji formatif? Semua jawaban akan dihapus.')) {
+      document.getElementById('quizForm').reset();
+      document.getElementById('resultBox').style.display = 'none';
+      document.getElementById('alertError').style.display = 'none';
+      document.getElementById('alertSuccess').style.display = 'none';
+      document.getElementById('sekolah').value = 'SMA IT ABI CENTER';
+      document.getElementById('tanggal').valueAsDate = new Date();
+      window.scrollTo({ top: document.getElementById('quiz').offsetTop, behavior: 'smooth' });
+    }
+  }
+</script>
+
+</body>
+</html>

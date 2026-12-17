@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Geografi Kelas X - Fitri Wulandari</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { font-family: 'Segoe UI', Tahoma, sans-serif; line-height: 1.6; color: #2c3e50; background: #f8f9fa; }
+  
+  /* NAVBAR */
+  nav { background: #1a5f7a; padding: 15px 5%; position: sticky; top: 0; z-index: 1000; box-shadow: 0 2px 10px rgba(0,0,0,0.1); }
+  nav ul { display: flex; justify-content: center; gap: 25px; list-style: none; flex-wrap: wrap; }
+  nav a { color: #fff; text-decoration: none; font-weight: 500; transition: 0.3s; }
+  nav a:hover { color: #ffd166; }
+
+  /* HERO */
+  .hero { background: linear-gradient(135deg, #1a5f7a 0%, #2d8b9e 100%); color: #fff; padding: 60px 5%; text-align: center; }
+  .hero .cover-wrapper { max-width: 280px; margin: 0 auto 25px; }
+  .hero .cover-wrapper img { width: 100%; border-radius: 10px; box-shadow: 0 15px 40px rgba(0,0,0,0.3); }
+  .hero h1 { font-size: 2.4rem; margin-bottom: 10px; }
+  .hero .subtitle { font-size: 1.15rem; opacity: 0.95; margin-bottom: 8px; }
+  .hero .author { font-style: italic; margin-bottom: 25px; opacity: 0.9; }
+  .hero .btn-group { display: flex; gap: 15px; justify-content: center; flex-wrap: wrap; }
+  .btn { padding: 12px 28px; border-radius: 30px; text-decoration: none; font-weight: 600; transition: 0.3s; display: inline-block; }
+  .btn-primary { background: #ffd166; color: #1a5f7a; }
+  .btn-primary:hover { background: #ffbf47; transform: translateY(-2px); }
+  .btn-outline { border: 2px solid #fff; color: #fff; }
+  .btn-outline:hover { background: #fff; color: #1a5f7a; }
+
+  /* SECTIONS */
+  section { padding: 60px 5%; max-width: 1200px; margin: 0 auto; }
+  section h2 { text-align: center; color: #1a5f7a; font-size: 2rem; margin-bottom: 40px; position: relative; }
+  section h2::after { content: ''; display: block; width: 60px; height: 4px; background: #ffd166; margin: 12px auto 0; border-radius: 2px; }
+
+  /* TENTANG BUKU */
+  .about-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 25px; margin-top: 30px; }
+  .feature-card { background: #fff; padding: 25px; border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.06); border-top: 4px solid #1a5f7a; transition: 0.3s; }
+  .feature-card:hover { transform: translateY(-5px); box-shadow: 0 8px 25px rgba(0,0,0,0.12); }
+  .feature-card .icon { font-size: 2.2rem; margin-bottom: 12px; }
+  .feature-card h3 { color: #1a5f7a; margin-bottom: 10px; }
+
+  /* DETAIL BUKU */
+  .detail-table { width: 100%; max-width: 700px; margin: 0 auto; background: #fff; border-radius: 12px; overflow: hidden; box-shadow: 0 4px 15px rgba(0,0,0,0.08); }
+  .detail-table table { width: 100%; border-collapse: collapse; }
+  .detail-table td { padding: 14px 20px; border-bottom: 1px solid #eee; }
+  .detail-table td:first-child { font-weight: 600; background: #f0f7fa; width: 40%; color: #1a5f7a; }
+  .detail-table tr:last-child td { border-bottom: none; }
+
+  /* PENULIS */
+  .author-section { background: #fff; border-radius: 15px; padding: 40px; box-shadow: 0 4px 20px rgba(0,0,0,0.06); display: grid; grid-template-columns: 200px 1fr; gap: 30px; align-items: center; }
+  .author-photo img { width: 100%; border-radius: 50%; border: 5px solid #ffd166; box-shadow: 0 8px 20px rgba(0,0,0,0.15); }
+  .author-info h3 { color: #1a5f7a; font-size: 1.6rem; margin-bottom: 5px; }
+  .author-info .role { color: #e76f51; font-weight: 600; margin-bottom: 15px; }
+  .author-info p { margin-bottom: 12px; }
+  .author-contact { margin-top: 15px; }
+  .author-contact a { color: #1a5f7a; text-decoration: none; margin-right: 15px; }
+
+  /* DAFTAR ISI */
+  .toc-container { background: #fff; border-radius: 15px; padding: 30px; box-shadow: 0 4px 20px rgba(0,0,0,0.06); }
+  .toc-bab { margin-bottom: 25px; }
+  .toc-bab-title { background: #1a5f7a; color: #fff; padding: 12px 20px; border-radius: 8px; font-weight: 600; margin-bottom: 10px; }
+  .toc-list { list-style: none; }
+  .toc-list li { padding: 10px 15px; border-bottom: 1px solid #eee; display: flex; align-items: center; }
+  .toc-list li:last-child { border-bottom: none; }
+  .toc-list .no { width: 30px; font-weight: 600; color: #1a5f7a; }
+  .toc-list .pertemuan { flex: 1; }
+  .toc-list .topik { flex: 2; color: #555; }
+  .toc-list a { color: #2d8b9e; text-decoration: none; font-weight: 500; padding: 5px 12px; border: 1px solid #2d8b9e; border-radius: 20px; transition: 0.3s; }
+  .toc-list a:hover { background: #2d8b9e; color: #fff; }
+  .toc-list .uts { background: #e76f51; color: #fff; padding: 5px 12px; border-radius: 20px; font-weight: 600; }
+  .toc-list .uas { background: #264653; color: #fff; padding: 5px 12px; border-radius: 20px; font-weight: 600; }
+
+  /* CUPlikan */
+  .snippet-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px; }
+  .snippet-card { background: #fff; padding: 25px; border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.06); }
+  .snippet-card .emoji { font-size: 2rem; margin-bottom: 10px; }
+  .snippet-card h4 { color: #1a5f7a; margin-bottom: 8px; }
+
+  /* TESTIMONI */
+  .testi-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px; }
+  .testi-card { background: #fff; padding: 25px; border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.06); border-left: 4px solid #ffd166; }
+  .testi-card p { font-style: italic; margin-bottom: 15px; color: #555; }
+  .testi-card .name { font-weight: 600; color: #1a5f7a; }
+  .testi-card .role { font-size: 0.9rem; color: #888; }
+
+  /* CTA */
+  .cta-section { background: linear-gradient(135deg, #1a5f7a 0%, #2d8b9e 100%); color: #fff; text-align: center; padding: 60px 5%; border-radius: 15px; margin: 40px 5%; max-width: 1100px; margin-left: auto; margin-right: auto; }
+  .cta-section h2 { color: #fff; }
+  .cta-section h2::after { background: #ffd166; }
+  .cta-section p { margin: 20px 0; font-size: 1.1rem; }
+
+  /* FOOTER */
+  footer { background: #264653; color: #fff; text-align: center; padding: 30px 5%; margin-top: 40px; }
+  footer a { color: #ffd166; text-decoration: none; }
+  footer .quote { font-style: italic; margin-top: 15px; opacity: 0.9; }
+
+  /* RESPONSIVE */
+  @media (max-width: 768px) {
+    .author-section { grid-template-columns: 1fr; text-align: center; }
+    .author-photo { max-width: 200px; margin: 0 auto; }
+    .hero h1 { font-size: 1.8rem; }
+    .toc-list { flex-direction: column; }
+    .toc-list li { flex-wrap: wrap; gap: 8px; }
+  }
+</style>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav>
+  <ul>
+    <li><a href="#about">Tentang Buku</a></li>
+    <li><a href="#author">Penulis</a></li>
+    <li><a href="#toc">Daftar Isi</a></li>
+    <li><a href="#testi">Testimoni</a></li>
+    <li><a href="#cta">Pesan Sekarang</a></li>
+  </ul>
+</nav>
+
+<!-- HERO -->
+<header class="hero">
+  <div class="cover-wrapper">
+    <img src="cover-buku.png" alt="Cover Buku Geografi Kelas X" id="coverBuku">
+  </div>
+  <h1>Geografi Kelas X</h1>
+  <p class="subtitle">Memahami Bumi, Membangun Peradaban — Panduan Komprehensif Ilmu Geografi untuk Siswa SMA/MA</p>
+  <p class="author">Oleh: Fitri Wulandari</p>
+  <div class="btn-group">
+    <a href="#cta" class="btn btn-primary">📖 Pesan Buku Sekarang</a>
+    <a href="#toc" class="btn btn-outline">Baca Daftar Isi</a>
+  </div>
+</header>
+
+<!-- TENTANG BUKU -->
+<section id="about">
+  <h2>Tentang Buku</h2>
+  <p style="text-align:center; max-width:800px; margin:0 auto; font-size:1.05rem;">
+    Buku ini hadir sebagai panduan belajar geografi yang komprehensif dan menyenangkan bagi siswa kelas X. 
+    Disusun secara sistematis sesuai kurikulum terbaru, buku ini memandu siswa memahami konsep dasar geografi, 
+    keterampilan membaca peta, teknologi penginderaan jauh, hingga Sistem Informasi Geografis (SIG) dengan 
+    pendekatan kontekstual dan contoh nyata dari lingkungan sekitar.
+  </p>
+  <div class="about-grid">
+    <div class="feature-card">
+      <div class="icon">🗺️</div>
+      <h3>Peta & Kartografi</h3>
+      <p>Pemahaman mendalam tentang komponen peta, proyeksi, skala, dan teknik pembuatan peta yang akurat.</p>
+    </div>
+    <div class="feature-card">
+      <div class="icon">🛰️</div>
+      <h3>Penginderaan Jauh</h3>
+      <p>Mengenal teknologi satelit, citra digital, dan interpretasi data spasial untuk analisis lingkungan.</p>
+    </div>
+    <div class="feature-card">
+      <div class="icon">💻</div>
+      <h3>Sistem Informasi Geografis</h3>
+      <p>Pengenalan SIG sebagai tools modern dalam pengelolaan data keruangan dan pengambilan keputusan.</p>
+    </div>
+    <div class="feature-card">
+      <div class="icon">🌍</div>
+      <h3>Konsep & Prinsip Geografi</h3>
+      <p>Menguasai 10 konsep esensial dan 4 prinsip geografi yang menjadi fondasi ilmu ini.</p>
+    </div>
+  </div>
+</section>
+
+<!-- DETAIL BUKU -->
+<section>
+  <h2>Detail Buku</h2>
+  <div class="detail-table">
+    <table>
+      <tr><td>Judul</td><td>Geografi Kelas X</td></tr>
+      <tr><td>Penulis</td><td>Fitri Wulandari</td></tr>
+      <tr><td>Homebase</td><td>SMA IT ABI CENTER</td></tr>
+      <tr><td>Email</td><td><a href="mailto:fitriwulandari.4985@guru.smp.belajar.id">fitriwulandari.4985@guru.smp.belajar.id</a></td></tr>
+      <tr><td>Penerbit</td><td>SMA IT ABI CENTER Press</td></tr>
+      <tr><td>Tahun Terbit</td><td>2026</td></tr>
+      <tr><td>Tebal</td><td>xii + 248 halaman</td></tr>
+      <tr><td>Format</td><td>Cetak & Digital (E-Book)</td></tr>
+      <tr><td>Jumlah Bab</td><td>2 Bab dengan 12 Pertemuan</td></tr>
+    </table>
+  </div>
+</section>
+
+<!-- PENULIS -->
+<section id="author">
+  <h2>Tentang Penulis</h2>
+  <div class="author-section">
+    <div class="author-photo">
+      <img src="photo-penulis.jpg" alt="Fitri Wulandari" id="photoPenulis">
+    </div>
+    <div class="author-info">
+      <h3>Fitri Wulandari</h3>
+      <p class="role">Guru Geografi & Pendidik</p>
+      <p>
+        Berbasis di SMA IT ABI CENTER, Fitri Wulandari telah mendedikasikan kariernya untuk mengajarkan 
+        ilmu geografi dengan pendekatan yang menyenangkan dan relevan dengan kehidupan siswa. Dengan 
+        pengalaman mengajar yang kaya, ia berhasil merumuskan materi geografi kelas X menjadi sajian 
+        yang terstruktur, mudah dipahami, dan aplikatif.
+      </p>
+      <p>
+        Selain mengajar, beliau aktif mengembangkan media pembelajaran berbasis teknologi, membimbing 
+        siswa dalam kompetisi sains, dan mengintegrasikan nilai-nilai keislaman dalam pembelajaran geografi. 
+        Buku ini adalah kristalisasi dari pengalaman bertahun-tahun di ruang kelas.
+      </p>
+      <div class="author-contact">
+        📧 <a href="mailto:fitriwulandari.4985@guru.smp.belajar.id">fitriwulandari.4985@guru.smp.belajar.id</a>
+        🏫 <span>SMA IT ABI CENTER</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- DAFTAR ISI -->
+<section id="toc">
+  <h2>Daftar Isi</h2>
+  <p style="text-align:center; margin-bottom:25px; color:#666;">Terdiri dari 2 Bab dengan 12 Pertemuan — klik untuk membaca tiap pertemuan (membuka di tab baru)</p>
+  
+  <div class="toc-container">
+    <!-- BAB 1 -->
+    <div class="toc-bab">
+      <div class="toc-bab-title">BAB 1: Pengantar Ilmu Geografi</div>
+      <ul class="toc-list">
+        <li>
+          <span class="no">1</span>
+          <span class="pertemuan">Pertemuan 1</span>
+          <span class="topik">Perkembangan Ilmu Geografi</span>
+          <a href="1.html" target="_blank">Buka →</a>
+        </li>
+        <li>
+          <span class="no">2</span>
+          <span class="pertemuan">Pertemuan 2</span>
+          <span class="topik">Objek dan Aspek Geografi</span>
+          <a href="2.html" target="_blank">Buka →</a>
+        </li>
+        <li>
+          <span class="no">3</span>
+          <span class="pertemuan">Pertemuan 3</span>
+          <span class="topik">Ruang Lingkup Geografi</span>
+          <a href="3.html" target="_blank">Buka →</a>
+        </li>
+        <li>
+          <span class="no">4</span>
+          <span class="pertemuan">Pertemuan 4</span>
+          <span class="topik">Pendekatan dan Konsep Geografi</span>
+          <a href="4.html" target="_blank">Buka →</a>
+        </li>
+        <li>
+          <span class="no">5</span>
+          <span class="pertemuan">Pertemuan 5</span>
+          <span class="topik">Prinsip Geografi</span>
+          <a href="5.html" target="_blank">Buka →</a>
+        </li>
+        <li>
+          <span class="no">6</span>
+          <span class="pertemuan">Pertemuan 6</span>
+          <span class="topik">Ujian Tengah Semester (UTS)</span>
+          <span class="uts">UTS</span>
+        </li>
+      </ul>
+    </div>
+
+    <!-- BAB 2 -->
+    <div class="toc-bab">
+      <div class="toc-bab-title">BAB 2: Peta, Penginderaan Jauh, dan SIG</div>
+      <ul class="toc-list">
+        <li>
+          <span class="no">7</span>
+          <span class="pertemuan">Pertemuan 7</span>
+          <span class="topik">Definisi Peta</span>
+          <a href="7.html" target="_blank">Buka →</a>
+        </li>
+        <li>
+          <span class="no">8</span>
+          <span class="pertemuan">Pertemuan 8</span>
+          <span class="topik">Komponen-Komponen Peta</span>
+          <a href="8.html" target="_blank">Buka →</a>
+        </li>
+        <li>
+          <span class="no">9</span>
+          <span class="pertemuan">Pertemuan 9</span>
+          <span class="topik">Dasar-Dasar Penginderaan Jauh</span>
+          <a href="9.html" target="_blank">Buka →</a>
+        </li>
+        <li>
+          <span class="no">10</span>
+          <span class="pertemuan">Pertemuan 10</span>
+          <span class="topik">Komponen-Komponen Penginderaan Jauh</span>
+          <a href="10.html" target="_blank">Buka →</a>
+        </li>
+        <li>
+          <span class="no">11</span>
+          <span class="pertemuan">Pertemuan 11</span>
+          <span class="topik">Interpretasi Citra dan Penginderaan Jauh</span>
+          <a href="11.html" target="_blank">Buka →</a>
+        </li>
+        <li>
+          <span class="no">12</span>
+          <span class="pertemuan">Pertemuan 12</span>
+          <span class="topik">Sistem Informasi Geografis (SIG)</span>
+          <a href="12.html" target="_blank">Buka →</a>
+        </li>
+        <li>
+          <span class="no">13</span>
+          <span class="pertemuan">Pertemuan 13</span>
+          <span class="topik">Komponen Sistem Informasi Geografis</span>
+          <a href="13.html" target="_blank">Buka →</a>
+        </li>
+        <li>
+          <span class="no">14</span>
+          <span class="pertemuan">Pertemuan 14</span>
+          <span class="topik">Ujian Akhir Semester (UAS)</span>
+          <span class="uas">UAS</span>
+        </li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- CUPlikan -->
+<section>
+  <h2>Cuplikan & Inspirasi Belajar</h2>
+  <p style="text-align:center; margin-bottom:30px; color:#666;">Tonton sekilas materi dan penjelasan mendalam dari penulis</p>
+  <div class="snippet-grid">
+    <div class="snippet-card">
+      <div class="emoji">🌐</div>
+      <h4>Filosofi Ilmu Geografi</h4>
+      <p>Penjelasan tentang bagaimana geografi menghubungkan manusia dengan lingkungannya secara holistik.</p>
+    </div>
+    <div class="snippet-card">
+      <div class="emoji">🗺️</div>
+      <h4>Teknik Membaca Peta</h4>
+      <p>Rahasia memahami simbol, skala, dan legenda peta untuk analisis spasial yang akurat.</p>
+    </div>
+    <div class="snippet-card">
+      <div class="emoji">🛰️</div>
+      <h4>Interpretasi Citra Satelit</h4>
+      <p>Demonstrasi langkah demi langkah mengidentifikasi objek dari citra penginderaan jauh.</p>
+    </div>
+    <div class="snippet-card">
+      <div class="emoji">💻</div>
+      <h4>Dasar-Dasar SIG</h4>
+      <p>Pengenalan software SIG dan cara mengolah data keruangan untuk pemecahan masalah.</p>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONI -->
+<section id="testi">
+  <h2>Apa Kata Mereka?</h2>
+  <div class="testi-grid">
+    <div class="testi-card">
+      <p>"Buku yang sangat sistematis! Penjelasan tentang konsep dan prinsip geografi sangat mudah dipahami siswa saya. Materi SIG-nya juga sangat update."</p>
+      <div class="name">Dra. Siti Aminah, M.Pd.</div>
+      <div class="role">Guru Geografi, SMA Negeri 1</div>
+    </div>
+    <div class="testi-card">
+      <p>"Bab tentang penginderaan jauh dan SIG adalah harta karun. Jarang ada buku sekolah yang membahas teknologi spasial dengan sedetail dan seaplikatif ini."</p>
+      <div class="name">Ahmad Rizki, S.Pd.</div>
+      <div class="role">Koordinator Kurikulum</div>
+    </div>
+    <div class="testi-card">
+      <p>"Selain materi, saya sangat menghargai pendekatan kontekstual yang digunakan. Buku ini membuat geografi terasa relevan dengan kehidupan sehari-hari siswa."</p>
+      <div class="name">Dr. Hendra Wijaya</div>
+      <div class="role">Akademisi & Praktisi Pendidikan</div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section id="cta" class="cta-section">
+  <h2>📚 Dapatkan Buku Ini Sekarang!</h2>
+  <p>Pesan buku "Geografi Kelas X" dan mulai perjalanan memahami bumi bersama Fitri Wulandari.</p>
+  <a href="respon-pembaca.html" class="btn btn-primary" style="background:#ffd166; color:#1a5f7a;">✉️ Berikan Respon / Pesan Buku</a>
+  <p style="margin-top:20px; font-size:0.95rem; opacity:0.9;">Tersedia dalam versi cetak dan digital. Gratis ongkir untuk wilayah sekitar SMA IT ABI CENTER.</p>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <p>© 2026 Fitri Wulandari — SMA IT ABI CENTER</p>
+  <p>📧 <a href="mailto:fitriwulandari.4985@guru.smp.belajar.id">fitriwulandari.4985@guru.smp.belajar.id</a> | 
+  <a href="#">Kebijakan Privasi</a> | 
+  <a href="respon-pembaca.html">Kontak</a></p>
+  <p class="quote">"Geografi adalah jendela untuk memahami dunia, warisan yang mengajarkan kita tentang rumah bersama."</p>
+</footer>
+
+<!-- SCRIPT PENGGANTI GAMBAR -->
+<script>
+  /* ============================================
+     SCRIPT PENGGANTI COVER BUKU & PHOTO PENULIS
+     Cara penggunaan:
+     1. Simpan file gambar dengan nama:
+        - cover-buku.png  (untuk cover buku)
+        - photo-penulis.jpg (untuk foto penulis)
+     2. Letakkan di folder yang sama dengan file HTML ini
+     3. Gambar akan otomatis tampil
+     
+     Untuk mengganti gambar, cukup replace file 
+     dengan nama yang sama, atau ubah nama file 
+     di bawah ini sesuai kebutuhan.
+  ============================================ */
+  
+  // Konfigurasi nama file gambar
+  const CONFIG = {
+    coverBuku: 'cover-buku.png',      // Nama file cover buku
+    photoPenulis: 'photo-penulis.jpg'  // Nama file photo penulis
+  };
+
+  // Fungsi untuk memuat gambar
+  function loadImages() {
+    const coverImg = document.getElementById('coverBuku');
+    const photoImg = document.getElementById('photoPenulis');
+    
+    if (coverImg) {
+      coverImg.src = CONFIG.coverBuku;
+      coverImg.onerror = function() {
+        this.src = 'data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="280" height="400"><rect fill="%231a5f7a" width="280" height="400"/><text fill="white" font-family="Arial" font-size="20" x="50%" y="50%" text-anchor="middle">Cover Buku</text><text fill="white" font-family="Arial" font-size="16" x="50%" y="55%" text-anchor="middle">Geografi Kelas X</text></svg>';
+        console.warn('File cover-buku.png tidak ditemukan. Menampilkan placeholder.');
+      };
+    }
+    
+    if (photoImg) {
+      photoImg.src = CONFIG.photoPenulis;
+      photoImg.onerror = function() {
+        this.src = 'data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="200" height="200"><circle fill="%23ffd166" cx="100" cy="100" r="95"/><text fill="%231a5f7a" font-family="Arial" font-size="16" x="50%" y="50%" text-anchor="middle">Foto Penulis</text></svg>';
+        console.warn('File photo-penulis.jpg tidak ditemukan. Menampilkan placeholder.');
+      };
+    }
+  }
+
+  // Fungsi untuk mengganti gambar secara dinamis (bisa dipanggil dari console)
+  window.gantiCoverBuku = function(namaFileBaru) {
+    CONFIG.coverBuku = namaFileBaru;
+    document.getElementById('coverBuku').src = namaFileBaru;
+    console.log('Cover buku diganti ke: ' + namaFileBaru);
+  };
+
+  window.gantiPhotoPenulis = function(namaFileBaru) {
+    CONFIG.photoPenulis = namaFileBaru;
+    document.getElementById('photoPenulis').src = namaFileBaru;
+    console.log('Photo penulis diganti ke: ' + namaFileBaru);
+  };
+
+  // Jalankan saat halaman dimuat
+  window.addEventListener('DOMContentLoaded', loadImages);
+</script>
+
+</body>
+</html>

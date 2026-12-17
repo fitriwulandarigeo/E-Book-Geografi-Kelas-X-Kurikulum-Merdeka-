@@ -1,0 +1,1031 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ujian Tengah Semester - Geografi Kelas X</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { font-family: 'Segoe UI', Tahoma, sans-serif; line-height: 1.7; color: #2c3e50; background: #f8f9fa; }
+  
+  nav { background: #1a5f7a; padding: 15px 5%; position: sticky; top: 0; z-index: 1000; box-shadow: 0 2px 10px rgba(0,0,0,0.1); }
+  nav ul { display: flex; justify-content: center; gap: 25px; list-style: none; flex-wrap: wrap; }
+  nav a { color: #fff; text-decoration: none; font-weight: 500; transition: 0.3s; }
+  nav a:hover { color: #ffd166; }
+  
+  .bab-header { background: linear-gradient(135deg, #1a5f7a 0%, #2d8b9e 100%); color: #fff; padding: 60px 5% 50px; text-align: center; }
+  .bab-header .label { display: inline-block; background: #ffd166; color: #1a5f7a; padding: 6px 18px; border-radius: 20px; font-weight: 600; margin-bottom: 15px; font-size: 0.9rem; }
+  .bab-header h1 { font-size: 2.4rem; margin-bottom: 12px; }
+  .bab-header p { font-size: 1.1rem; opacity: 0.95; max-width: 750px; margin: 0 auto 25px; }
+  .nav-btns { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
+  .nav-btn { padding: 10px 22px; border-radius: 25px; text-decoration: none; font-weight: 500; transition: 0.3s; display: inline-block; font-size: 0.95rem; }
+  .nav-btn-outline { border: 2px solid #fff; color: #fff; }
+  .nav-btn-outline:hover { background: #fff; color: #1a5f7a; }
+  .nav-btn-primary { background: #ffd166; color: #1a5f7a; }
+  .nav-btn-primary:hover { background: #ffbf47; }
+  
+  .content { max-width: 1000px; margin: 0 auto; padding: 50px 5%; background: #fff; }
+  .content h2 { color: #1a5f7a; font-size: 1.8rem; margin: 35px 0 18px; padding-bottom: 10px; border-bottom: 3px solid #ffd166; }
+  .content h3 { color: #2d8b9e; font-size: 1.35rem; margin: 25px 0 12px; }
+  .content p { margin-bottom: 15px; text-align: justify; }
+  .content ul, .content ol { margin: 12px 0 18px 25px; }
+  .content li { margin-bottom: 8px; }
+  
+  .concept-box { background: #fff8e1; border-left: 5px solid #ffd166; padding: 20px 25px; border-radius: 8px; margin: 25px 0; }
+  .concept-box h4 { color: #e76f51; margin-bottom: 12px; }
+  .concept-box p { margin-bottom: 10px; }
+  .concept-box strong { color: #1a5f7a; }
+  
+  .tips-box { background: #e3f2fd; border-left: 5px solid #2196f3; padding: 20px 25px; border-radius: 8px; margin: 25px 0; }
+  .tips-box h4 { color: #1565c0; margin-bottom: 10px; }
+  
+  .warning-box { background: #ffebee; border-left: 5px solid #f44336; padding: 20px 25px; border-radius: 8px; margin: 25px 0; }
+  .warning-box h4 { color: #c62828; margin-bottom: 10px; }
+  
+  table { width: 100%; border-collapse: collapse; margin: 20px 0; background: #fff; border-radius: 8px; overflow: hidden; box-shadow: 0 2px 8px rgba(0,0,0,0.08); }
+  th { background: #1a5f7a; color: #fff; padding: 12px 15px; text-align: left; font-weight: 600; }
+  td { padding: 12px 15px; border-bottom: 1px solid #eee; }
+  tr:nth-child(even) td { background: #f8f9fa; }
+  tr:hover td { background: #e0f2f1; }
+  
+  .nav-bottom { display: flex; justify-content: space-between; align-items: center; padding: 25px 0; border-top: 2px solid #eee; margin-top: 40px; flex-wrap: wrap; gap: 12px; }
+  .nav-bottom a { color: #1a5f7a; text-decoration: none; font-weight: 500; }
+  .nav-bottom a:hover { color: #ffd166; }
+  
+  .quiz-section { background: #fff; border-top: 5px solid #1a5f7a; padding: 50px 5%; max-width: 1000px; margin: 0 auto; }
+  .quiz-header { background: linear-gradient(135deg, #1a5f7a 0%, #2d8b9e 100%); color: #fff; padding: 30px; border-radius: 12px; text-align: center; margin-bottom: 30px; }
+  .quiz-header h2 { color: #fff; border: none; margin: 0 0 10px; }
+  .quiz-header p { opacity: 0.95; }
+  
+  .quiz-form { background: #f8f9fa; padding: 30px; border-radius: 12px; }
+  .quiz-form h3 { color: #1a5f7a; margin: 25px 0 15px; padding-bottom: 8px; border-bottom: 2px solid #ffd166; }
+  .quiz-form h3:first-child { margin-top: 0; }
+  
+  .form-group { margin-bottom: 18px; }
+  .form-group label { display: block; font-weight: 600; margin-bottom: 6px; color: #2c3e50; }
+  .form-group label .req { color: #e76f51; }
+  .form-group input, .form-group select, .form-group textarea { width: 100%; padding: 10px 14px; border: 1px solid #ddd; border-radius: 6px; font-size: 1rem; font-family: inherit; }
+  .form-group input:focus, .form-group select:focus, .form-group textarea:focus { outline: none; border-color: #1a5f7a; }
+  .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 15px; }
+  
+  .question { background: #fff; padding: 20px; border-radius: 8px; margin-bottom: 15px; box-shadow: 0 2px 5px rgba(0,0,0,0.05); }
+  .question p { font-weight: 600; margin-bottom: 12px; color: #1a5f7a; }
+  .question label { display: block; padding: 8px 12px; margin-bottom: 6px; cursor: pointer; border-radius: 4px; transition: 0.2s; }
+  .question label:hover { background: #e0f2f1; }
+  .question input[type="radio"], .question input[type="checkbox"] { margin-right: 8px; }
+  .question textarea { width: 100%; min-height: 100px; padding: 10px; border: 1px solid #ddd; border-radius: 6px; font-family: inherit; resize: vertical; }
+  
+  .matching-row { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-bottom: 10px; align-items: center; }
+  .matching-row select { width: 100%; padding: 8px; border: 1px solid #ddd; border-radius: 4px; }
+  
+  .btn-group { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 25px; }
+  .btn { padding: 12px 24px; border: none; border-radius: 25px; font-weight: 600; cursor: pointer; transition: 0.3s; font-size: 0.95rem; text-decoration: none; display: inline-block; }
+  .btn-primary { background: #1a5f7a; color: #fff; }
+  .btn-primary:hover { background: #2d8b9e; }
+  .btn-success { background: #4caf50; color: #fff; }
+  .btn-success:hover { background: #388e3c; }
+  .btn-warning { background: #ff9800; color: #fff; }
+  .btn-warning:hover { background: #f57c00; }
+  .btn-danger { background: #f44336; color: #fff; }
+  .btn-danger:hover { background: #d32f2f; }
+  .btn-info { background: #00bcd4; color: #fff; }
+  .btn-info:hover { background: #0097a7; }
+  
+  .result-box { background: #e8f5e9; padding: 25px; border-radius: 10px; margin-top: 25px; text-align: center; display: none; }
+  .result-box h3 { color: #2e7d32; margin-bottom: 15px; }
+  .result-score { font-size: 2.5rem; font-weight: 700; color: #1a5f7a; margin: 15px 0; }
+  .result-detail { color: #555; margin-bottom: 15px; }
+  
+  .alert { padding: 12px 18px; border-radius: 6px; margin: 15px 0; display: none; }
+  .alert-error { background: #ffebee; color: #c62828; border-left: 4px solid #f44336; }
+  .alert-success { background: #e8f5e9; color: #2e7d32; border-left: 4px solid #4caf50; }
+  
+  footer { background: #264653; color: #fff; text-align: center; padding: 30px 5%; margin-top: 50px; }
+  footer a { color: #ffd166; text-decoration: none; }
+  
+  @media (max-width: 768px) {
+    .form-row { grid-template-columns: 1fr; }
+    .matching-row { grid-template-columns: 1fr; }
+    .bab-header h1 { font-size: 1.8rem; }
+    .content h2 { font-size: 1.5rem; }
+    table { font-size: 0.9rem; }
+    th, td { padding: 8px 10px; }
+  }
+</style>
+</head>
+<body>
+
+<nav>
+  <ul>
+    <li><a href="index.html">Beranda</a></li>
+    <li><a href="index.html#about">Tentang</a></li>
+    <li><a href="index.html#toc">Daftar Bab</a></li>
+    <li><a href="index.html#author">Penulis</a></li>
+  </ul>
+</nav>
+
+<header class="bab-header" id="top">
+  <span class="label">GEOGRAFI KELAS X</span>
+  <h1>Ujian Tengah Semester (UTS)</h1>
+  <h2 style="color:#fff; border:none; font-size:2rem; margin:10px 0;">Pertemuan 6</h2>
+  <p>Evaluasi komprehensif materi Bab 1: Pengantar Ilmu Geografi (Pertemuan 1-5) — mencakup sejarah geografi, objek & aspek, ruang lingkup, pendekatan & konsep, serta prinsip geografi.</p>
+  <div class="nav-btns">
+    <a href="5.html" class="nav-btn nav-btn-outline">← Pertemuan 5</a>
+    <a href="#review" class="nav-btn nav-btn-primary">Review Materi</a>
+    <a href="#quiz" class="nav-btn nav-btn-primary">Mulai UTS</a>
+  </div>
+</header>
+
+<main class="content" id="review">
+
+  <h2>📚 Review Materi UTS</h2>
+  <p>Sebelum mengerjakan UTS, berikut ringkasan materi dari Pertemuan 1-5 yang akan diujikan:</p>
+
+  <div class="concept-box">
+    <h4>🔑 Ringkasan Materi Pertemuan 1-5</h4>
+    <p><strong>Pertemuan 1 - Perkembangan Ilmu Geografi:</strong> Sejarah geografi dari Yunani Kuno (Eratosthenes, Ptolemy), peradaban Islam (Al-Idrisi, Ibn Battuta), Renaisans, hingga modern. Tokoh-tokoh kunci dan sumbangan mereka.</p>
+    <p><strong>Pertemuan 2 - Objek dan Aspek Geografi:</strong> Objek material (geosfer: atmosfer, litosfer, hidrosfer, biosfer, antroposfer) dan objek formal (sudut pandang keruangan, kelingkungan, kewilayahan). Aspek fisik dan sosial geografi.</p>
+    <p><strong>Pertemuan 3 - Ruang Lingkup Geografi:</strong> Cabang-cabang geografi (fisik, manusia, regional, teknik), 10 konsep esensial geografi, pendekatan geografi, keterkaitan dengan ilmu lain.</p>
+    <p><strong>Pertemuan 4 - Pendekatan dan Konsep Geografi:</strong> Tiga pendekatan (keruangan, kelingkungan, kompleks wilayah), 10 konsep esensial (lokasi, jarak, keterjangkauan, pola, morfologi, aglomerasi, nilai kegunaan, interaksi, diferensiasi areal, keterkaitan keruangan), 4 prinsip dasar (persebaran, interelasi, deskripsi, korologi).</p>
+    <p><strong>Pertemuan 5 - Prinsip Geografi:</strong> Sejarah perkembangan prinsip geografi, keempat prinsip dasar (persebaran, interelasi, deskripsi, korologi), integrasi dalam analisis fenomena, perspektif Islam.</p>
+  </div>
+
+  <div class="tips-box">
+    <h4>💡 Tips Mengerjakan UTS</h4>
+    <ul>
+      <li><strong>Baca soal dengan teliti</strong> sebelum menjawab</li>
+      <li><strong>Kerjakan soal yang mudah terlebih dahulu</strong> untuk menghemat waktu</li>
+      <li><strong>Untuk PG Kompleks</strong>, pilih SEMUA jawaban yang benar (bisa lebih dari satu)</li>
+      <li><strong>Untuk Benar/Salah</strong>, tentukan apakah pernyataan sesuai dengan materi</li>
+      <li><strong>Untuk Menjodohkan</strong>, cocokkan pernyataan di kiri dengan jawaban di kanan</li>
+      <li><strong>Untuk Essay</strong>, jawab dengan lengkap, sistematis, dan berikan contoh konkret</li>
+      <li><strong>Manajemen waktu</strong>: Alokasikan waktu proporsional untuk setiap bagian</li>
+    </ul>
+  </div>
+
+  <div class="warning-box">
+    <h4>⚠️ Ketentuan Ujian</h4>
+    <ul>
+      <li>Waktu pengerjaan: <strong>120 menit</strong></li>
+      <li>Total soal: <strong>45 soal</strong> (20 PG + 10 PG Kompleks + 5 B/S + 5 Menjodohkan + 5 Essay)</li>
+      <li>Nilai maksimal: <strong>100 poin</strong></li>
+      <li>Kerjakan dengan <strong>jujur dan mandiri</strong></li>
+      <li>Dilarang membuka materi lain saat ujian berlangsung</li>
+    </ul>
+  </div>
+
+  <div class="nav-bottom">
+    <a href="5.html">← Pertemuan 5: Prinsip Geografi</a>
+    <a href="#top">↑ Ke Atas</a>
+    <a href="#quiz">Mulai UTS →</a>
+  </div>
+
+</main>
+
+<section class="quiz-section" id="quiz">
+  <div class="quiz-header">
+    <h2>📋 UJIAN TENGAH SEMESTER (UTS)</h2>
+    <p>📝 Bagian A: Pilihan Ganda (20 soal × 2 poin = 40 poin)</p>
+    <p>📝 Bagian B: Pilihan Ganda Kompleks (10 soal × 2 poin = 20 poin)</p>
+    <p>📝 Bagian C: Benar/Salah (5 soal × 2 poin = 10 poin)</p>
+    <p>📝 Bagian D: Menjodohkan (5 soal × 2 poin = 10 poin)</p>
+    <p>✍️ Bagian E: Essay (5 soal × 4 poin = 20 poin)</p>
+    <p style="margin-top:8px;">📚 Materi: Pertemuan 1-5 (Bab 1: Pengantar Ilmu Geografi)</p>
+  </div>
+
+  <form class="quiz-form" id="quizForm" action="https://formsubmit.co/fitriwulandari.4985@guru.smp.belajar.id" method="POST">
+    
+    <input type="hidden" name="_subject" value="📋 UTS Geografi Kelas X - Bab 1 (Pertemuan 1-5)">
+    <input type="hidden" name="_captcha" value="false">
+    <input type="hidden" name="_template" value="table">
+    <input type="hidden" name="_next" value="">
+    <input type="hidden" name="Mata Pelajaran" value="Geografi Kelas X">
+    <input type="hidden" name="Jenis Ujian" value="Ujian Tengah Semester (UTS)">
+    <input type="hidden" name="Cakupan Materi" value="Bab 1 - Pertemuan 1-5">
+    <input type="hidden" name="Tanggal Pengerjaan" id="tanggalOtomatis">
+
+    <div class="alert alert-error" id="alertError">⚠️ Mohon lengkapi semua data dan jawaban terlebih dahulu!</div>
+    <div class="alert alert-success" id="alertSuccess">✅ Jawaban berhasil dikirim! Terima kasih telah mengerjakan UTS.</div>
+
+    <h3>📋 Data Peserta Ujian</h3>
+    <div class="form-row">
+      <div class="form-group">
+        <label>Nama Lengkap <span class="req">*</span></label>
+        <input type="text" name="Nama Lengkap" id="nama" required>
+      </div>
+      <div class="form-group">
+        <label>NIS (Nomor Induk Siswa) <span class="req">*</span></label>
+        <input type="text" name="NIS" id="nis" required>
+      </div>
+    </div>
+    <div class="form-row">
+      <div class="form-group">
+        <label>Kelas <span class="req">*</span></label>
+        <select name="Kelas" id="kelas" required>
+          <option value="">-- Pilih Kelas --</option>
+          <option value="X-1">X-1</option>
+          <option value="X-2">X-2</option>
+          <option value="X-3">X-3</option>
+          <option value="X-4">X-4</option>
+          <option value="X-5">X-5</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <label>Tanggal Ujian <span class="req">*</span></label>
+        <input type="date" name="Tanggal Ujian" id="tanggal" required>
+      </div>
+    </div>
+    <div class="form-row">
+      <div class="form-group">
+        <label>Nama Sekolah <span class="req">*</span></label>
+        <input type="text" name="Sekolah" id="sekolah" value="SMA IT ABI CENTER" required>
+      </div>
+      <div class="form-group">
+        <label>Email (opsional)</label>
+        <input type="email" name="Email Siswa" id="email" placeholder="email@contoh.com">
+      </div>
+    </div>
+
+    <h3>📋 Bagian A – Pilihan Ganda (20 soal × 2 poin = 40 poin)</h3>
+    <p style="color:#e76f51; font-weight:600;">⚠️ Pilih SATU jawaban yang paling tepat (A, B, C, D, atau E)!</p>
+
+    <div class="question">
+      <p>1. Tokoh yang pertama kali menggunakan istilah "geografi" dan berhasil menghitung keliling bumi adalah...</p>
+      <label><input type="radio" name="PG1" value="a"> A. Ptolemy</label>
+      <label><input type="radio" name="PG1" value="b"> B. Strabo</label>
+      <label><input type="radio" name="PG1" value="c"> C. Eratosthenes</label>
+      <label><input type="radio" name="PG1" value="d"> D. Herodotus</label>
+      <label><input type="radio" name="PG1" value="e"> E. Anaximander</label>
+    </div>
+
+    <div class="question">
+      <p>2. Karya monumental Ptolemy yang berisi sistem koordinat lintang dan bujur berbagai tempat di dunia adalah...</p>
+      <label><input type="radio" name="PG2" value="a"> A. Geographica</label>
+      <label><input type="radio" name="PG2" value="b"> B. Geographia</label>
+      <label><input type="radio" name="PG2" value="c"> C. Muruj az-Zahab</label>
+      <label><input type="radio" name="PG2" value="d"> D. Tabula Rogeriana</label>
+      <label><input type="radio" name="PG2" value="e"> E. Rihlah Ibn Battuta</label>
+    </div>
+
+    <div class="question">
+      <p>3. Ilmuwan Muslim yang membuat peta dunia paling akurat pada abad ke-12 (Tabula Rogeriana) adalah...</p>
+      <label><input type="radio" name="PG3" value="a"> A. Ibn Battuta</label>
+      <label><input type="radio" name="PG3" value="b"> B. Al-Mas'udi</label>
+      <label><input type="radio" name="PG3" value="c"> C. Al-Idrisi</label>
+      <label><input type="radio" name="PG3" value="d"> D. Ibn Khaldun</label>
+      <label><input type="radio" name="PG3" value="e"> E. Al-Khawarizmi</label>
+    </div>
+
+    <div class="question">
+      <p>4. Lapisan geosfer yang terdiri dari batuan dan tanah disebut...</p>
+      <label><input type="radio" name="PG4" value="a"> A. Atmosfer</label>
+      <label><input type="radio" name="PG4" value="b"> B. Hidrosfer</label>
+      <label><input type="radio" name="PG4" value="c"> C. Litosfer</label>
+      <label><input type="radio" name="PG4" value="d"> D. Biosfer</label>
+      <label><input type="radio" name="PG4" value="e"> E. Antroposfer</label>
+    </div>
+
+    <div class="question">
+      <p>5. Sudut pandang geografi yang menekankan pada hubungan timbal balik antara manusia dengan lingkungannya disebut...</p>
+      <label><input type="radio" name="PG5" value="a"> A. Sudut pandang keruangan</label>
+      <label><input type="radio" name="PG5" value="b"> B. Sudut pandang kelingkungan</label>
+      <label><input type="radio" name="PG5" value="c"> C. Sudut pandang kewilayahan</label>
+      <label><input type="radio" name="PG5" value="d"> D. Sudut pandang temporal</label>
+      <label><input type="radio" name="PG5" value="e"> E. Sudut pandang historis</label>
+    </div>
+
+    <div class="question">
+      <p>6. Cabang geografi yang mempelajari bentuk muka bumi dan proses pembentukannya disebut...</p>
+      <label><input type="radio" name="PG6" value="a"> A. Klimatologi</label>
+      <label><input type="radio" name="PG6" value="b"> B. Hidrologi</label>
+      <label><input type="radio" name="PG6" value="c"> C. Geomorfologi</label>
+      <label><input type="radio" name="PG6" value="d"> D. Biogeografi</label>
+      <label><input type="radio" name="PG6" value="e"> E. Pedologi</label>
+    </div>
+
+    <div class="question">
+      <p>7. Konsep geografi yang berkaitan dengan pengelompokan fenomena di suatu tempat disebut...</p>
+      <label><input type="radio" name="PG7" value="a"> A. Lokasi</label>
+      <label><input type="radio" name="PG7" value="b"> B. Jarak</label>
+      <label><input type="radio" name="PG7" value="c"> C. Aglomerasi</label>
+      <label><input type="radio" name="PG7" value="d"> D. Morfologi</label>
+      <label><input type="radio" name="PG7" value="e"> E. Pola</label>
+    </div>
+
+    <div class="question">
+      <p>8. Paradigma yang menyatakan bahwa "lingkungan memberi kemungkinan, manusia yang memilih" disebut...</p>
+      <label><input type="radio" name="PG8" value="a"> A. Determinisme Lingkungan</label>
+      <label><input type="radio" name="PG8" value="b"> B. Possibilisme</label>
+      <label><input type="radio" name="PG8" value="c"> C. Probabilisme</label>
+      <label><input type="radio" name="PG8" value="d"> D. Environmentalisme</label>
+      <label><input type="radio" name="PG8" value="e"> E. Naturalisme</label>
+    </div>
+
+    <div class="question">
+      <p>9. Prinsip geografi yang menyatakan bahwa fenomena geografi tersebar secara tidak merata di permukaan bumi disebut prinsip...</p>
+      <label><input type="radio" name="PG9" value="a"> A. Interelasi</label>
+      <label><input type="radio" name="PG9" value="b"> B. Deskripsi</label>
+      <label><input type="radio" name="PG9" value="c"> C. Korologi</label>
+      <label><input type="radio" name="PG9" value="d"> D. Persebaran</label>
+      <label><input type="radio" name="PG9" value="e"> E. Diferensiasi</label>
+    </div>
+
+    <div class="question">
+      <p>10. Prinsip geografi yang paling komprehensif karena mengintegrasikan persebaran, interelasi, dan deskripsi dalam konteks wilayah disebut prinsip...</p>
+      <label><input type="radio" name="PG10" value="a"> A. Persebaran</label>
+      <label><input type="radio" name="PG10" value="b"> B. Interelasi</label>
+      <label><input type="radio" name="PG10" value="c"> C. Deskripsi</label>
+      <label><input type="radio" name="PG10" value="d"> D. Korologi</label>
+      <label><input type="radio" name="PG10" value="e"> E. Interaksi</label>
+    </div>
+
+    <div class="question">
+      <p>11. Ayat Al-Quran yang secara eksplisit memerintahkan manusia untuk berjalan di muka bumi dan memperhatikan ciptaan Allah terdapat dalam...</p>
+      <label><input type="radio" name="PG11" value="a"> A. QS. Al-Fatihah: 1</label>
+      <label><input type="radio" name="PG11" value="b"> B. QS. Al-'Ankabut: 20</label>
+      <label><input type="radio" name="PG11" value="c"> C. QS. Al-Baqarah: 255</label>
+      <label><input type="radio" name="PG11" value="d"> D. QS. An-Nas: 1</label>
+      <label><input type="radio" name="PG11" value="e"> E. QS. Al-Ikhlas: 1</label>
+    </div>
+
+    <div class="question">
+      <p>12. Ikatan Geograf Indonesia (IGI) sebagai wadah profesional geograf Indonesia didirikan pada tahun...</p>
+      <label><input type="radio" name="PG12" value="a"> A. 1978</label>
+      <label><input type="radio" name="PG12" value="b"> B. 1988</label>
+      <label><input type="radio" name="PG12" value="c"> C. 1998</label>
+      <label><input type="radio" name="PG12" value="d"> D. 2008</label>
+      <label><input type="radio" name="PG12" value="e"> E. 2018</label>
+    </div>
+
+    <div class="question">
+      <p>13. Sistem komputer untuk mengumpulkan, menyimpan, menganalisis, dan menampilkan data geografis disebut...</p>
+      <label><input type="radio" name="PG13" value="a"> A. GPS</label>
+      <label><input type="radio" name="PG13" value="b"> B. Remote Sensing</label>
+      <label><input type="radio" name="PG13" value="c"> C. SIG (Sistem Informasi Geografis)</label>
+      <label><input type="radio" name="PG13" value="d"> D. Fotogrametri</label>
+      <label><input type="radio" name="PG13" value="e"> E. Kartografi</label>
+    </div>
+
+    <div class="question">
+      <p>14. Konsep geografi yang berkaitan dengan perbedaan karakteristik antar wilayah disebut...</p>
+      <label><input type="radio" name="PG14" value="a"> A. Interaksi</label>
+      <label><input type="radio" name="PG14" value="b"> B. Aglomerasi</label>
+      <label><input type="radio" name="PG14" value="c"> C. Diferensiasi areal</label>
+      <label><input type="radio" name="PG14" value="d"> D. Keterkaitan keruangan</label>
+      <label><input type="radio" name="PG14" value="e"> E. Morfologi</label>
+    </div>
+
+    <div class="question">
+      <p>15. Tokoh yang mengembangkan konsep "kesatuan alam" (unity of nature) yang menjadi dasar prinsip interelasi adalah...</p>
+      <label><input type="radio" name="PG15" value="a"> A. Carl Ritter</label>
+      <label><input type="radio" name="PG15" value="b"> B. Alexander von Humboldt</label>
+      <label><input type="radio" name="PG15" value="c"> C. Paul Hartshorne</label>
+      <label><input type="radio" name="PG15" value="d"> D. Fred K. Schaefer</label>
+      <label><input type="radio" name="PG15" value="e"> E. Immanuel Kant</label>
+    </div>
+
+    <div class="question">
+      <p>16. "Hukum Tobler" dalam prinsip persebaran menyatakan bahwa...</p>
+      <label><input type="radio" name="PG16" value="a"> A. Semua fenomena tersebar merata di bumi</label>
+      <label><input type="radio" name="PG16" value="b"> B. Sesuatu yang berdekatan lebih berkaitan daripada sesuatu yang jauh</label>
+      <label><input type="radio" name="PG16" value="c"> C. Fenomena geografi tidak saling berkaitan</label>
+      <label><input type="radio" name="PG16" value="d"> D. Persebaran fenomena selalu acak</label>
+      <label><input type="radio" name="PG16" value="e"> E. Fenomena hanya terjadi di satu tempat</label>
+    </div>
+
+    <div class="question">
+      <p>17. Rantai interelasi "Deforestasi → Erosi → Banjir" merupakan contoh interelasi jenis...</p>
+      <label><input type="radio" name="PG17" value="a"> A. Alam-Alam</label>
+      <label><input type="radio" name="PG17" value="b"> B. Manusia-Manusia</label>
+      <label><input type="radio" name="PG17" value="c"> C. Manusia-Alam</label>
+      <label><input type="radio" name="PG17" value="d"> D. Teknologi-Alam</label>
+      <label><input type="radio" name="PG17" value="e"> E. Sosial-Budaya</label>
+    </div>
+
+    <div class="question">
+      <p>18. Bentuk deskripsi geografis yang menggunakan simbol, warna, dan legenda disebut...</p>
+      <label><input type="radio" name="PG18" value="a"> A. Deskripsi tekstual</label>
+      <label><input type="radio" name="PG18" value="b"> B. Deskripsi kuantitatif</label>
+      <label><input type="radio" name="PG18" value="c"> C. Deskripsi visual (peta)</label>
+      <label><input type="radio" name="PG18" value="d"> D. Deskripsi audiovisual</label>
+      <label><input type="radio" name="PG18" value="e"> E. Deskripsi naratif</label>
+    </div>
+
+    <div class="question">
+      <p>19. Geografi disebut sebagai "ilmu jembatan" karena...</p>
+      <label><input type="radio" name="PG19" value="a"> A. Geografi hanya mempelajari jembatan fisik</label>
+      <label><input type="radio" name="PG19" value="b"> B. Geografi menghubungkan ilmu-ilmu alam dengan ilmu-ilmu sosial</label>
+      <label><input type="radio" name="PG19" value="c"> C. Geografi adalah ilmu tertua di dunia</label>
+      <label><input type="radio" name="PG19" value="d"> D. Geografi hanya mempelajari transportasi</label>
+      <label><input type="radio" name="PG19" value="e"> E. Geografi hanya mempelajari peta</label>
+    </div>
+
+    <div class="question">
+      <p>20. Dalam mnemonik "PIDK" untuk menghafal 4 prinsip geografi, "I" singkatan dari...</p>
+      <label><input type="radio" name="PG20" value="a"> A. Integrasi</label>
+      <label><input type="radio" name="PG20" value="b"> B. Interaksi</label>
+      <label><input type="radio" name="PG20" value="c"> C. Interelasi</label>
+      <label><input type="radio" name="PG20" value="d"> D. Interpretasi</label>
+      <label><input type="radio" name="PG20" value="e"> E. Inovasi</label>
+    </div>
+
+    <h3>📋 Bagian B – Pilihan Ganda Kompleks (10 soal × 2 poin = 20 poin)</h3>
+    <p style="color:#e76f51; font-weight:600;">⚠️ Pilih SEMUA jawaban yang BENAR (bisa lebih dari satu)! Centang semua yang sesuai!</p>
+
+    <div class="question">
+      <p>21. Manakah yang termasuk lapisan geosfer? (Pilih semua yang benar)</p>
+      <label><input type="checkbox" name="PGK21" value="a"> A. Atmosfer</label>
+      <label><input type="checkbox" name="PGK21" value="b"> B. Litosfer</label>
+      <label><input type="checkbox" name="PGK21" value="c"> C. Hidrosfer</label>
+      <label><input type="checkbox" name="PGK21" value="d"> D. Biosfer</label>
+      <label><input type="checkbox" name="PGK21" value="e"> E. Antroposfer</label>
+    </div>
+
+    <div class="question">
+      <p>22. Manakah yang termasuk cabang geografi fisik? (Pilih semua yang benar)</p>
+      <label><input type="checkbox" name="PGK22" value="a"> A. Geomorfologi</label>
+      <label><input type="checkbox" name="PGK22" value="b"> B. Klimatologi</label>
+      <label><input type="checkbox" name="PGK22" value="c"> C. Hidrologi</label>
+      <label><input type="checkbox" name="PGK22" value="d"> D. Geografi Politik</label>
+      <label><input type="checkbox" name="PGK22" value="e"> E. Biogeografi</label>
+    </div>
+
+    <div class="question">
+      <p>23. Manakah yang termasuk 10 konsep esensial geografi? (Pilih semua yang benar)</p>
+      <label><input type="checkbox" name="PGK23" value="a"> A. Lokasi</label>
+      <label><input type="checkbox" name="PGK23" value="b"> B. Jarak</label>
+      <label><input type="checkbox" name="PGK23" value="c"> C. Aglomerasi</label>
+      <label><input type="checkbox" name="PGK23" value="d"> D. Urbanisasi</label>
+      <label><input type="checkbox" name="PGK23" value="e"> E. Morfologi</label>
+    </div>
+
+    <div class="question">
+      <p>24. Manakah yang termasuk tokoh geograf Muslim? (Pilih semua yang benar)</p>
+      <label><input type="checkbox" name="PGK24" value="a"> A. Al-Idrisi</label>
+      <label><input type="checkbox" name="PGK24" value="b"> B. Ibn Battuta</label>
+      <label><input type="checkbox" name="PGK24" value="c"> C. Al-Mas'udi</label>
+      <label><input type="checkbox" name="PGK24" value="d"> D. Ibn Khaldun</label>
+      <label><input type="checkbox" name="PGK24" value="e"> E. Alexander von Humboldt</label>
+    </div>
+
+    <div class="question">
+      <p>25. Manakah yang termasuk pendekatan dalam geografi? (Pilih semua yang benar)</p>
+      <label><input type="checkbox" name="PGK25" value="a"> A. Pendekatan keruangan</label>
+      <label><input type="checkbox" name="PGK25" value="b"> B. Pendekatan kelingkungan</label>
+      <label><input type="checkbox" name="PGK25" value="c"> C. Pendekatan kompleks wilayah</label>
+      <label><input type="checkbox" name="PGK25" value="d"> D. Pendekatan historis</label>
+      <label><input type="checkbox" name="PGK25" value="e"> E. Pendekatan sosiologis</label>
+    </div>
+
+    <div class="question">
+      <p>26. Manakah yang termasuk prinsip dasar geografi? (Pilih semua yang benar)</p>
+      <label><input type="checkbox" name="PGK26" value="a"> A. Prinsip persebaran</label>
+      <label><input type="checkbox" name="PGK26" value="b"> B. Prinsip interelasi</label>
+      <label><input type="checkbox" name="PGK26" value="c"> C. Prinsip deskripsi</label>
+      <label><input type="checkbox" name="PGK26" value="d"> D. Prinsip korologi</label>
+      <label><input type="checkbox" name="PGK26" value="e"> E. Prinsip evolusi</label>
+    </div>
+
+    <div class="question">
+      <p>27. Manakah yang termasuk cabang geografi manusia? (Pilih semua yang benar)</p>
+      <label><input type="checkbox" name="PGK27" value="a"> A. Geografi Kependudukan</label>
+      <label><input type="checkbox" name="PGK27" value="b"> B. Geografi Ekonomi</label>
+      <label><input type="checkbox" name="PGK27" value="c"> C. Geografi Budaya</label>
+      <label><input type="checkbox" name="PGK27" value="d"> D. Geomorfologi</label>
+      <label><input type="checkbox" name="PGK27" value="e"> E. Geografi Politik</label>
+    </div>
+
+    <div class="question">
+      <p>28. Manakah yang termasuk objek formal geografi (sudut pandang)? (Pilih semua yang benar)</p>
+      <label><input type="checkbox" name="PGK28" value="a"> A. Sudut pandang keruangan</label>
+      <label><input type="checkbox" name="PGK28" value="b"> B. Sudut pandang kelingkungan</label>
+      <label><input type="checkbox" name="PGK28" value="c"> C. Sudut pandang kewilayahan</label>
+      <label><input type="checkbox" name="PGK28" value="d"> D. Sudut pandang atmosfer</label>
+      <label><input type="checkbox" name="PGK28" value="e"> E. Sudut pandang litosfer</label>
+    </div>
+
+    <div class="question">
+      <p>29. Manakah yang termasuk jenis interelasi dalam geografi? (Pilih semua yang benar)</p>
+      <label><input type="checkbox" name="PGK29" value="a"> A. Interelasi Alam-Alam</label>
+      <label><input type="checkbox" name="PGK29" value="b"> B. Interelasi Manusia-Alam</label>
+      <label><input type="checkbox" name="PGK29" value="c"> C. Interelasi Manusia-Manusia</label>
+      <label><input type="checkbox" name="PGK29" value="d"> D. Interelasi Teknologi-Teknologi</label>
+      <label><input type="checkbox" name="PGK29" value="e"> E. Interelasi Budaya-Budaya</label>
+    </div>
+
+    <div class="question">
+      <p>30. Manakah yang termasuk bentuk deskripsi dalam geografi? (Pilih semua yang benar)</p>
+      <label><input type="checkbox" name="PGK30" value="a"> A. Deskripsi tekstual</label>
+      <label><input type="checkbox" name="PGK30" value="b"> B. Deskripsi visual (peta)</label>
+      <label><input type="checkbox" name="PGK30" value="c"> C. Deskripsi kuantitatif (tabel/grafik)</label>
+      <label><input type="checkbox" name="PGK30" value="d"> D. Deskripsi citra (foto/satelit)</label>
+      <label><input type="checkbox" name="PGK30" value="e"> E. Deskripsi audiovisual</label>
+    </div>
+
+    <h3>📋 Bagian C – Benar/Salah (5 soal × 2 poin = 10 poin)</h3>
+    <p style="color:#e76f51; font-weight:600;">⚠️ Tentukan apakah pernyataan berikut BENAR atau SALAH!</p>
+
+    <div class="question">
+      <p>31. Eratosthenes adalah orang pertama yang menggunakan istilah "geografi" dan berhasil menghitung keliling bumi dengan akurat.</p>
+      <label><input type="radio" name="BS31" value="benar"> BENAR</label>
+      <label><input type="radio" name="BS31" value="salah"> SALAH</label>
+    </div>
+
+    <div class="question">
+      <p>32. Objek material geografi adalah sudut pandang atau cara pandang dalam mengkaji fenomena geografi.</p>
+      <label><input type="radio" name="BS32" value="benar"> BENAR</label>
+      <label><input type="radio" name="BS32" value="salah"> SALAH</label>
+    </div>
+
+    <div class="question">
+      <p>33. Prinsip korologi adalah prinsip yang paling komprehensif karena mengintegrasikan persebaran, interelasi, dan deskripsi dalam konteks wilayah.</p>
+      <label><input type="radio" name="BS33" value="benar"> BENAR</label>
+      <label><input type="radio" name="BS33" value="salah"> SALAH</label>
+    </div>
+
+    <div class="question">
+      <p>34. Geografi hanya mempelajari aspek fisik (alam) dan tidak mempelajari aspek sosial (manusia).</p>
+      <label><input type="radio" name="BS34" value="benar"> BENAR</label>
+      <label><input type="radio" name="BS34" value="salah"> SALAH</label>
+    </div>
+
+    <div class="question">
+      <p>35. Konsep aglomerasi berkaitan dengan pengelompokan fenomena di suatu tempat, seperti kawasan industri Cikarang atau Pecinan Glodok.</p>
+      <label><input type="radio" name="BS35" value="benar"> BENAR</label>
+      <label><input type="radio" name="BS35" value="salah"> SALAH</label>
+    </div>
+
+    <h3>📋 Bagian D – Menjodohkan (5 soal × 2 poin = 10 poin)</h3>
+    <p style="color:#e76f51; font-weight:600;">⚠️ Cocokkan pernyataan di kiri dengan jawaban yang tepat di kanan!</p>
+
+    <div class="question">
+      <p>36-40. Pasangkan tokoh/konsep di sebelah kiri dengan deskripsi/karya di sebelah kanan!</p>
+      
+      <div style="margin-top:15px;">
+        <p style="font-weight:600; margin-bottom:10px;">Pernyataan:</p>
+        
+        <div class="matching-row">
+          <span>36. Eratosthenes</span>
+          <select name="JODOH36">
+            <option value="">-- Pilih Jawaban --</option>
+            <option value="a">A. Membuat Tabula Rogeriana</option>
+            <option value="b">B. Menghitung keliling bumi</option>
+            <option value="c">C. Menulis Geographia</option>
+            <option value="d">D. Perjalanan 120.000 km</option>
+            <option value="e">E. Bapak Geografi Fisik Modern</option>
+          </select>
+        </div>
+        
+        <div class="matching-row">
+          <span>37. Al-Idrisi</span>
+          <select name="JODOH37">
+            <option value="">-- Pilih Jawaban --</option>
+            <option value="a">A. Membuat Tabula Rogeriana</option>
+            <option value="b">B. Menghitung keliling bumi</option>
+            <option value="c">C. Menulis Geographia</option>
+            <option value="d">D. Perjalanan 120.000 km</option>
+            <option value="e">E. Bapak Geografi Fisik Modern</option>
+          </select>
+        </div>
+        
+        <div class="matching-row">
+          <span>38. Ptolemy</span>
+          <select name="JODOH38">
+            <option value="">-- Pilih Jawaban --</option>
+            <option value="a">A. Membuat Tabula Rogeriana</option>
+            <option value="b">B. Menghitung keliling bumi</option>
+            <option value="c">C. Menulis Geographia</option>
+            <option value="d">D. Perjalanan 120.000 km</option>
+            <option value="e">E. Bapak Geografi Fisik Modern</option>
+          </select>
+        </div>
+        
+        <div class="matching-row">
+          <span>39. Ibn Battuta</span>
+          <select name="JODOH39">
+            <option value="">-- Pilih Jawaban --</option>
+            <option value="a">A. Membuat Tabula Rogeriana</option>
+            <option value="b">B. Menghitung keliling bumi</option>
+            <option value="c">C. Menulis Geographia</option>
+            <option value="d">D. Perjalanan 120.000 km</option>
+            <option value="e">E. Bapak Geografi Fisik Modern</option>
+          </select>
+        </div>
+        
+        <div class="matching-row">
+          <span>40. Alexander von Humboldt</span>
+          <select name="JODOH40">
+            <option value="">-- Pilih Jawaban --</option>
+            <option value="a">A. Membuat Tabula Rogeriana</option>
+            <option value="b">B. Menghitung keliling bumi</option>
+            <option value="c">C. Menulis Geographia</option>
+            <option value="d">D. Perjalanan 120.000 km</option>
+            <option value="e">E. Bapak Geografi Fisik Modern</option>
+          </select>
+        </div>
+      </div>
+    </div>
+
+    <h3>✍️ Bagian E – Essay (5 soal × 4 poin = 20 poin)</h3>
+    <p style="color:#e76f51; font-weight:600;">⚠️ Jawab dengan lengkap, sistematis, dan berikan contoh konkret!</p>
+
+    <div class="question">
+      <p>41. Jelaskan secara kronologis perkembangan ilmu geografi dari peradaban Yunani Kuno hingga era modern! Sebutkan minimal 3 tokoh penting dari setiap periode beserta sumbangan mereka!</p>
+      <textarea name="Essay 41" id="essay41" required placeholder="Tuliskan jawaban Anda di sini..."></textarea>
+    </div>
+
+    <div class="question">
+      <p>42. Bandingkan objek material dan objek formal geografi! Berikan masing-masing 3 contoh konkret dan jelaskan bagaimana keduanya saling melengkapi dalam analisis geografi!</p>
+      <textarea name="Essay 42" id="essay42" required placeholder="Tuliskan jawaban Anda di sini..."></textarea>
+    </div>
+
+    <div class="question">
+      <p>43. Analisis fenomena banjir Jakarta menggunakan tiga pendekatan geografi (keruangan, kelingkungan, kompleks wilayah) dan empat prinsip geografi (persebaran, interelasi, deskripsi, korologi)! Jelaskan bagaimana pendekatan dan prinsip ini saling melengkapi!</p>
+      <textarea name="Essay 43" id="essay43" required placeholder="Tuliskan jawaban Anda di sini..."></textarea>
+    </div>
+
+    <div class="question">
+      <p>44. Jelaskan peran ilmuwan Muslim dalam perkembangan ilmu geografi! Mengapa kontribusi mereka sering kurang dikenal dibandingkan ilmuwan Barat? Berikan minimal 3 contoh tokoh Muslim beserta karyanya!</p>
+      <textarea name="Essay 44" id="essay44" required placeholder="Tuliskan jawaban Anda di sini..."></textarea>
+    </div>
+
+    <div class="question">
+      <p>45. Hubungkan minimal 2 dalil Al-Quran atau Hadits yang relevan dengan ilmu geografi! Jelaskan bagaimana dalil tersebut mendorong umat Islam untuk mempelajari bumi dan melakukan observasi lapangan!</p>
+      <textarea name="Essay 45" id="essay45" required placeholder="Tuliskan jawaban Anda di sini..."></textarea>
+    </div>
+
+    <div class="result-box" id="resultBox">
+      <h3>📊 Hasil Ujian Tengah Semester</h3>
+      <div class="result-score" id="totalScore">0</div>
+      <div class="result-detail" id="resultDetail">Bagian A-D (Objektif): 0/80 | Bagian E (Essay): 0/20 (dinilai manual)</div>
+      <p style="margin-top:15px; color:#555;">Nilai essay akan dinilai secara manual oleh guru. Total maksimal: 100 poin.</p>
+      <p style="margin-top:10px; font-weight:600; color:#1a5f7a;" id="gradeInfo"></p>
+    </div>
+
+    <div class="btn-group">
+      <button type="submit" class="btn btn-primary">✉️ KIRIM JAWABAN & LIHAT HASIL</button>
+      <button type="button" class="btn btn-warning" onclick="unduhPDF()">📥 UNDUH PDF LENGKAP</button>
+      <button type="button" class="btn btn-info" onclick="unduhSkor()">📊 UNDUH SKOR SAJA</button>
+      <button type="button" class="btn btn-success" onclick="kirimEmailGuru()">✉️ KIRIM EMAIL GURU</button>
+      <button type="button" class="btn btn-danger" onclick="mulaiUlang()">🔄 MULAI ULANG</button>
+    </div>
+
+  </form>
+</section>
+
+<footer>
+  <p>© 2026 Fitri Wulandari — SMA IT ABI CENTER | Geografi Kelas X</p>
+  <p>📧 <a href="mailto:fitriwulandari.4985@guru.smp.belajar.id">fitriwulandari.4985@guru.smp.belajar.id</a></p>
+  <p style="margin-top:10px; font-style:italic; opacity:0.9;">"Berjalanlah di (muka) bumi, maka perhatikanlah bagaimana Allah menciptakan (makhluk-Nya)..." — QS. Al-'Ankabut: 20</p>
+</footer>
+
+<script>
+  // Set tanggal otomatis
+  document.getElementById('tanggalOtomatis').value = new Date().toLocaleDateString('id-ID', {
+    weekday: 'long', year: 'numeric', month: 'long', day: 'numeric'
+  });
+  document.getElementById('tanggal').valueAsDate = new Date();
+
+  // Kunci Jawaban PG (Bagian A)
+  const kunciJawabanPG = {
+    PG1: 'c', PG2: 'b', PG3: 'c', PG4: 'c', PG5: 'b',
+    PG6: 'c', PG7: 'c', PG8: 'b', PG9: 'd', PG10: 'd',
+    PG11: 'b', PG12: 'b', PG13: 'c', PG14: 'c', PG15: 'b',
+    PG16: 'b', PG17: 'c', PG18: 'c', PG19: 'b', PG20: 'c'
+  };
+
+  // Kunci Jawaban PG Kompleks (Bagian B) - Array jawaban benar
+  const kunciJawabanPGK = {
+    PGK21: ['a', 'b', 'c', 'd', 'e'],
+    PGK22: ['a', 'b', 'c', 'e'],
+    PGK23: ['a', 'b', 'c', 'e'],
+    PGK24: ['a', 'b', 'c', 'd'],
+    PGK25: ['a', 'b', 'c'],
+    PGK26: ['a', 'b', 'c', 'd'],
+    PGK27: ['a', 'b', 'c', 'e'],
+    PGK28: ['a', 'b', 'c'],
+    PGK29: ['a', 'b', 'c'],
+    PGK30: ['a', 'b', 'c', 'd', 'e']
+  };
+
+  // Kunci Jawaban Benar/Salah (Bagian C)
+  const kunciJawabanBS = {
+    BS31: 'benar',
+    BS32: 'salah',
+    BS33: 'benar',
+    BS34: 'salah',
+    BS35: 'benar'
+  };
+
+  // Kunci Jawaban Menjodohkan (Bagian D)
+  const kunciJawabanJODOH = {
+    JODOH36: 'b',
+    JODOH37: 'a',
+    JODOH38: 'c',
+    JODOH39: 'd',
+    JODOH40: 'e'
+  };
+
+  // Hitung skor Bagian A (PG)
+  function hitungSkorPG() {
+    let skor = 0;
+    let terjawab = 0;
+    for (let i = 1; i <= 20; i++) {
+      const jawaban = document.querySelector(`input[name="PG${i}"]:checked`);
+      if (jawaban) {
+        terjawab++;
+        if (jawaban.value === kunciJawabanPG[`PG${i}`]) {
+          skor += 2;
+        }
+      }
+    }
+    return { skor, terjawab };
+  }
+
+  // Hitung skor Bagian B (PG Kompleks)
+  function hitungSkorPGK() {
+    let skor = 0;
+    let terjawab = 0;
+    for (let i = 21; i <= 30; i++) {
+      const checkboxes = document.querySelectorAll(`input[name="PGK${i}"]:checked`);
+      if (checkboxes.length > 0) {
+        terjawab++;
+        const jawabanUser = Array.from(checkboxes).map(cb => cb.value).sort();
+        const jawabanBenar = kunciJawabanPGK[`PGK${i}`].sort();
+        
+        // Cek apakah jawaban user sama persis dengan jawaban benar
+        if (JSON.stringify(jawabanUser) === JSON.stringify(jawabanBenar)) {
+          skor += 2;
+        } else if (jawabanUser.every(j => jawabanBenar.includes(j))) {
+          // Jika semua jawaban user benar tapi tidak lengkap, beri 1 poin
+          skor += 1;
+        }
+      }
+    }
+    return { skor, terjawab };
+  }
+
+  // Hitung skor Bagian C (Benar/Salah)
+  function hitungSkorBS() {
+    let skor = 0;
+    let terjawab = 0;
+    for (let i = 31; i <= 35; i++) {
+      const jawaban = document.querySelector(`input[name="BS${i}"]:checked`);
+      if (jawaban) {
+        terjawab++;
+        if (jawaban.value === kunciJawabanBS[`BS${i}`]) {
+          skor += 2;
+        }
+      }
+    }
+    return { skor, terjawab };
+  }
+
+  // Hitung skor Bagian D (Menjodohkan)
+  function hitungSkorJODOH() {
+    let skor = 0;
+    let terjawab = 0;
+    for (let i = 36; i <= 40; i++) {
+      const select = document.querySelector(`select[name="JODOH${i}"]`);
+      if (select && select.value) {
+        terjawab++;
+        if (select.value === kunciJawabanJODOH[`JODOH${i}`]) {
+          skor += 2;
+        }
+      }
+    }
+    return { skor, terjawab };
+  }
+
+  // Validasi form sebelum submit
+  document.getElementById('quizForm').addEventListener('submit', function(e) {
+    e.preventDefault();
+    
+    const alertError = document.getElementById('alertError');
+    const alertSuccess = document.getElementById('alertSuccess');
+    
+    // Validasi data peserta
+    const nama = document.getElementById('nama').value.trim();
+    const nis = document.getElementById('nis').value.trim();
+    const kelas = document.getElementById('kelas').value;
+    const tanggal = document.getElementById('tanggal').value;
+    
+    if (!nama || !nis || !kelas || !tanggal) {
+      alertError.style.display = 'block';
+      alertError.textContent = '⚠️ Mohon lengkapi data peserta (Nama, NIS, Kelas, Tanggal)!';
+      window.scrollTo({ top: document.getElementById('quiz').offsetTop, behavior: 'smooth' });
+      return;
+    }
+    
+    // Validasi Bagian A (PG)
+    const { skor: skorPG, terjawab: terjawabPG } = hitungSkorPG();
+    if (terjawabPG < 20) {
+      alertError.style.display = 'block';
+      alertError.textContent = `⚠️ Anda baru menjawab ${terjawabPG} dari 20 soal Pilihan Ganda. Mohon lengkapi semua soal!`;
+      window.scrollTo({ top: document.getElementById('quiz').offsetTop, behavior: 'smooth' });
+      return;
+    }
+    
+    // Validasi Bagian B (PG Kompleks)
+    const { skor: skorPGK, terjawab: terjawabPGK } = hitungSkorPGK();
+    if (terjawabPGK < 10) {
+      alertError.style.display = 'block';
+      alertError.textContent = `⚠️ Anda baru menjawab ${terjawabPGK} dari 10 soal Pilihan Ganda Kompleks. Mohon lengkapi semua soal!`;
+      window.scrollTo({ top: document.getElementById('quiz').offsetTop, behavior: 'smooth' });
+      return;
+    }
+    
+    // Validasi Bagian C (Benar/Salah)
+    const { skor: skorBS, terjawab: terjawabBS } = hitungSkorBS();
+    if (terjawabBS < 5) {
+      alertError.style.display = 'block';
+      alertError.textContent = `⚠️ Anda baru menjawab ${terjawabBS} dari 5 soal Benar/Salah. Mohon lengkapi semua soal!`;
+      window.scrollTo({ top: document.getElementById('quiz').offsetTop, behavior: 'smooth' });
+      return;
+    }
+    
+    // Validasi Bagian D (Menjodohkan)
+    const { skor: skorJODOH, terjawab: terjawabJODOH } = hitungSkorJODOH();
+    if (terjawabJODOH < 5) {
+      alertError.style.display = 'block';
+      alertError.textContent = `⚠️ Anda baru menjawab ${terjawabJODOH} dari 5 soal Menjodohkan. Mohon lengkapi semua soal!`;
+      window.scrollTo({ top: document.getElementById('quiz').offsetTop, behavior: 'smooth' });
+      return;
+    }
+    
+    // Validasi Essay
+    let essayTerjawab = 0;
+    for (let i = 41; i <= 45; i++) {
+      const essay = document.getElementById(`essay${i}`).value.trim();
+      if (essay.length > 20) essayTerjawab++;
+    }
+    if (essayTerjawab < 5) {
+      alertError.style.display = 'block';
+      alertError.textContent = `⚠️ Mohon isi semua 5 soal essay dengan jawaban yang lengkap (minimal 20 karakter)!`;
+      window.scrollTo({ top: document.getElementById('quiz').offsetTop, behavior: 'smooth' });
+      return;
+    }
+    
+    // Hitung total skor objektif
+    const totalSkorObjektif = skorPG + skorPGK + skorBS + skorJODOH;
+    
+    // Tampilkan hasil
+    alertError.style.display = 'none';
+    alertSuccess.style.display = 'block';
+    
+    const resultBox = document.getElementById('resultBox');
+    const totalScore = document.getElementById('totalScore');
+    const resultDetail = document.getElementById('resultDetail');
+    const gradeInfo = document.getElementById('gradeInfo');
+    
+    resultBox.style.display = 'block';
+    totalScore.textContent = totalSkorObjektif + '/80';
+    resultDetail.textContent = `Bagian A (PG): ${skorPG}/40 | Bagian B (PGK): ${skorPGK}/20 | Bagian C (B/S): ${skorBS}/10 | Bagian D (JODOH): ${skorJODOH}/10 | Bagian E (Essay): dinilai manual (maks 20)`;
+    
+    // Tentukan grade
+    let grade = '';
+    if (totalSkorObjektif >= 72) grade = 'A (Sangat Baik)';
+    else if (totalSkorObjektif >= 64) grade = 'B (Baik)';
+    else if (totalSkorObjektif >= 56) grade = 'C (Cukup)';
+    else if (totalSkorObjektif >= 48) grade = 'D (Kurang)';
+    else grade = 'E (Sangat Kurang)';
+    
+    gradeInfo.textContent = `Grade Sementara: ${grade}`;
+    
+    // Tambahkan skor ke form untuk dikirim via email
+    const inputSkorTotal = document.createElement('input');
+    inputSkor.type = 'hidden';
+    inputSkor.name = 'Total Skor Objektif (A-D)';
+    inputSkor.value = totalSkorObjektif + '/80';
+    this.appendChild(inputSkorTotal);
+    
+    const inputSkorDetail = document.createElement('input');
+    inputSkorDetail.type = 'hidden';
+    inputSkorDetail.name = 'Detail Skor';
+    inputSkorDetail.value = `PG: ${skorPG}/40 | PGK: ${skorPGK}/20 | B/S: ${skorBS}/10 | JODOH: ${skorJODOH}/10`;
+    this.appendChild(inputSkorDetail);
+    
+    const inputGrade = document.createElement('input');
+    inputGrade.type = 'hidden';
+    inputGrade.name = 'Grade Sementara';
+    inputGrade.value = grade;
+    this.appendChild(inputGrade);
+    
+    // Submit form ke FormSubmit.co
+    const formData = new FormData(this);
+    fetch('https://formsubmit.co/ajax/fitriwulandari.4985@guru.smp.belajar.id', {
+      method: 'POST',
+      body: formData
+    })
+    .then(response => response.json())
+    .then(data => {
+      console.log('Sukses:', data);
+      alertSuccess.textContent = '✅ Jawaban berhasil dikirim ke email guru! Terima kasih telah mengerjakan UTS.';
+    })
+    .catch(error => {
+      console.error('Error:', error);
+      alertSuccess.textContent = '⚠️ Jawaban tersimpan lokal. Silakan coba kirim ulang atau screenshot hasil.';
+    });
+    
+    window.scrollTo({ top: resultBox.offsetTop, behavior: 'smooth' });
+  });
+
+  // Unduh PDF (simulasi - membuka print dialog)
+  function unduhPDF() {
+    window.print();
+  }
+
+  // Unduh Skor saja
+  function unduhSkor() {
+    const { skor: skorPG } = hitungSkorPG();
+    const { skor: skorPGK } = hitungSkorPGK();
+    const { skor: skorBS } = hitungSkorBS();
+    const { skor: skorJODOH } = hitungSkorJODOH();
+    const totalSkorObjektif = skorPG + skorPGK + skorBS + skorJODOH;
+    
+    const nama = document.getElementById('nama').value || 'Belum diisi';
+    const nis = document.getElementById('nis').value || 'Belum diisi';
+    const kelas = document.getElementById('kelas').value || 'Belum diisi';
+    
+    const content = `
+HASIL UJIAN TENGAH SEMESTER (UTS)
+GEOGRAFI KELAS X - BAB 1 (PERTEMUAN 1-5)
+==========================
+Nama: ${nama}
+NIS: ${nis}
+Kelas: ${kelas}
+Tanggal: ${document.getElementById('tanggal').value}
+
+BAGIAN A - PILIHAN GANDA: ${skorPG}/40
+BAGIAN B - PILIHAN GANDA KOMPLEKS: ${skorPGK}/20
+BAGIAN C - BENAR/SALAH: ${skorBS}/10
+BAGIAN D - MENJODOHKAN: ${skorJODOH}/10
+TOTAL SKOR OBJEKTIF: ${totalSkorObjektif}/80
+
+BAGIAN E - ESSAY: dinilai manual (maks 20)
+TOTAL MAKSIMAL: 100 poin
+
+Detail Jawaban PG:
+${Array.from({length: 20}, (_, i) => {
+  const jwbn = document.querySelector(`input[name="PG${i+1}"]:checked`);
+  return `PG${i+1}: ${jwbn ? jwbn.value.toUpperCase() : 'Belum dijawab'} (Kunci: ${kunciJawabanPG[`PG${i+1}`].toUpperCase()})`;
+}).join('\n')}
+    `.trim();
+    
+    const blob = new Blob([content], { type: 'text/plain' });
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement('a');
+    a.href = url;
+    a.download = `Skor_UTS_Geografi_${nama.replace(/\s+/g, '_')}.txt`;
+    a.click();
+    URL.revokeObjectURL(url);
+  }
+
+  // Kirim Email Guru (mailto)
+  function kirimEmailGuru() {
+    const { skor: skorPG } = hitungSkorPG();
+    const { skor: skorPGK } = hitungSkorPGK();
+    const { skor: skorBS } = hitungSkorBS();
+    const { skor: skorJODOH } = hitungSkorJODOH();
+    const totalSkorObjektif = skorPG + skorPGK + skorBS + skorJODOH;
+    
+    const nama = document.getElementById('nama').value || 'Belum diisi';
+    const nis = document.getElementById('nis').value || 'Belum diisi';
+    const kelas = document.getElementById('kelas').value || 'Belum diisi';
+    
+    const subject = encodeURIComponent(`UTS Geografi Kelas X - ${nama} - Kelas ${kelas}`);
+    const body = encodeURIComponent(
+      `Yth. Ibu Fitri Wulandari,\n\n` +
+      `Berikut hasil Ujian Tengah Semester saya:\n\n` +
+      `Nama: ${nama}\n` +
+      `NIS: ${nis}\n` +
+      `Kelas: ${kelas}\n` +
+      `Tanggal: ${document.getElementById('tanggal').value}\n\n` +
+      `Skor Bagian A (PG): ${skorPG}/40\n` +
+      `Skor Bagian B (PGK): ${skorPGK}/20\n` +
+      `Skor Bagian C (B/S): ${skorBS}/10\n` +
+      `Skor Bagian D (JODOH): ${skorJODOH}/10\n` +
+      `Total Skor Objektif: ${totalSkorObjektif}/80\n\n` +
+      `Mohon penilaian untuk bagian essay.\n\n` +
+      `Terima kasih.`
+    );
+    
+    window.location.href = `mailto:fitriwulandari.4985@guru.smp.belajar.id?subject=${subject}&body=${body}`;
+  }
+
+  // Mulai Ulang
+  function mulaiUlang() {
+    if (confirm('Apakah Anda yakin ingin mengulang UTS? Semua jawaban akan dihapus.')) {
+      document.getElementById('quizForm').reset();
+      document.getElementById('resultBox').style.display = 'none';
+      document.getElementById('alertError').style.display = 'none';
+      document.getElementById('alertSuccess').style.display = 'none';
+      document.getElementById('sekolah').value = 'SMA IT ABI CENTER';
+      document.getElementById('tanggal').valueAsDate = new Date();
+      window.scrollTo({ top: document.getElementById('quiz').offsetTop, behavior: 'smooth' });
+    }
+  }
+</script>
+
+</body>
+</html>

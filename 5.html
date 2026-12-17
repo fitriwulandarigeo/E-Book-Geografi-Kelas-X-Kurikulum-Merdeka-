@@ -1,0 +1,1476 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pertemuan 5: Prinsip Geografi - Geografi Kelas X</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { font-family: 'Segoe UI', Tahoma, sans-serif; line-height: 1.7; color: #2c3e50; background: #f8f9fa; }
+  
+  /* NAVBAR */
+  nav { background: #1a5f7a; padding: 15px 5%; position: sticky; top: 0; z-index: 1000; box-shadow: 0 2px 10px rgba(0,0,0,0.1); }
+  nav ul { display: flex; justify-content: center; gap: 25px; list-style: none; flex-wrap: wrap; }
+  nav a { color: #fff; text-decoration: none; font-weight: 500; transition: 0.3s; }
+  nav a:hover { color: #ffd166; }
+  
+  /* HEADER */
+  .bab-header { background: linear-gradient(135deg, #1a5f7a 0%, #2d8b9e 100%); color: #fff; padding: 60px 5% 50px; text-align: center; }
+  .bab-header .label { display: inline-block; background: #ffd166; color: #1a5f7a; padding: 6px 18px; border-radius: 20px; font-weight: 600; margin-bottom: 15px; font-size: 0.9rem; }
+  .bab-header h1 { font-size: 2.4rem; margin-bottom: 12px; }
+  .bab-header p { font-size: 1.1rem; opacity: 0.95; max-width: 750px; margin: 0 auto 25px; }
+  .nav-btns { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
+  .nav-btn { padding: 10px 22px; border-radius: 25px; text-decoration: none; font-weight: 500; transition: 0.3s; display: inline-block; font-size: 0.95rem; }
+  .nav-btn-outline { border: 2px solid #fff; color: #fff; }
+  .nav-btn-outline:hover { background: #fff; color: #1a5f7a; }
+  .nav-btn-primary { background: #ffd166; color: #1a5f7a; }
+  .nav-btn-primary:hover { background: #ffbf47; }
+  
+  /* CONTENT */
+  .content { max-width: 1000px; margin: 0 auto; padding: 50px 5%; background: #fff; }
+  .content h2 { color: #1a5f7a; font-size: 1.8rem; margin: 35px 0 18px; padding-bottom: 10px; border-bottom: 3px solid #ffd166; }
+  .content h3 { color: #2d8b9e; font-size: 1.35rem; margin: 25px 0 12px; }
+  .content h4 { color: #e76f51; font-size: 1.1rem; margin: 18px 0 10px; }
+  .content p { margin-bottom: 15px; text-align: justify; }
+  .content ul, .content ol { margin: 12px 0 18px 25px; }
+  .content li { margin-bottom: 8px; }
+  
+  /* BOXES */
+  .video-box { background: #f0f7fa; border-left: 5px solid #1a5f7a; padding: 20px 25px; border-radius: 8px; margin: 25px 0; }
+  .video-box h4 { color: #1a5f7a; margin-bottom: 8px; }
+  .video-box .placeholder { background: #1a5f7a; color: #fff; padding: 60px 20px; text-align: center; border-radius: 8px; margin-top: 10px; }
+  .video-box .placeholder-icon { font-size: 3rem; margin-bottom: 10px; }
+  
+  .concept-box { background: #fff8e1; border-left: 5px solid #ffd166; padding: 20px 25px; border-radius: 8px; margin: 25px 0; }
+  .concept-box h4 { color: #e76f51; margin-bottom: 12px; }
+  .concept-box p { margin-bottom: 10px; }
+  .concept-box strong { color: #1a5f7a; }
+  
+  .case-box { background: #e8f5e9; border-left: 5px solid #4caf50; padding: 20px 25px; border-radius: 8px; margin: 25px 0; }
+  .case-box h4 { color: #2e7d32; margin-bottom: 10px; }
+  .case-box .label { background: #2e7d32; color: #fff; padding: 3px 10px; border-radius: 12px; font-size: 0.8rem; margin-right: 8px; }
+  
+  .reflection-box { background: #f3e5f5; border-left: 5px solid #9c27b0; padding: 20px 25px; border-radius: 8px; margin: 25px 0; }
+  .reflection-box h4 { color: #7b1fa2; margin-bottom: 10px; }
+  
+  .quran-box { background: #e0f2f1; border-left: 5px solid #00897b; padding: 22px 25px; border-radius: 8px; margin: 25px 0; }
+  .quran-box h4 { color: #00695c; margin-bottom: 12px; }
+  .quran-box .arabic { font-family: 'Traditional Arabic', 'Scheherazade', serif; font-size: 1.6rem; text-align: right; direction: rtl; color: #1a5f7a; padding: 12px; background: #fff; border-radius: 6px; margin: 12px 0; line-height: 2; }
+  .quran-box .translation { font-style: italic; color: #555; padding: 10px; background: #fff; border-radius: 6px; margin-bottom: 10px; }
+  .quran-box .source { font-weight: 600; color: #00695c; }
+  
+  .hadith-box { background: #fff3e0; border-left: 5px solid #ff9800; padding: 22px 25px; border-radius: 8px; margin: 25px 0; }
+  .hadith-box h4 { color: #e65100; margin-bottom: 12px; }
+  .hadith-box .arabic { font-family: 'Traditional Arabic', 'Scheherazade', serif; font-size: 1.5rem; text-align: right; direction: rtl; color: #1a5f7a; padding: 12px; background: #fff; border-radius: 6px; margin: 12px 0; line-height: 2; }
+  .hadith-box .translation { font-style: italic; color: #555; padding: 10px; background: #fff; border-radius: 6px; margin-bottom: 10px; }
+  .hadith-box .source { font-weight: 600; color: #e65100; }
+  
+  .tips-box { background: #e3f2fd; border-left: 5px solid #2196f3; padding: 20px 25px; border-radius: 8px; margin: 25px 0; }
+  .tips-box h4 { color: #1565c0; margin-bottom: 10px; }
+  
+  .warning-box { background: #ffebee; border-left: 5px solid #f44336; padding: 20px 25px; border-radius: 8px; margin: 25px 0; }
+  .warning-box h4 { color: #c62828; margin-bottom: 10px; }
+  
+  /* TABLE */
+  table { width: 100%; border-collapse: collapse; margin: 20px 0; background: #fff; border-radius: 8px; overflow: hidden; box-shadow: 0 2px 8px rgba(0,0,0,0.08); }
+  th { background: #1a5f7a; color: #fff; padding: 12px 15px; text-align: left; font-weight: 600; }
+  td { padding: 12px 15px; border-bottom: 1px solid #eee; }
+  tr:nth-child(even) td { background: #f8f9fa; }
+  tr:hover td { background: #e0f2f1; }
+  
+  /* REFERENCES */
+  .references { background: #f8f9fa; padding: 25px; border-radius: 8px; margin: 25px 0; }
+  .references ol { margin-left: 25px; }
+  .references li { margin-bottom: 10px; color: #555; }
+  
+  /* NAVIGATION BOTTOM */
+  .nav-bottom { display: flex; justify-content: space-between; align-items: center; padding: 25px 0; border-top: 2px solid #eee; margin-top: 40px; flex-wrap: wrap; gap: 12px; }
+  .nav-bottom a { color: #1a5f7a; text-decoration: none; font-weight: 500; }
+  .nav-bottom a:hover { color: #ffd166; }
+  
+  /* QUIZ SECTION */
+  .quiz-section { background: #fff; border-top: 5px solid #1a5f7a; padding: 50px 5%; max-width: 1000px; margin: 0 auto; }
+  .quiz-header { background: linear-gradient(135deg, #1a5f7a 0%, #2d8b9e 100%); color: #fff; padding: 30px; border-radius: 12px; text-align: center; margin-bottom: 30px; }
+  .quiz-header h2 { color: #fff; border: none; margin: 0 0 10px; }
+  .quiz-header p { opacity: 0.95; }
+  
+  .quiz-form { background: #f8f9fa; padding: 30px; border-radius: 12px; }
+  .quiz-form h3 { color: #1a5f7a; margin: 25px 0 15px; padding-bottom: 8px; border-bottom: 2px solid #ffd166; }
+  .quiz-form h3:first-child { margin-top: 0; }
+  
+  .form-group { margin-bottom: 18px; }
+  .form-group label { display: block; font-weight: 600; margin-bottom: 6px; color: #2c3e50; }
+  .form-group label .req { color: #e76f51; }
+  .form-group input, .form-group select, .form-group textarea { width: 100%; padding: 10px 14px; border: 1px solid #ddd; border-radius: 6px; font-size: 1rem; font-family: inherit; }
+  .form-group input:focus, .form-group select:focus, .form-group textarea:focus { outline: none; border-color: #1a5f7a; }
+  .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 15px; }
+  
+  .question { background: #fff; padding: 20px; border-radius: 8px; margin-bottom: 15px; box-shadow: 0 2px 5px rgba(0,0,0,0.05); }
+  .question p { font-weight: 600; margin-bottom: 12px; color: #1a5f7a; }
+  .question label { display: block; padding: 8px 12px; margin-bottom: 6px; cursor: pointer; border-radius: 4px; transition: 0.2s; }
+  .question label:hover { background: #e0f2f1; }
+  .question input[type="radio"] { margin-right: 8px; }
+  .question textarea { width: 100%; min-height: 100px; padding: 10px; border: 1px solid #ddd; border-radius: 6px; font-family: inherit; resize: vertical; }
+  
+  .btn-group { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 25px; }
+  .btn { padding: 12px 24px; border: none; border-radius: 25px; font-weight: 600; cursor: pointer; transition: 0.3s; font-size: 0.95rem; text-decoration: none; display: inline-block; }
+  .btn-primary { background: #1a5f7a; color: #fff; }
+  .btn-primary:hover { background: #2d8b9e; }
+  .btn-success { background: #4caf50; color: #fff; }
+  .btn-success:hover { background: #388e3c; }
+  .btn-warning { background: #ff9800; color: #fff; }
+  .btn-warning:hover { background: #f57c00; }
+  .btn-danger { background: #f44336; color: #fff; }
+  .btn-danger:hover { background: #d32f2f; }
+  .btn-info { background: #00bcd4; color: #fff; }
+  .btn-info:hover { background: #0097a7; }
+  
+  .result-box { background: #e8f5e9; padding: 25px; border-radius: 10px; margin-top: 25px; text-align: center; display: none; }
+  .result-box h3 { color: #2e7d32; margin-bottom: 15px; }
+  .result-score { font-size: 2.5rem; font-weight: 700; color: #1a5f7a; margin: 15px 0; }
+  .result-detail { color: #555; margin-bottom: 15px; }
+  
+  .alert { padding: 12px 18px; border-radius: 6px; margin: 15px 0; display: none; }
+  .alert-error { background: #ffebee; color: #c62828; border-left: 4px solid #f44336; }
+  .alert-success { background: #e8f5e9; color: #2e7d32; border-left: 4px solid #4caf50; }
+  
+  footer { background: #264653; color: #fff; text-align: center; padding: 30px 5%; margin-top: 50px; }
+  footer a { color: #ffd166; text-decoration: none; }
+  
+  @media (max-width: 768px) {
+    .form-row { grid-template-columns: 1fr; }
+    .bab-header h1 { font-size: 1.8rem; }
+    .content h2 { font-size: 1.5rem; }
+    table { font-size: 0.9rem; }
+    th, td { padding: 8px 10px; }
+  }
+</style>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav>
+  <ul>
+    <li><a href="index.html">Beranda</a></li>
+    <li><a href="index.html#about">Tentang</a></li>
+    <li><a href="index.html#toc">Daftar Bab</a></li>
+    <li><a href="index.html#author">Penulis</a></li>
+  </ul>
+</nav>
+
+<!-- HEADER -->
+<header class="bab-header" id="top">
+  <span class="label">GEOGRAFI KELAS X</span>
+  <h1>Pertemuan 5</h1>
+  <h2 style="color:#fff; border:none; font-size:2rem; margin:10px 0;">Prinsip Geografi</h2>
+  <p>Mendalami empat prinsip dasar geografi (persebaran, interelasi, deskripsi, korologi), sejarah perkembangannya, tokoh-tokoh kunci, serta penerapannya dalam analisis fenomena geosfer secara komprehensif.</p>
+  <div class="nav-btns">
+    <a href="4.html" class="nav-btn nav-btn-outline">← Pertemuan 4</a>
+    <a href="#pendahuluan" class="nav-btn nav-btn-primary">Mulai Membaca</a>
+    <a href="6.html" class="nav-btn nav-btn-outline">UTS →</a>
+  </div>
+</header>
+
+<!-- CONTENT -->
+<main class="content" id="pendahuluan">
+
+  <h2>Pendahuluan</h2>
+  <p>
+    Pada pertemuan-pertemuan sebelumnya, kita telah mempelajari sejarah perkembangan geografi, 
+    objek dan aspek geografi, ruang lingkup geografi, serta pendekatan dan konsep geografi. 
+    Kini saatnya kita mempelajari <strong>prinsip-prinsip dasar geografi</strong> — fondasi 
+    paling fundamental yang menjadi "aturan main" dalam menganalisis setiap fenomena geografis.
+  </p>
+  <p>
+    Prinsip geografi adalah <strong>aturan dasar atau pedoman</strong> yang digunakan para geograf 
+    dalam mengkaji, menganalisis, dan menjelaskan fenomena geosfer. Prinsip ini menjadi "kompas" 
+    yang memandu geograf dalam melakukan penelitian, memastikan bahwa analisis yang dilakukan 
+    sistematis, komprehensif, dan ilmiah.
+  </p>
+  <p>
+    Berdasarkan hasil <strong>Seminar dan Lokakarya Ikatan Geograf Indonesia (IGI) di Semarang 
+    tahun 1988</strong>, disepakati bahwa terdapat <strong>4 prinsip dasar geografi</strong>: 
+    (1) Prinsip Persebaran, (2) Prinsip Interelasi, (3) Prinsip Deskripsi, dan (4) Prinsip Korologi. 
+    Keempat prinsip ini saling berkaitan dan tidak dapat dipisahkan dalam analisis geografis 
+    yang komprehensif.
+  </p>
+  <p>
+    Pertemuan ini akan membahas secara mendalam: (1) sejarah perkembangan prinsip geografi, 
+    (2) keempat prinsip dasar geografi beserta contoh penerapannya, (3) integrasi keempat 
+    prinsip dalam analisis fenomena, (4) perspektif Islam, (5) studi kasus komprehensif, 
+    dan (6) penerapan prinsip geografi dalam kehidupan sehari-hari. Pemahaman ini menjadi 
+    bekal penting untuk menghadapi Ujian Tengah Semester (UTS) pada pertemuan berikutnya.
+  </p>
+
+  <div class="video-box">
+    <h4>🎬 Video: Empat Prinsip Dasar Geografi</h4>
+    <p>Saksikan video berikut untuk memahami bagaimana keempat prinsip geografi digunakan dalam menganalisis fenomena di permukaan bumi.</p>
+    <div class="placeholder">
+      <div class="placeholder-icon">▶️</div>
+      <p>Sumber: YouTube / Kanal Pendidikan Geografi</p>
+      <p style="font-size:0.9rem; opacity:0.8;">Durasi: 18 menit</p>
+    </div>
+  </div>
+
+  <div class="concept-box">
+    <h4>🔑 Konsep Kunci</h4>
+    <p><strong>Prinsip Geografi:</strong> Aturan dasar atau pedoman yang digunakan para geograf dalam mengkaji, menganalisis, dan menjelaskan fenomena geosfer.</p>
+    <p><strong>Prinsip Persebaran (Distribusi):</strong> Fenomena geografi tersebar di permukaan bumi secara tidak merata.</p>
+    <p><strong>Prinsip Interelasi (Interrelation):</strong> Terdapat hubungan timbal balik antara fenomena satu dengan fenomena lain.</p>
+    <p><strong>Prinsip Deskripsi (Description):</strong> Fenomena geografi perlu dideskripsikan secara detail untuk memahami karakteristiknya.</p>
+    <p><strong>Prinsip Korologi (Chorology):</strong> Mengkaji fenomena geografi dengan memperhatikan persebaran, interelasi, dan deskripsi secara bersamaan dalam konteks wilayah.</p>
+    <p><strong>IGI (Ikatan Geograf Indonesia):</strong> Organisasi profesional geograf Indonesia yang didirikan tahun 1988, yang merumuskan 4 prinsip dasar geografi.</p>
+  </div>
+
+  <div class="case-box">
+    <h4>📖 Studi Kasus 1: Tsunami Palu 2018 dari Sudut Pandang 4 Prinsip Geografi</h4>
+    <p>
+      <span class="label">Fakta Lapangan</span>
+      Pada 28 September 2018, gempa berkekuatan 7,4 SR mengguncang Palu, Sulawesi Tengah, 
+      memicu tsunami setinggi 6 meter dan likuifaksi yang menewaskan lebih dari 4.000 orang. 
+      Mari kita analisis menggunakan 4 prinsip geografi:
+    </p>
+    <ul>
+      <li><strong>Prinsip Persebaran:</strong> Di mana gempa dan tsunami terjadi? (Patahan Palu-Koro, Teluk Palu). Mengapa daerah tertentu lebih terdampak? (Daerah pesisir Teluk Palu, kawasan likuifaksi di Petobo dan Balaroa).</li>
+      <li><strong>Prinsip Interelasi:</strong> Bagaimana hubungan antara patahan aktif dengan gempa? Bagaimana gempa bawah laut memicu tsunami? Bagaimana likuifaksi terjadi akibat gempa di tanah jenuh air?</li>
+      <li><strong>Prinsip Deskripsi:</strong> Bagaimana karakteristik Patahan Palu-Koro? Bagaimana proses terjadinya tsunami? Bagaimana dampak likuifaksi terhadap permukiman?</li>
+      <li><strong>Prinsip Korologi:</strong> Mengapa Palu rentan bencana? (Terletak di patahan aktif, teluk berbentuk corong, tanah aluvial). Bagaimana konteks wilayah Palu memengaruhi kerentanan bencana?</li>
+    </ul>
+    <p><strong>Pembelajaran:</strong> Satu peristiwa bencana dapat dianalisis secara komprehensif menggunakan keempat prinsip geografi. Inilah kekuatan analisis geografis yang sistematis.</p>
+  </div>
+
+  <div class="reflection-box">
+    <h4>💭 Refleksi untuk Siswa Indonesia</h4>
+    <p>
+      Indonesia adalah negara dengan kerentanan bencana alam tertinggi di dunia. Kita berada di 
+      <em>Ring of Fire</em> (Cincin Api Pasifik) dengan 127 gunung berapi aktif, pertemuan 3 
+      lempeng tektonik besar, dan garis pantai terpanjang kedua di dunia. Coba pikirkan — 
+      bencana alam apa yang paling sering terjadi di daerahmu? Bagaimana keempat prinsip geografi 
+      dapat membantu kita memahami dan mengantisipasi bencana tersebut?
+    </p>
+  </div>
+
+  <h2>5.1 Sejarah Perkembangan Prinsip Geografi</h2>
+  <p>
+    Prinsip-prinsip geografi tidak muncul secara tiba-tiba, melainkan berkembang seiring dengan 
+    evolusi pemikiran geografis dari masa ke masa. Berikut adalah sejarah perkembangan prinsip 
+    geografi dari era klasik hingga modern:
+  </p>
+
+  <h3>5.1.1 Era Klasik: Awal Mula Pemikiran Geografis</h3>
+  <p>
+    Pada era Yunani Kuno, para filsuf seperti <strong>Eratosthenes</strong> dan <strong>Ptolemy</strong> 
+    sudah menerapkan prinsip persebaran dan deskripsi dalam karya-karya mereka. Eratosthenes 
+    mendeskripsikan berbagai wilayah di bumi berdasarkan pengamatannya, sementara Ptolemy membuat 
+    peta dengan sistem koordinat yang menggambarkan persebaran tempat-tempat di dunia.
+  </p>
+
+  <h3>5.1.2 Era Pencerahan: Alexander von Humboldt dan Carl Ritter</h3>
+  <p>
+    Pada abad ke-19, <strong>Alexander von Humboldt</strong> (1769–1859) dan <strong>Carl Ritter</strong> 
+    (1779–1859) meletakkan dasar prinsip interelasi dan korologi dalam geografi modern. Humboldt 
+    menekankan bahwa fenomena alam saling berkaitan (interelasi), sementara Ritter menekankan 
+    pentingnya memahami wilayah secara komprehensif (korologi).
+  </p>
+  <ul>
+    <li><strong>Humboldt:</strong> Mengembangkan konsep <em>kesatuan alam</em> (unity of nature) — bahwa semua fenomena alam saling terkait. Ia melakukan pengukuran suhu, tekanan udara, dan ketinggian di berbagai tempat untuk menunjukkan pola persebaran.</li>
+    <li><strong>Ritter:</strong> Mengembangkan konsep <em>organisme bumi</em> — bahwa bumi seperti organisme hidup dengan bagian-bagian yang saling berhubungan. Ia menekankan pentingnya studi regional yang komprehensif.</li>
+  </ul>
+
+  <h3>5.1.3 Era Modern: Formalisasi Prinsip Geografi</h3>
+  <p>
+    Pada abad ke-20, prinsip-prinsip geografi semakin diformalkan oleh para geograf seperti 
+    <strong>Paul Hartshorne</strong> (1899–1992) yang menekankan prinsip diferensiasi areal dan 
+    korologi, serta <strong>Fred K. Schaefer</strong> (1904–1953) yang menekankan prinsip 
+    persebaran dan analisis spasial.
+  </p>
+  <p>
+    Di Indonesia, prinsip geografi diformalkan dalam <strong>Seminar dan Lokakarya Ikatan Geograf 
+    Indonesia (IGI) di Semarang tahun 1988</strong>. Seminar ini menghasilkan rumusan 4 prinsip 
+    dasar geografi yang menjadi pedoman pembelajaran geografi di Indonesia hingga kini:
+  </p>
+  <ol>
+    <li><strong>Prinsip Persebaran (Distribusi)</strong></li>
+    <li><strong>Prinsip Interelasi (Interrelation)</strong></li>
+    <li><strong>Prinsip Deskripsi (Description)</strong></li>
+    <li><strong>Prinsip Korologi (Chorology)</strong></li>
+  </ol>
+
+  <table>
+    <thead>
+      <tr>
+        <th>Era</th>
+        <th>Tokoh Kunci</th>
+        <th>Prinsip yang Dikembangkan</th>
+        <th>Karya/ Kontribusi</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Yunani Kuno</td>
+        <td>Eratosthenes, Ptolemy</td>
+        <td>Persebaran, Deskripsi</td>
+        <td><em>Geographia</em> (Ptolemy), pengukuran keliling bumi (Eratosthenes)</td>
+      </tr>
+      <tr>
+        <td>Abad ke-19</td>
+        <td>Alexander von Humboldt</td>
+        <td>Interelasi, Persebaran</td>
+        <td><em>Kosmos</em> — konsep kesatuan alam</td>
+      </tr>
+      <tr>
+        <td>Abad ke-19</td>
+        <td>Carl Ritter</td>
+        <td>Korologi, Interelasi</td>
+        <td><em>Die Erdkunde</em> — konsep organisme bumi</td>
+      </tr>
+      <tr>
+        <td>Abad ke-20</td>
+        <td>Paul Hartshorne</td>
+        <td>Korologi, Diferensiasi Areal</td>
+        <td><em>The Nature of Geography</em> (1939)</td>
+      </tr>
+      <tr>
+        <td>Abad ke-20</td>
+        <td>Fred K. Schaefer</td>
+        <td>Persebaran, Analisis Spasial</td>
+        <td><em>Exceptionalism in Geography</em> (1953)</td>
+      </tr>
+      <tr>
+        <td>1988</td>
+        <td>IGI (Ikatan Geograf Indonesia)</td>
+        <td>4 Prinsip Dasar Geografi</td>
+        <td>Seminar dan Lokakarya di Semarang</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <h2>5.2 Prinsip Persebaran (Distribution Principle)</h2>
+  <p>
+    Prinsip persebaran adalah prinsip paling dasar dalam geografi. Prinsip ini menyatakan bahwa 
+    <strong>fenomena geografi tersebar di permukaan bumi secara tidak merata</strong>. Tidak semua 
+    tempat memiliki fenomena yang sama — ada tempat yang kaya akan sumber daya alam, ada yang 
+    miskin; ada yang padat penduduk, ada yang jarang; ada yang rawan bencana, ada yang aman.
+  </p>
+  <p>
+    Prinsip persebaran menjadi dasar untuk mempelajari <em>di mana</em> fenomena terjadi dan 
+    <em>mengapa</em> tersebar demikian. Dengan memahami pola persebaran, geograf dapat 
+    mengidentifikasi faktor-faktor yang memengaruhi distribusi fenomena.
+  </p>
+
+  <h3>5.2.1 Jenis-Jenis Persebaran</h3>
+  <p>
+    Persebaran fenomena geografi dapat dibedakan menjadi tiga jenis berdasarkan polanya:
+  </p>
+  <ul>
+    <li><strong>Persebaran Merata (Uniform Distribution):</strong> Fenomena tersebar secara merata di suatu wilayah.
+      <ul>
+        <li>Contoh: Persebaran permukiman transmigrasi di Kalimantan yang direncanakan secara merata.</li>
+      </ul>
+    </li>
+    <li><strong>Persebaran Mengelompok (Clustered Distribution):</strong> Fenomena terkonsentrasi di tempat-tempat tertentu.
+      <ul>
+        <li>Contoh: Persebaran industri di Jawa Barat (Cikarang, Karawang, Bekasi) yang mengelompok di kawasan industri.</li>
+      </ul>
+    </li>
+    <li><strong>Persebaran Acak (Random Distribution):</strong> Fenomena tersebar tanpa pola tertentu.
+      <ul>
+        <li>Contoh: Persebaran pohon di hutan tropis yang tampak acak namun sebenarnya mengikuti pola ekologis tertentu.</li>
+      </ul>
+    </li>
+  </ul>
+
+  <h3>5.2.2 Faktor-Faktor yang Memengaruhi Persebaran</h3>
+  <p>
+    Persebaran fenomena geografi dipengaruhi oleh berbagai faktor:
+  </p>
+  <ul>
+    <li><strong>Faktor Fisik:</strong> Iklim, topografi, jenis tanah, ketersediaan air.
+      <ul>
+        <li>Contoh: Pertanian padi tersebar di dataran rendah dengan curah hujan tinggi (Jawa, Sumatra).</li>
+      </ul>
+    </li>
+    <li><strong>Faktor Manusia:</strong> Sejarah, budaya, ekonomi, kebijakan pemerintah.
+      <ul>
+        <li>Contoh: Persebaran etnis Tionghoa di kota-kota besar Indonesia akibat sejarah migrasi.</li>
+      </ul>
+    </li>
+    <li><strong>Faktor Teknologi:</strong> Infrastruktur, transportasi, komunikasi.
+      <ul>
+        <li>Contoh: Persebaran permukiman modern di sepanjang jalan tol Jakarta-Cikampek.</li>
+      </ul>
+    </li>
+  </ul>
+
+  <h3>5.2.3 Contoh Penerapan Prinsip Persebaran</h3>
+  <table>
+    <thead>
+      <tr>
+        <th>Fenomena</th>
+        <th>Pola Persebaran</th>
+        <th>Faktor Penyebab</th>
+        <th>Wilayah dengan Konsentrasi Tinggi</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Gunung Berapi</td>
+        <td>Mengelompok (membentuk garis)</td>
+        <td>Subduksi lempeng tektonik</td>
+        <td>Jawa, Sumatra, Sulawesi</td>
+      </tr>
+      <tr>
+        <td>Kepadatan Penduduk</td>
+        <td>Sangat tidak merata</td>
+        <td>Sejarah, ekonomi, infrastruktur</td>
+        <td>Jawa (1.000+ jiwa/km²)</td>
+      </tr>
+      <tr>
+        <td>Curah Hujan</td>
+        <td>Variatif</td>
+        <td>Posisi terhadap khatulistiwa, angin muson</td>
+        <td>Papua, Kalimantan (3.000+ mm/tahun)</td>
+      </tr>
+      <tr>
+        <td>Industri</td>
+        <td>Mengelompok</td>
+        <td>Akses transportasi, pasar, tenaga kerja</td>
+        <td>Jabodetabek, Surabaya, Medan</td>
+      </tr>
+      <tr>
+        <td>Hutan Hujan Tropis</td>
+        <td>Merata di khatulistiwa</td>
+        <td>Iklim tropis basah</td>
+        <td>Kalimantan, Sumatra, Papua</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <div class="concept-box">
+    <h4>🔑 Hukum Tobler dalam Prinsip Persebaran</h4>
+    <p><strong>Hukum Tobler (Tobler's First Law of Geography):</strong> "Segala sesuatu berkaitan dengan segala sesuatu yang lain, tetapi sesuatu yang berdekatan lebih berkaitan daripada sesuatu yang jauh."</p>
+    <p><strong>Implikasi:</strong> Fenomena di satu tempat cenderung mirip dengan fenomena di tempat terdekat. Contoh: Jika suatu daerah rawan banjir, daerah di sekitarnya juga cenderung rawan banjir.</p>
+    <p><strong>Pengecualian:</strong> Fenomena tertentu dapat tersebar tidak mengikuti hukum ini, seperti persebaran kota-kota besar yang justru saling berjauhan (central place theory).</p>
+  </div>
+
+  <h2>5.3 Prinsip Interelasi (Interrelation Principle)</h2>
+  <p>
+    Prinsip interelasi menyatakan bahwa <strong>terdapat hubungan timbal balik antara fenomena 
+    satu dengan fenomena lain</strong> di permukaan bumi. Fenomena geografi tidak berdiri sendiri, 
+    melainkan saling memengaruhi dalam sistem yang kompleks. Prinsip ini menjadi dasar untuk 
+    memahami <em>mengapa</em> suatu fenomena terjadi dan <em>bagaimana</em> fenomena tersebut 
+    memengaruhi fenomena lain.
+  </p>
+  <p>
+    Prinsip interelasi sangat relevan dengan isu-isu kontemporer seperti perubahan iklim, 
+    deforestasi, polusi, dan bencana alam. Dengan memahami interelasi, kita dapat mengidentifikasi 
+    penyebab masalah dan mencari solusi yang komprehensif.
+  </p>
+
+  <h3>5.3.1 Jenis-Jenis Interelasi</h3>
+  <p>
+    Interelasi dalam geografi dapat dibedakan menjadi tiga jenis:
+  </p>
+  <ul>
+    <li><strong>Interelasi Alam-Alam:</strong> Hubungan antara fenomena alam satu dengan fenomena alam lain.
+      <ul>
+        <li>Contoh: Curah hujan tinggi (atmosfer) → tanah longsor (litosfer) → sedimentasi sungai (hidrosfer).</li>
+        <li>Contoh: Suhu laut meningkat (hidrosfer) → pemutihan terumbu karang (biosfer) → penurunan hasil tangkapan ikan.</li>
+      </ul>
+    </li>
+    <li><strong>Interelasi Manusia-Alam:</strong> Hubungan antara aktivitas manusia dengan lingkungan alam.
+      <ul>
+        <li>Contoh: Deforestasi (antroposfer) → erosi tanah (litosfer) → banjir (hidrosfer).</li>
+        <li>Contoh: Emisi karbon (antroposfer) → pemanasan global (atmosfer) → pencairan es kutub (hidrosfer).</li>
+      </ul>
+    </li>
+    <li><strong>Interelasi Manusia-Manusia:</strong> Hubungan antara aktivitas manusia satu dengan manusia lain dalam konteks keruangan.
+      <ul>
+        <li>Contoh: Urbanisasi (antroposfer) → persaingan lapangan kerja → konflik sosial.</li>
+        <li>Contoh: Perdagangan internasional → alih fungsi lahan → perubahan mata pencaharian.</li>
+      </ul>
+    </li>
+  </ul>
+
+  <h3>5.3.2 Rantai Interelasi (Chain of Interrelation)</h3>
+  <p>
+    Dalam geografi, interelasi sering membentuk <strong>rantai sebab-akibat</strong> yang panjang. 
+    Memahami rantai ini penting untuk mengidentifikasi akar masalah dan mencari solusi yang tepat.
+  </p>
+
+  <div class="case-box">
+    <h4>📖 Studi Kasus 2: Rantai Interelasi Banjir Jakarta</h4>
+    <p>
+      <span class="label">Fakta Lapangan</span>
+      Banjir Jakarta adalah contoh klasik rantai interelasi yang kompleks:
+    </p>
+    <ul>
+      <li><strong>Rantai 1 (Alam-Alam):</strong> Curah hujan tinggi (atmosfer) → debit sungai meningkat (hidrosfer) → banjir di dataran rendah (litosfer).</li>
+      <li><strong>Rantai 2 (Manusia-Alam):</strong> Deforestasi di Bogor (antroposfer) → daya serap air berkurang (biosfer) → banjir kiriman ke Jakarta (hidrosfer).</li>
+      <li><strong>Rantai 3 (Manusia-Manusia):</strong> Urbanisasi massal (antroposfer) → alih fungsi lahan resapan → banjir lokal.</li>
+      <li><strong>Rantai 4 (Teknologi-Alam):</strong> Pompa air tanah berlebihan (antroposfer) → penurunan tanah (litosfer) → Jakarta tenggelam 1-2 cm/tahun.</li>
+    </ul>
+    <p><strong>Pembelajaran:</strong> Banjir Jakarta bukan hanya masalah alam, tetapi hasil interelasi kompleks antara faktor alam dan manusia. Solusi harus komprehensif: reboisasi hulu, normalisasi sungai, pengendalian urbanisasi, dan pengurangan pompa air tanah.</p>
+  </div>
+
+  <h3>5.3.3 Contoh Penerapan Prinsip Interelasi</h3>
+  <table>
+    <thead>
+      <tr>
+        <th>Fenomena A</th>
+        <th>Fenomena B</th>
+        <th>Jenis Interelasi</th>
+        <th>Mekanisme Hubungan</th>
+        <th>Dampak</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Deforestasi</td>
+        <td>Banjir & Longsor</td>
+        <td>Manusia-Alam</td>
+        <td>Pohon hilang → daya serap air berkurang → air permukaan meningkat</td>
+        <td>Kerusakan infrastruktur, korban jiwa</td>
+      </tr>
+      <tr>
+        <td>Emisi CO₂</td>
+        <td>Pemanasan Global</td>
+        <td>Manusia-Alam</td>
+        <td>Gas rumah kaca → efek rumah kaca → suhu bumi meningkat</td>
+        <td>Pencairan es, kenaikan muka air laut</td>
+      </tr>
+      <tr>
+        <td>Urbanisasi</td>
+        <td>Kemacetan</td>
+        <td>Manusia-Manusia</td>
+        <td>Populasi meningkat → kendaraan bertambah → jalan tidak memadai</td>
+        <td>Polusi udara, stres, produktivitas turun</td>
+      </tr>
+      <tr>
+        <td>El Niño</td>
+        <td>Kekeringan</td>
+        <td>Alam-Alam</td>
+        <td>Suhu Pasifik meningkat → pola hujan berubah → musim kemarau panjang</td>
+        <td>Gagal panen, kebakaran hutan</td>
+      </tr>
+      <tr>
+        <td>Penambangan Pasir</td>
+        <td>Abrasi Pantai</td>
+        <td>Manusia-Alam</td>
+        <td>Pasir laut diambil → sedimentasi berkurang → pantai tergerus</td>
+        <td>Permukiman pesisir terancam</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <h2>5.4 Prinsip Deskripsi (Description Principle)</h2>
+  <p>
+    Prinsip deskripsi menyatakan bahwa <strong>fenomena geografi perlu dideskripsikan secara 
+    detail</strong> untuk memahami karakteristiknya secara komprehensif. Deskripsi tidak hanya 
+    berupa teks, tetapi juga dapat berupa peta, tabel, diagram, grafik, citra satelit, atau 
+    media visual lainnya.
+  </p>
+  <p>
+    Prinsip deskripsi menjadi dasar untuk <strong>mendokumentasikan dan mengkomunikasikan</strong> 
+    temuan geografis. Tanpa deskripsi yang baik, analisis geografis tidak dapat dipahami oleh 
+    orang lain dan tidak dapat digunakan untuk pengambilan keputusan.
+  </p>
+
+  <h3>5.4.1 Bentuk-Bentuk Deskripsi dalam Geografi</h3>
+  <p>
+    Deskripsi dalam geografi dapat dilakukan melalui berbagai bentuk:
+  </p>
+  <ul>
+    <li><strong>Deskripsi Tekstual:</strong> Uraian menggunakan kata-kata untuk menjelaskan karakteristik fenomena.
+      <ul>
+        <li>Contoh: "Indonesia beriklim tropis dengan curah hujan rata-rata 2.700 mm/tahun dan suhu rata-rata 27°C."</li>
+      </ul>
+    </li>
+    <li><strong>Deskripsi Visual (Peta):</strong> Representasi fenomena dalam bentuk peta dengan simbol, warna, dan legenda.
+      <ul>
+        <li>Contoh: Peta persebaran gunung berapi di Indonesia dengan simbol segitiga merah.</li>
+      </ul>
+    </li>
+    <li><strong>Deskripsi Kuantitatif (Tabel & Grafik):</strong> Penyajian data dalam bentuk angka, tabel, atau grafik.
+      <ul>
+        <li>Contoh: Tabel curah hujan bulanan di berbagai kota Indonesia.</li>
+      </ul>
+    </li>
+    <li><strong>Deskripsi Citra (Foto & Satelit):</strong> Penggunaan foto udara atau citra satelit untuk mendeskripsikan fenomena.
+      <ul>
+        <li>Contoh: Citra satelit deforestasi Kalimantan dari tahun ke tahun.</li>
+      </ul>
+    </li>
+    <li><strong>Deskripsi Audiovisual:</strong> Video atau dokumenter yang menjelaskan fenomena geografi.
+      <ul>
+        <li>Contoh: Dokumenter tentang kehidupan suku Badui di Banten.</li>
+      </ul>
+    </li>
+  </ul>
+
+  <h3>5.4.2 Komponen Deskripsi yang Baik</h3>
+  <p>
+    Deskripsi geografis yang baik harus memenuhi komponen-komponen berikut:
+  </p>
+  <ul>
+    <li><strong>Akurat:</strong> Data dan informasi yang disajikan harus sesuai dengan fakta di lapangan.</li>
+    <li><strong>Komprehensif:</strong> Mencakup semua aspek penting dari fenomena yang dideskripsikan.</li>
+    <li><strong>Sistematis:</strong> Disajikan secara terstruktur dan mudah dipahami.</li>
+    <li><strong>Objektif:</strong> Tidak dipengaruhi oleh opini pribadi, berdasarkan data ilmiah.</li>
+    <li><strong>Relevan:</strong> Sesuai dengan tujuan analisis dan kebutuhan pengguna informasi.</li>
+  </ul>
+
+  <h3>5.4.3 Contoh Penerapan Prinsip Deskripsi</h3>
+  <table>
+    <thead>
+      <tr>
+        <th>Fenomena</th>
+        <th>Bentuk Deskripsi</th>
+        <th>Contoh Konkret</th>
+        <th>Media yang Digunakan</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Iklim Indonesia</td>
+        <td>Tekstual + Kuantitatif</td>
+        <td>"Indonesia beriklim tropis dengan 2 musim: hujan (Oktober-Maret) dan kemarau (April-September). Curah hujan rata-rata 2.700 mm/tahun."</td>
+        <td>Teks, tabel curah hujan, grafik</td>
+      </tr>
+      <tr>
+        <td>Gunung Merapi</td>
+        <td>Visual + Tekstual</td>
+        <td>Peta lokasi Merapi di perbatasan Jateng-DIY, deskripsi karakteristik erupsi, foto aktivitas vulkanik</td>
+        <td>Peta, foto, video</td>
+      </tr>
+      <tr>
+        <td>Urbanisasi Jakarta</td>
+        <td>Kuantitatif + Citra</td>
+        <td>Data pertumbuhan penduduk Jakarta 1970-2020, citra satelit perkembangan kota</td>
+        <td>Tabel, grafik, citra satelit</td>
+      </tr>
+      <tr>
+        <td>Terumbu Karang Raja Ampat</td>
+        <td>Visual + Audiovisual</td>
+        <td>Peta lokasi Raja Ampat, foto bawah laut, dokumenter biodiversitas</td>
+        <td>Peta, foto, video</td>
+      </tr>
+      <tr>
+        <td>Budaya Ngaben Bali</td>
+        <td>Tekstual + Audiovisual</td>
+        <td>Deskripsi prosesi Ngaben, makna filosofis, video upacara</td>
+        <td>Teks, video, foto</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <div class="concept-box">
+    <h4>🔑 Perbedaan Deskripsi dan Interpretasi</h4>
+    <p><strong>Deskripsi:</strong> Menjelaskan <em>apa</em> yang terjadi (fakta). Contoh: "Curah hujan di Jakarta 2.000 mm/tahun."</p>
+    <p><strong>Interpretasi:</strong> Menjelaskan <em>mengapa</em> dan <em>bagaimana</em> (analisis). Contoh: "Curah hujan tinggi di Jakarta disebabkan oleh posisi di khatulistiwa dan pengaruh angin muson."</p>
+    <p><strong>Penting:</strong> Deskripsi adalah fondasi untuk interpretasi. Tanpa deskripsi yang akurat, interpretasi dapat salah.</p>
+  </div>
+
+  <h2>5.5 Prinsip Korologi (Chorology Principle)</h2>
+  <p>
+    Prinsip korologi adalah prinsip yang paling <strong>komprehensif dan integratif</strong> dalam 
+    geografi. Prinsip ini menyatakan bahwa untuk memahami fenomena geografi secara utuh, kita harus 
+    mengkajinya dengan <strong>mempertimbangkan persebaran, interelasi, dan deskripsi secara 
+    bersamaan dalam konteks wilayahnya</strong>.
+  </p>
+  <p>
+    Kata <em>"korologi"</em> berasal dari bahasa Yunani: <em>choros</em> (wilayah/ruang) dan 
+    <em>logos</em> (ilmu). Jadi, korologi berarti <strong>ilmu tentang wilayah</strong> — mempelajari 
+    fenomena dalam konteks keruangan dan kewilayahannya.
+  </p>
+  <p>
+    Prinsip korologi dikembangkan oleh <strong>Carl Ritter</strong> dan <strong>Paul Hartshorne</strong> 
+    yang menekankan bahwa geografi adalah ilmu tentang diferensiasi areal — mempelajari perbedaan 
+    dan persamaan karakteristik antar wilayah.
+  </p>
+
+  <h3>5.5.1 Komponen Prinsip Korologi</h3>
+  <p>
+    Prinsip korologi mengintegrasikan tiga prinsip sebelumnya:
+  </p>
+  <ul>
+    <li><strong>Persebaran:</strong> Di mana fenomena tersebar? Bagaimana polanya?</li>
+    <li><strong>Interelasi:</strong> Bagaimana hubungan antar fenomena? Apa penyebab dan dampaknya?</li>
+    <li><strong>Deskripsi:</strong> Bagaimana karakteristik fenomena tersebut?</li>
+    <li><strong>Konteks Wilayah:</strong> Bagaimana fenomena tersebut dalam konteks wilayahnya? Apa keunikan wilayah tersebut?</li>
+  </ul>
+
+  <h3>5.5.2 Contoh Penerapan Prinsip Korologi</h3>
+
+  <div class="case-box">
+    <h4>📖 Studi Kasus 3: Analisis Korologi Pertanian di Jawa</h4>
+    <p>
+      <span class="label">Fakta Lapangan</span>
+      Jawa adalah pulau dengan produktivitas pertanian tertinggi di Indonesia. Mari kita analisis 
+      menggunakan prinsip korologi:
+    </p>
+    <ul>
+      <li><strong>Persebaran:</strong> Lahan pertanian tersebar di dataran rendah dan lereng gunung berapi. Konsentrasi tertinggi di Jawa Tengah dan Jawa Timur.</li>
+      <li><strong>Interelasi:</strong> Tanah vulkanik subur (litosfer) + curah hujan tinggi (atmosfer) + irigasi teknis (antroposfer) → produktivitas tinggi.</li>
+      <li><strong>Deskripsi:</strong> Jawa memiliki 112 gunung berapi, tanah andosol yang subur, curah hujan 2.000-4.000 mm/tahun, sistem irigasi teknis yang luas.</li>
+      <li><strong>Konteks Wilayah:</strong> Jawa adalah pusat peradaban pertanian sejak zaman kerajaan (Sriwijaya, Majapahit). Budaya "subak" di Bali dan "sasi" di Maluku menunjukkan kearifan lokal dalam pengelolaan pertanian.</li>
+    </ul>
+    <p><strong>Kesimpulan Korologi:</strong> Produktivitas pertanian Jawa adalah hasil interaksi kompleks antara faktor alam (tanah vulkanik, iklim) dan manusia (teknologi irigasi, kearifan lokal) dalam konteks wilayah yang unik.</p>
+  </div>
+
+  <h3>5.5.3 Perbandingan Keempat Prinsip</h3>
+  <table>
+    <thead>
+      <tr>
+        <th>Aspek</th>
+        <th>Prinsip Persebaran</th>
+        <th>Prinsip Interelasi</th>
+        <th>Prinsip Deskripsi</th>
+        <th>Prinsip Korologi</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><strong>Fokus</strong></td>
+        <td>Di mana fenomena tersebar?</td>
+        <td>Bagaimana hubungan antar fenomena?</td>
+        <td>Bagaimana karakteristik fenomena?</td>
+        <td>Bagaimana fenomena dalam konteks wilayah?</td>
+      </tr>
+      <tr>
+        <td><strong>Pertanyaan Kunci</strong></td>
+        <td>Di mana? Mengapa di sana?</td>
+        <td>Mengapa terjadi? Apa dampaknya?</td>
+        <td>Apa cirinya? Bagaimana detailnya?</td>
+        <td>Bagaimana secara komprehensif?</td>
+      </tr>
+      <tr>
+        <td><strong>Contoh</strong></td>
+        <td>Gunung berapi tersebar di Ring of Fire</td>
+        <td>Deforestasi → banjir</td>
+        <td>Deskripsi iklim Indonesia</td>
+        <td>Pertanian Jawa secara komprehensif</td>
+      </tr>
+      <tr>
+        <td><strong>Metode</strong></td>
+        <td>Pemetaan, statistik spasial</td>
+        <td>Analisis sebab-akibat</td>
+        <td>Observasi, dokumentasi</td>
+        <td>Integrasi semua metode</td>
+      </tr>
+      <tr>
+        <td><strong>Tingkat Kompleksitas</strong></td>
+        <td>Dasar</td>
+        <td>Menengah</td>
+        <td>Menengah</td>
+        <td>Tinggi (integratif)</td>
+      </tr>
+      <tr>
+        <td><strong>Hubungan dengan Prinsip Lain</strong></td>
+        <td>Fondasi</td>
+        <td>Mengembangkan persebaran</td>
+        <td>Mendokumentasikan fenomena</td>
+        <td>Menggabungkan semua prinsip</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <div class="concept-box">
+    <h4>🔑 Analogi Keempat Prinsip</h4>
+    <p>Jika geografi adalah <strong>"memasak"</strong>:</p>
+    <ul>
+      <li><strong>Persebaran</strong> = <em>Bahan-bahan</em> (di mana bahan berasal, bagaimana distribusinya)</li>
+      <li><strong>Interelasi</strong> = <em>Resep</em> (bagaimana bahan-bahan berinteraksi saat dimasak)</li>
+      <li><strong>Deskripsi</strong> = <em>Foto makanan</em> (bagaimana hasil akhirnya terlihat)</li>
+      <li><strong>Korologi</strong> = <em>Pengalaman makan lengkap</em> (rasa, aroma, presentasi, konteks budaya)</li>
+    </ul>
+    <p>Keempatnya harus ada untuk menghasilkan "masakan" (analisis) yang sempurna!</p>
+  </div>
+
+  <h2>5.6 Integrasi Keempat Prinsip dalam Analisis Fenomena</h2>
+  <p>
+    Kekuatan geografi terletak pada kemampuan mengintegrasikan keempat prinsip dalam menganalisis 
+    fenomena. Berikut adalah contoh analisis komprehensif menggunakan keempat prinsip:
+  </p>
+
+  <div class="case-box">
+    <h4>📖 Studi Kasus 4: Analisis Komprehensif Kebakaran Hutan di Sumatra</h4>
+    <p>
+      <span class="label">Fakta Lapangan</span>
+      Setiap tahun, Sumatra mengalami kebakaran hutan dan lahan (karhutla) yang menyebabkan 
+      kabut asap, kerusakan ekosistem, dan kerugian ekonomi triliunan rupiah. Mari kita analisis 
+      menggunakan keempat prinsip geografi:
+    </p>
+    <ul>
+      <li><strong>Prinsip Persebaran:</strong>
+        <ul>
+          <li>Di mana karhutla terjadi? (Riau, Jambi, Sumatra Selatan — daerah dengan lahan gambut luas)</li>
+          <li>Bagaimana polanya? (Mengelompok di area konsesi perkebunan sawit)</li>
+          <li>Mengapa di sana? (Lahan gambut kering, akses mudah, nilai ekonomi tinggi)</li>
+        </ul>
+      </li>
+      <li><strong>Prinsip Interelasi:</strong>
+        <ul>
+          <li>El Niño (atmosfer) → musim kemarau panjang → lahan gambut kering → mudah terbakar.</li>
+          <li>Pembukaan lahan (antroposfer) → drainase gambut → gambut kering → kebakaran.</li>
+          <li>Kebakaran → kabut asap (atmosfer) → gangguan pernapasan (biosfer) → kerugian ekonomi (antroposfer).</li>
+        </ul>
+      </li>
+      <li><strong>Prinsip Deskripsi:</strong>
+        <ul>
+          <li>Lahan gambut Sumatra: 22,5 juta hektar, kedalaman 0,5-12 meter, menyimpan 60 miliar ton karbon.</li>
+          <li>Karakteristik kebakaran gambut: api bawah tanah, sulit dipadamkan, asap tebal.</li>
+          <li>Dampak: 100.000+ ISPA, kerugian Rp 221 triliun (2015), emisi karbon 1,75 miliar ton CO₂.</li>
+        </ul>
+      </li>
+      <li><strong>Prinsip Korologi:</strong>
+        <ul>
+          <li>Konteks wilayah: Sumatra memiliki lahan gambut terluas di Indonesia, sejarah pembukaan lahan untuk perkebunan sawit sejak 1980-an.</li>
+          <li>Keunikan: Gambut Sumatra berbeda dengan gambut Kalimantan (kedalaman, vegetasi).</li>
+          <li>Solusi kontekstual: Rewetting (basahkan kembali), revegetasi, revitalisasi mata pencaharian masyarakat.</li>
+        </ul>
+      </li>
+    </ul>
+    <p><strong>Kesimpulan Integratif:</strong> Karhutla Sumatra adalah hasil interaksi kompleks antara faktor alam (El Niño, lahan gambut) dan manusia (pembukaan lahan, tata kelola lemah). Solusi memerlukan pendekatan terintegrasi: penegakan hukum, restorasi gambut, alternatif mata pencaharian, dan kerja sama regional (ASEAN).</p>
+  </div>
+
+  <h2>5.7 Perspektif Islam terhadap Prinsip Geografi</h2>
+  <p>
+    Islam sebagai agama yang rahmatan lil 'alamin sangat mendorong umatnya untuk mempelajari 
+    bumi dengan prinsip-prinsip yang komprehensif. Al-Quran dan Hadits banyak menyebutkan tentang 
+    fenomena geografi dan pentingnya memahami tanda-tanda kebesaran Allah di alam semesta. 
+    Berikut adalah beberapa dalil yang relevan dengan prinsip geografi:
+  </p>
+
+  <div class="quran-box">
+    <h4>📖 QS. Al-Baqarah [2]: 164 — Prinsip Interelasi dan Korologi</h4>
+    <div class="arabic">إِنَّ فِي خَلْقِ السَّمَاوَاتِ وَالْأَرْضِ وَاخْتِلَافِ اللَّيْلِ وَالنَّهَارِ وَالْفُلْكِ الَّتِي تَجْرِي فِي الْبَحْرِ بِمَا يَنْفَعُ النَّاسَ وَمَا أَنْزَلَ اللَّهُ مِنَ السَّمَاءِ مِنْ مَاءٍ فَأَحْيَا بِهِ الْأَرْضَ بَعْدَ مَوْتِهَا وَبَثَّ فِيهَا مِنْ كُلِّ دَابَّةٍ وَتَصْرِيفِ الرِّيَاحِ وَالسَّحَابِ الْمُسَخَّرِ بَيْنَ السَّمَاءِ وَالْأَرْضِ لَآيَاتٍ لِقَوْمٍ يَعْقِلُونَ</div>
+    <div class="translation">"Sesungguhnya dalam penciptaan langit dan bumi, silih bergantinya malam dan siang, bahtera yang berlayar di laut membawa apa yang berguna bagi manusia, dan apa yang Allah turunkan dari langit berupa air, lalu dengan air itu Dia hidupkan bumi sesudah mati (kering)-nya dan Dia sebarkan di bumi itu segala jenis hewan, dan pengisaran angin dan awan yang dikendalikan antara langit dan bumi; sungguh (terdapat) tanda-tanda (keesaan dan kebesaran Allah) bagi kaum yang memikirkan."</div>
+    <div class="source">— QS. Al-Baqarah [2]: 164</div>
+    <p style="margin-top:12px;">
+      Ayat ini secara komprehensif menjelaskan keempat prinsip geografi:
+    </p>
+    <ul>
+      <li><strong>Persebaran:</strong> "Dia sebarkan di bumi itu segala jenis hewan" — persebaran makhluk hidup.</li>
+      <li><strong>Interelasi:</strong> "Apa yang Allah turunkan dari langit berupa air, lalu dengan air itu Dia hidupkan bumi" — hubungan air dengan kehidupan.</li>
+      <li><strong>Deskripsi:</strong> "Pengisaran angin dan awan yang dikendalikan antara langit dan bumi" — deskripsi fenomena atmosfer.</li>
+      <li><strong>Korologi:</strong> Seluruh ayat menggambarkan fenomena dalam konteks bumi secara komprehensif.</li>
+    </ul>
+  </div>
+
+  <div class="quran-box">
+    <h4>📖 QS. Ar-Rum [30]: 41 — Prinsip Interelasi Manusia-Alam</h4>
+    <div class="arabic">ظَهَرَ الْفَسَادُ فِي الْبَرِّ وَالْبَحْرِ بِمَا كَسَبَتْ أَيْدِي النَّاسِ لِيُذِيقَهُمْ بَعْضَ الَّذِي عَمِلُوا لَعَلَّهُمْ يَرْجِعُونَ</div>
+    <div class="translation">"Telah tampak kerusakan di darat dan di laut disebabkan karena perbuatan tangan manusia, supaya Allah merasakan kepada mereka sebagian dari (akibat) perbuatan mereka, agar mereka kembali (ke jalan yang benar)."</div>
+    <div class="source">— QS. Ar-Rum [30]: 41</div>
+    <p style="margin-top:12px;">
+      Ayat ini menjelaskan prinsip interelasi antara manusia (antroposfer) dengan lingkungan 
+      (litosfer dan hidrosfer). Kerusakan di darat dan laut adalah akibat perbuatan manusia — 
+      ini sejalan dengan prinsip interelasi yang menyatakan bahwa fenomena saling berkaitan.
+    </p>
+  </div>
+
+  <div class="quran-box">
+    <h4>📖 QS. Al-Hujurat [49]: 13 — Prinsip Persebaran Manusia</h4>
+    <div class="arabic">يَا أَيُّهَا النَّاسُ إِنَّا خَلَقْنَاكُمْ مِنْ ذَكَرٍ وَأُنْثَىٰ وَجَعَلْنَاكُمْ شُعُوبًا وَقَبَائِلَ لِتَعَارَفُوا</div>
+    <div class="translation">"Wahai manusia! Sesungguhnya Kami telah menciptakan kamu dari seorang laki-laki dan seorang perempuan, kemudian Kami jadikan kamu berbangsa-bangsa dan bersuku-suku agar kamu saling mengenal..."</div>
+    <div class="source">— QS. Al-Hujurat [49]: 13</div>
+    <p style="margin-top:12px;">
+      Ayat ini menjelaskan prinsip persebaran dalam konteks manusia — Allah menciptakan manusia 
+      berbangsa-bangsa dan bersuku-suku yang tersebar di berbagai wilayah. Perbedaan ini bukan 
+      untuk saling memusuhi, tetapi untuk saling mengenal (ta'aruf). Ini sejalan dengan prinsip 
+      persebaran yang mempelajari distribusi fenomena (termasuk manusia) di permukaan bumi.
+    </p>
+  </div>
+
+  <div class="quran-box">
+    <h4>📖 QS. Al-Mulk [67]: 15 — Prinsip Deskripsi dan Korologi</h4>
+    <div class="arabic">هُوَ الَّذِي جَعَلَ لَكُمُ الْأَرْضَ ذَلُولًا فَامْشُوا فِي مَنَاكِبِهَا وَكُلُوا مِنْ رِزْقِهِ وَإِلَيْهِ النُّشُورُ</div>
+    <div class="translation">"Dialah yang menjadikan bumi itu mudah bagi kamu, maka berjalanlah di segala penjurunya dan makanlah sebagian dari rezeki-Nya. Dan hanya kepada-Nya-lah kamu (kembali setelah) dibangkitkan."</div>
+    <div class="source">— QS. Al-Mulk [67]: 15</div>
+    <p style="margin-top:12px;">
+      Ayat ini mendorong manusia untuk "berjalan di segala penjuru bumi" — melakukan observasi 
+      lapangan (field work) untuk mendeskripsikan dan memahami fenomena geografi. Ini sejalan 
+      dengan prinsip deskripsi dan korologi yang menekankan pentingnya pengamatan langsung 
+      terhadap wilayah.
+    </p>
+  </div>
+
+  <div class="hadith-box">
+    <h4>📜 Hadits: Memikirkan Ciptaan Allah</h4>
+    <div class="arabic">تَفَكَّرُوا فِي آلَاءِ اللَّهِ وَلَا تَتَفَكَّرُوا فِي اللَّهِ</div>
+    <div class="translation">"Pikirkanlah nikmat-nikmat Allah (ciptaan-Nya), dan janganlah kalian memikirkan Dzat Allah."</div>
+    <div class="source">— HR. Abu Nu'aim (Hadits Hasan)</div>
+    <p style="margin-top:12px;">
+      Hadits ini mendorong umat Islam untuk melakukan tadabbur (perenungan mendalam) terhadap 
+      ciptaan Allah, termasuk fenomena geografi. Mengamati, mendeskripsikan, dan menganalisis 
+      bumi adalah bentuk ibadah yang mendapat pahala dari Allah SWT.
+    </p>
+  </div>
+
+  <div class="hadith-box">
+    <h4>📜 Hadits: Menjaga Kelestarian Bumi</h4>
+    <div class="arabic">الْأَرْضُ خَضِرَةٌ حُلْوَةٌ، وَإِنَّ اللَّهَ مُسْتَخْلِفُكُمْ فِيهَا، فَيَنْظُرُ كَيْفَ تَعْمَلُونَ</div>
+    <div class="translation">"Bumi itu hijau dan indah, dan sesungguhnya Allah menjadikan kamu sebagai khalifah di atasnya, maka Dia akan melihat bagaimana kamu beramal."</div>
+    <div class="source">— HR. Muslim no. 2742</div>
+    <p style="margin-top:12px;">
+      Hadits ini menjelaskan konsep <em>khalifah</em> (pemimpin/pengelola) di bumi — manusia 
+      diberi amanah untuk mengelola bumi dengan baik. Ini sejalan dengan prinsip interelasi 
+      yang menekankan tanggung jawab manusia terhadap lingkungan.
+    </p>
+  </div>
+
+  <h2>5.8 Penerapan Prinsip Geografi dalam Kehidupan Sehari-hari</h2>
+  <p>
+    Pemahaman tentang prinsip geografi tidak hanya berguna untuk analisis akademis, tetapi juga 
+    untuk kehidupan sehari-hari. Berikut adalah contoh penerapannya:
+  </p>
+
+  <table>
+    <thead>
+      <tr>
+        <th>Situasi Sehari-hari</th>
+        <th>Prinsip yang Digunakan</th>
+        <th>Penerapan</th>
+        <th>Manfaat</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Memilih lokasi rumah</td>
+        <td>Persebaran, Korologi</td>
+        <td>Menganalisis persebaran fasilitas umum, konteks wilayah</td>
+        <td>Rumah strategis, nyaman</td>
+      </tr>
+      <tr>
+        <td>Mengatasi banjir di lingkungan</td>
+        <td>Interelasi, Korologi</td>
+        <td>Menganalisis hubungan antara sampah, drainase, dan banjir</td>
+        <td>Solusi banjir yang komprehensif</td>
+      </tr>
+      <tr>
+        <td>Memilih tempat wisata</td>
+        <td>Deskripsi, Korologi</td>
+        <td>Mendeskripsikan karakteristik destinasi, konteks wilayah</td>
+        <td>Wisata sesuai preferensi</td>
+      </tr>
+      <tr>
+        <td>Memilih tempat usaha</td>
+        <td>Persebaran, Interelasi</td>
+        <td>Menganalisis persebaran pasar, hubungan dengan konsumen</td>
+        <td>Usaha strategis, untung</td>
+      </tr>
+      <tr>
+        <td>Mengelola sampah di rumah</td>
+        <td>Interelasi</td>
+        <td>Memahami hubungan antara sampah, lingkungan, dan kesehatan</td>
+        <td>Lingkungan bersih, sehat</td>
+      </tr>
+      <tr>
+        <td>Memilih jurusan kuliah</td>
+        <td>Persebaran, Deskripsi</td>
+        <td>Menganalisis persebaran kampus, mendeskripsikan program studi</td>
+        <td>Kampus sesuai kebutuhan</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <div class="tips-box">
+    <h4>💡 Tips Menguasai Keempat Prinsip Geografi</h4>
+    <ul>
+      <li><strong>Gunakan Mnemonik:</strong> "PIDK" (Persebaran, Interelasi, Deskripsi, Korologi) atau "Korologi = Komprehensif".</li>
+      <li><strong>Praktik Langsung:</strong> Setiap kali melihat fenomena di sekitarmu, identifikasi prinsip apa yang relevan.</li>
+      <li><strong>Buat Peta Konsep:</strong> Gambar peta konsep yang menghubungkan keempat prinsip dengan contoh konkret.</li>
+      <li><strong>Gunakan Studi Kasus:</strong> Analisis fenomena nyata (banjir, gempa, urbanisasi) menggunakan keempat prinsip.</li>
+      <li><strong>Diskusikan dengan Teman:</strong> Buat kuis saling tanya untuk menguji pemahaman.</li>
+      <li><strong>Hubungkan dengan Kehidupan:</strong> Setiap prinsip dapat diterapkan dalam kehidupan sehari-hari.</li>
+    </ul>
+  </div>
+
+  <div class="warning-box">
+    <h4>⚠️ Kesalahpahaman Umum tentang Prinsip Geografi</h4>
+    <ul>
+      <li>❌ <strong>Salah:</strong> Prinsip persebaran hanya tentang peta.</li>
+      <li>✅ <strong>Benar:</strong> Prinsip persebaran adalah tentang distribusi fenomena di permukaan bumi — peta hanyalah salah satu alat untuk mendeskripsikannya.</li>
+      <li>❌ <strong>Salah:</strong> Prinsip interelasi hanya tentang sebab-akibat sederhana.</li>
+      <li>✅ <strong>Benar:</strong> Prinsip interelasi mencakup rantai sebab-akibat yang kompleks dan saling berkaitan.</li>
+      <li>❌ <strong>Salah:</strong> Prinsip deskripsi hanya berupa teks.</li>
+      <li>✅ <strong>Benar:</strong> Prinsip deskripsi mencakup teks, peta, tabel, grafik, citra satelit, dan media visual lainnya.</li>
+      <li>❌ <strong>Salah:</strong> Prinsip korologi sama dengan prinsip persebaran.</li>
+      <li>✅ <strong>Benar:</strong> Prinsip korologi adalah gabungan dari persebaran, interelasi, dan deskripsi dalam konteks wilayah — lebih komprehensif.</li>
+      <li>❌ <strong>Salah:</strong> Hanya satu prinsip yang benar untuk menganalisis fenomena.</li>
+      <li>✅ <strong>Benar:</strong> Keempat prinsip saling melengkapi — analisis yang baik mengintegrasikan semuanya.</li>
+    </ul>
+  </div>
+
+  <h2>Kesimpulan</h2>
+  <p>
+    Prinsip geografi adalah fondasi paling fundamental dalam analisis geografis. Berdasarkan 
+    hasil Seminar dan Lokakarya IGI di Semarang tahun 1988, terdapat 4 prinsip dasar geografi: 
+    (1) Prinsip Persebaran, (2) Prinsip Interelasi, (3) Prinsip Deskripsi, dan (4) Prinsip Korologi.
+  </p>
+  <p>
+    <strong>Prinsip Persebaran</strong> menyatakan bahwa fenomena geografi tersebar secara tidak 
+    merata di permukaan bumi. Prinsip ini menjadi dasar untuk mempelajari di mana fenomena terjadi 
+    dan mengapa tersebar demikian.
+  </p>
+  <p>
+    <strong>Prinsip Interelasi</strong> menyatakan bahwa terdapat hubungan timbal balik antara 
+    fenomena satu dengan fenomena lain. Prinsip ini menjadi dasar untuk memahami mengapa suatu 
+    fenomena terjadi dan bagaimana fenomena tersebut memengaruhi fenomena lain.
+  </p>
+  <p>
+    <strong>Prinsip Deskripsi</strong> menyatakan bahwa fenomena geografi perlu dideskripsikan 
+    secara detail untuk memahami karakteristiknya. Prinsip ini menjadi dasar untuk mendokumentasikan 
+    dan mengkomunikasikan temuan geografis.
+  </p>
+  <p>
+    <strong>Prinsip Korologi</strong> adalah prinsip yang paling komprehensif, yaitu mengkaji 
+    fenomena geografi dengan memperhatikan persebaran, interelasi, dan deskripsi secara bersamaan 
+    dalam konteks wilayahnya. Prinsip ini mengintegrasikan ketiga prinsip sebelumnya untuk 
+    memahami fenomena secara utuh.
+  </p>
+  <p>
+    Islam sebagai agama yang rahmatan lil 'alamin sangat mendorong umatnya untuk mempelajari 
+    bumi dengan prinsip-prinsip yang komprehensif. Al-Quran dan Hadits banyak menyebutkan fenomena 
+    geografi dan pentingnya memahami tanda-tanda kebesaran Allah di alam semesta.
+  </p>
+  <p>
+    Pemahaman tentang prinsip geografi tidak hanya berguna untuk analisis akademis, tetapi juga 
+    untuk kehidupan sehari-hari. Dengan menguasai keempat prinsip ini, siswa dapat menganalisis 
+    fenomena geografi secara sistematis dan komprehensif.
+  </p>
+  <p>
+    <strong>Persiapan UTS:</strong> Pertemuan berikutnya adalah Ujian Tengah Semester (UTS) yang 
+    akan mencakup seluruh materi Bab 1 (Pertemuan 1-5). Pastikan kamu telah memahami: (1) Sejarah 
+    perkembangan geografi, (2) Objek dan aspek geografi, (3) Ruang lingkup geografi, (4) Pendekatan 
+    dan konsep geografi, dan (5) Prinsip geografi. Selamat belajar dan semoga sukses!
+  </p>
+
+  <div class="references">
+    <h3>📚 Daftar Pustaka</h3>
+    <ol>
+      <li>Bintarto, R. (1977). <em>Metode Analisa Geografi</em>. Jakarta: LP3ES.</li>
+      <li>Briggs, D., Smithson, P., Addison, K., & Atkinson, K. (2016). <em>Fundamentals of the Physical Environment</em> (4th ed.). London: Routledge.</li>
+      <li>Gage, N. L., & Berliner, D. C. (1998). <em>Educational Psychology</em> (6th ed.). Boston: Houghton Mifflin.</li>
+      <li>Haggett, P. (2001). <em>Geography: A Global Synthesis</em>. Harlow: Prentice Hall.</li>
+      <li>Hartshorne, R. (1939). <em>The Nature of Geography: A Critical Survey of Current Thought in the Light of the Past</em>. Lancaster: Association of American Geographers.</li>
+      <li>Johnston, R. J., Gregory, D., Pratt, G., & Watts, M. (2000). <em>The Dictionary of Human Geography</em> (4th ed.). Oxford: Blackwell.</li>
+      <li>Nursid Sumaatmadja. (2007). <em>Studi Geografi: Suatu Pendekatan dan Analisa Keruangan</em>. Bandung: Alumni.</li>
+      <li>Schaefer, F. K. (1953). Exceptionalism in Geography: A Methodological Examination. <em>Annals of the Association of American Geographers</em>, 43(3), 226-249.</li>
+      <li>Strahler, A. N., & Strahler, A. H. (2006). <em>Introducing Physical Geography</em> (4th ed.). Hoboken: Wiley.</li>
+      <li>Tobler, W. R. (1970). A computer movie simulating urban growth in the Detroit region. <em>Economic Geography</em>, 46, 234-240.</li>
+      <li>Yunus, H. S. (1997). <em>Pengantar Geografi</em>. Yogyakarta: Pustaka Pelajar.</li>
+      <li>Kementerian Agama RI. (2019). <em>Al-Quran dan Terjemahnya</em>. Jakarta: Kemenag RI.</li>
+      <li>Imam Muslim. (875). <em>Sahih Muslim</em>. Beirut: Dar Ihya al-Turath.</li>
+      <li>Hasil Seminar dan Lokakarya Ahli Geografi. (1988). <em>Prinsip Dasar Geografi</em>. Semarang: IGI.</li>
+    </ol>
+  </div>
+
+  <div class="nav-bottom">
+    <a href="4.html">← Pertemuan 4: Pendekatan dan Konsep Geografi</a>
+    <a href="#top">↑ Ke Atas</a>
+    <a href="6.html">UTS (Ujian Tengah Semester) →</a>
+  </div>
+
+</main>
+
+<!-- QUIZ SECTION -->
+<section class="quiz-section" id="quiz">
+  <div class="quiz-header">
+    <h2>📋 Uji Formatif 5: Prinsip Geografi</h2>
+    <p>📝 Bagian A: Pilihan Ganda (10 soal, skor 10/soal) | ✍️ Bagian B: Essay (5 soal, skor 20/soal)</p>
+    <p style="margin-top:8px;">📚 Materi: 4 prinsip geografi, sejarah, tokoh, integrasi analisis</p>
+  </div>
+
+  <form class="quiz-form" id="quizForm" action="https://formsubmit.co/fitriwulandari.4985@guru.smp.belajar.id" method="POST">
+    
+    <!-- Hidden fields untuk FormSubmit.co -->
+    <input type="hidden" name="_subject" value="📋 Uji Formatif 5 - Prinsip Geografi (Geografi Kelas X)">
+    <input type="hidden" name="_captcha" value="false">
+    <input type="hidden" name="_template" value="table">
+    <input type="hidden" name="_next" value="">
+    <input type="hidden" name="Mata Pelajaran" value="Geografi Kelas X">
+    <input type="hidden" name="Bab" value="Bab 1 - Pertemuan 5: Prinsip Geografi">
+    <input type="hidden" name="Tanggal Pengerjaan" id="tanggalOtomatis">
+
+    <div class="alert alert-error" id="alertError">⚠️ Mohon lengkapi semua data dan jawaban terlebih dahulu!</div>
+    <div class="alert alert-success" id="alertSuccess">✅ Jawaban berhasil dikirim! Terima kasih telah mengerjakan uji formatif.</div>
+
+    <h3>📋 Data Peserta Ujian</h3>
+    <div class="form-row">
+      <div class="form-group">
+        <label>Nama Lengkap <span class="req">*</span></label>
+        <input type="text" name="Nama Lengkap" id="nama" required>
+      </div>
+      <div class="form-group">
+        <label>NIS (Nomor Induk Siswa) <span class="req">*</span></label>
+        <input type="text" name="NIS" id="nis" required>
+      </div>
+    </div>
+    <div class="form-row">
+      <div class="form-group">
+        <label>Kelas <span class="req">*</span></label>
+        <select name="Kelas" id="kelas" required>
+          <option value="">-- Pilih Kelas --</option>
+          <option value="X-1">X-1</option>
+          <option value="X-2">X-2</option>
+          <option value="X-3">X-3</option>
+          <option value="X-4">X-4</option>
+          <option value="X-5">X-5</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <label>Tanggal Ujian <span class="req">*</span></label>
+        <input type="date" name="Tanggal Ujian" id="tanggal" required>
+      </div>
+    </div>
+    <div class="form-row">
+      <div class="form-group">
+        <label>Nama Sekolah <span class="req">*</span></label>
+        <input type="text" name="Sekolah" id="sekolah" value="SMA IT ABI CENTER" required>
+      </div>
+      <div class="form-group">
+        <label>Email (opsional)</label>
+        <input type="email" name="Email Siswa" id="email" placeholder="email@contoh.com">
+      </div>
+    </div>
+
+    <h3>📋 Bagian A – Pilihan Ganda (10 soal × 10 poin = 100 poin)</h3>
+    <p style="color:#e76f51; font-weight:600;">⚠️ Mohon lengkapi semua 10 soal pilihan ganda!</p>
+
+    <div class="question">
+      <p>1. Prinsip geografi yang menyatakan bahwa fenomena geografi tersebar secara tidak merata di permukaan bumi disebut prinsip...</p>
+      <label><input type="radio" name="PG1" value="a"> a. Interelasi</label>
+      <label><input type="radio" name="PG1" value="b"> b. Deskripsi</label>
+      <label><input type="radio" name="PG1" value="c"> c. Persebaran</label>
+      <label><input type="radio" name="PG1" value="d"> d. Korologi</label>
+    </div>
+
+    <div class="question">
+      <p>2. Prinsip geografi yang paling komprehensif karena mengintegrasikan persebaran, interelasi, dan deskripsi dalam konteks wilayah disebut prinsip...</p>
+      <label><input type="radio" name="PG2" value="a"> a. Persebaran</label>
+      <label><input type="radio" name="PG2" value="b"> b. Interelasi</label>
+      <label><input type="radio" name="PG2" value="c"> c. Deskripsi</label>
+      <label><input type="radio" name="PG2" value="d"> d. Korologi</label>
+    </div>
+
+    <div class="question">
+      <p>3. Tokoh yang mengembangkan konsep "kesatuan alam" (unity of nature) yang menjadi dasar prinsip interelasi adalah...</p>
+      <label><input type="radio" name="PG3" value="a"> a. Carl Ritter</label>
+      <label><input type="radio" name="PG3" value="b"> b. Alexander von Humboldt</label>
+      <label><input type="radio" name="PG3" value="c"> c. Paul Hartshorne</label>
+      <label><input type="radio" name="PG3" value="d"> d. Fred K. Schaefer</label>
+    </div>
+
+    <div class="question">
+      <p>4. "Hukum Tobler" dalam prinsip persebaran menyatakan bahwa...</p>
+      <label><input type="radio" name="PG4" value="a"> a. Semua fenomena tersebar merata di bumi</label>
+      <label><input type="radio" name="PG4" value="b"> b. Sesuatu yang berdekatan lebih berkaitan daripada sesuatu yang jauh</label>
+      <label><input type="radio" name="PG4" value="c"> c. Fenomena geografi tidak saling berkaitan</label>
+      <label><input type="radio" name="PG4" value="d"> d. Persebaran fenomena selalu acak</label>
+    </div>
+
+    <div class="question">
+      <p>5. Rantai interelasi "Deforestasi → Erosi → Banjir" merupakan contoh interelasi jenis...</p>
+      <label><input type="radio" name="PG5" value="a"> a. Alam-Alam</label>
+      <label><input type="radio" name="PG5" value="b"> b. Manusia-Manusia</label>
+      <label><input type="radio" name="PG5" value="c"> c. Manusia-Alam</label>
+      <label><input type="radio" name="PG5" value="d"> d. Teknologi-Alam</label>
+    </div>
+
+    <div class="question">
+      <p>6. Bentuk deskripsi geografis yang menggunakan simbol, warna, dan legenda disebut...</p>
+      <label><input type="radio" name="PG6" value="a"> a. Deskripsi tekstual</label>
+      <label><input type="radio" name="PG6" value="b"> b. Deskripsi kuantitatif</label>
+      <label><input type="radio" name="PG6" value="c"> c. Deskripsi visual (peta)</label>
+      <label><input type="radio" name="PG6" value="d"> d. Deskripsi audiovisual</label>
+    </div>
+
+    <div class="question">
+      <p>7. Ayat Al-Quran yang secara komprehensif menjelaskan keempat prinsip geografi (persebaran, interelasi, deskripsi, korologi) terdapat dalam...</p>
+      <label><input type="radio" name="PG7" value="a"> a. QS. Al-Hujurat: 13</label>
+      <label><input type="radio" name="PG7" value="b"> b. QS. Ar-Rum: 41</label>
+      <label><input type="radio" name="PG7" value="c"> c. QS. Al-Baqarah: 164</label>
+      <label><input type="radio" name="PG7" value="d"> d. QS. Al-Mulk: 15</label>
+    </div>
+
+    <div class="question">
+      <p>8. Seminar dan Lokakarya yang merumuskan 4 prinsip dasar geografi di Indonesia dilaksanakan di...</p>
+      <label><input type="radio" name="PG8" value="a"> a. Jakarta, 1985</label>
+      <label><input type="radio" name="PG8" value="b"> b. Semarang, 1988</label>
+      <label><input type="radio" name="PG8" value="c"> c. Yogyakarta, 1990</label>
+      <label><input type="radio" name="PG8" value="d"> d. Bandung, 1992</label>
+    </div>
+
+    <div class="question">
+      <p>9. Perbedaan antara deskripsi dan interpretasi dalam geografi adalah...</p>
+      <label><input type="radio" name="PG9" value="a"> a. Deskripsi menjelaskan "mengapa", interpretasi menjelaskan "apa"</label>
+      <label><input type="radio" name="PG9" value="b"> b. Deskripsi menjelaskan "apa" (fakta), interpretasi menjelaskan "mengapa" (analisis)</label>
+      <label><input type="radio" name="PG9" value="c"> c. Tidak ada perbedaan</label>
+      <label><input type="radio" name="PG9" value="d"> d. Deskripsi hanya untuk peta, interpretasi hanya untuk teks</label>
+    </div>
+
+    <div class="question">
+      <p>10. Dalam mnemonik "PIDK" untuk menghafal 4 prinsip geografi, "I" singkatan dari...</p>
+      <label><input type="radio" name="PG10" value="a"> a. Integrasi</label>
+      <label><input type="radio" name="PG10" value="b"> b. Interaksi</label>
+      <label><input type="radio" name="PG10" value="c"> c. Interelasi</label>
+      <label><input type="radio" name="PG10" value="d"> d. Interpretasi</label>
+    </div>
+
+    <h3>✍️ Bagian B – Essay (5 soal × 20 poin = 100 poin)</h3>
+    <p style="color:#e76f51; font-weight:600;">⚠️ Mohon isi semua 5 soal essay dengan jawaban yang lengkap!</p>
+
+    <div class="question">
+      <p>1. Jelaskan sejarah perkembangan prinsip geografi dari era klasik hingga modern! Sebutkan tokoh-tokoh kunci dan kontribusi mereka!</p>
+      <textarea name="Essay 1" id="essay1" required placeholder="Tuliskan jawaban Anda di sini..."></textarea>
+    </div>
+
+    <div class="question">
+      <p>2. Jelaskan keempat prinsip dasar geografi (persebaran, interelasi, deskripsi, korologi)! Berikan contoh konkret dari masing-masing prinsip dalam fenomena di Indonesia!</p>
+      <textarea name="Essay 2" id="essay2" required placeholder="Tuliskan jawaban Anda di sini..."></textarea>
+    </div>
+
+    <div class="question">
+      <p>3. Analisis fenomena banjir Jakarta menggunakan keempat prinsip geografi! Jelaskan bagaimana keempat prinsip ini saling melengkapi dalam analisis!</p>
+      <textarea name="Essay 3" id="essay3" required placeholder="Tuliskan jawaban Anda di sini..."></textarea>
+    </div>
+
+    <div class="question">
+      <p>4. Bandingkan prinsip interelasi dan prinsip korologi! Mengapa prinsip korologi dianggap sebagai prinsip yang paling komprehensif?</p>
+      <textarea name="Essay 4" id="essay4" required placeholder="Tuliskan jawaban Anda di sini..."></textarea>
+    </div>
+
+    <div class="question">
+      <p>5. Hubungkan minimal 2 dalil Al-Quran atau Hadits yang relevan dengan prinsip geografi! Jelaskan bagaimana dalil tersebut mendorong umat Islam untuk mempelajari bumi secara komprehensif!</p>
+      <textarea name="Essay 5" id="essay5" required placeholder="Tuliskan jawaban Anda di sini..."></textarea>
+    </div>
+
+    <div class="result-box" id="resultBox">
+      <h3>📊 Hasil Uji Formatif</h3>
+      <div class="result-score" id="totalScore">0</div>
+      <div class="result-detail" id="resultDetail">Bagian A (PG): 0/100 | Bagian B (Essay): 0/100 (dinilai manual)</div>
+      <p style="margin-top:15px; color:#555;">Nilai essay akan dinilai secara manual oleh guru. Total maksimal: 200 poin.</p>
+    </div>
+
+    <div class="btn-group">
+      <button type="submit" class="btn btn-primary">✉️ KIRIM JAWABAN & LIHAT HASIL</button>
+      <button type="button" class="btn btn-warning" onclick="unduhPDF()">📥 UNDUH PDF LENGKAP</button>
+      <button type="button" class="btn btn-info" onclick="unduhSkor()">📊 UNDUH SKOR SAJA</button>
+      <button type="button" class="btn btn-success" onclick="kirimEmailGuru()">✉️ KIRIM EMAIL GURU</button>
+      <button type="button" class="btn btn-danger" onclick="mulaiUlang()">🔄 MULAI ULANG</button>
+    </div>
+
+  </form>
+</section>
+
+<footer>
+  <p>© 2026 Fitri Wulandari — SMA IT ABI CENTER | Geografi Kelas X</p>
+  <p>📧 <a href="mailto:fitriwulandari.4985@guru.smp.belajar.id">fitriwulandari.4985@guru.smp.belajar.id</a></p>
+  <p style="margin-top:10px; font-style:italic; opacity:0.9;">"Sesungguhnya dalam penciptaan langit dan bumi... sungguh (terdapat) tanda-tanda (kebesaran Allah) bagi kaum yang memikirkan." — QS. Al-Baqarah: 164</p>
+</footer>
+
+<script>
+  // Set tanggal otomatis
+  document.getElementById('tanggalOtomatis').value = new Date().toLocaleDateString('id-ID', {
+    weekday: 'long', year: 'numeric', month: 'long', day: 'numeric'
+  });
+  document.getElementById('tanggal').valueAsDate = new Date();
+
+  // Kunci Jawaban PG
+  const kunciJawaban = {
+    PG1: 'c',   // Persebaran
+    PG2: 'd',   // Korologi
+    PG3: 'b',   // Alexander von Humboldt
+    PG4: 'b',   // Sesuatu yang berdekatan lebih berkaitan
+    PG5: 'c',   // Manusia-Alam
+    PG6: 'c',   // Deskripsi visual (peta)
+    PG7: 'c',   // QS. Al-Baqarah: 164
+    PG8: 'b',   // Semarang, 1988
+    PG9: 'b',   // Deskripsi "apa", interpretasi "mengapa"
+    PG10: 'c'   // Interelasi
+  };
+
+  // Hitung skor PG
+  function hitungSkorPG() {
+    let skor = 0;
+    let terjawab = 0;
+    for (let i = 1; i <= 10; i++) {
+      const jawaban = document.querySelector(`input[name="PG${i}"]:checked`);
+      if (jawaban) {
+        terjawab++;
+        if (jawaban.value === kunciJawaban[`PG${i}`]) {
+          skor += 10;
+        }
+      }
+    }
+    return { skor, terjawab };
+  }
+
+  // Validasi form sebelum submit
+  document.getElementById('quizForm').addEventListener('submit', function(e) {
+    e.preventDefault();
+    
+    const alertError = document.getElementById('alertError');
+    const alertSuccess = document.getElementById('alertSuccess');
+    
+    // Validasi data peserta
+    const nama = document.getElementById('nama').value.trim();
+    const nis = document.getElementById('nis').value.trim();
+    const kelas = document.getElementById('kelas').value;
+    const tanggal = document.getElementById('tanggal').value;
+    
+    if (!nama || !nis || !kelas || !tanggal) {
+      alertError.style.display = 'block';
+      alertError.textContent = '⚠️ Mohon lengkapi data peserta (Nama, NIS, Kelas, Tanggal)!';
+      window.scrollTo({ top: document.getElementById('quiz').offsetTop, behavior: 'smooth' });
+      return;
+    }
+    
+    // Validasi PG
+    const { skor: skorPG, terjawab } = hitungSkorPG();
+    if (terjawab < 10) {
+      alertError.style.display = 'block';
+      alertError.textContent = `⚠️ Anda baru menjawab ${terjawab} dari 10 soal pilihan ganda. Mohon lengkapi semua soal!`;
+      window.scrollTo({ top: document.getElementById('quiz').offsetTop, behavior: 'smooth' });
+      return;
+    }
+    
+    // Validasi Essay
+    let essayTerjawab = 0;
+    for (let i = 1; i <= 5; i++) {
+      const essay = document.getElementById(`essay${i}`).value.trim();
+      if (essay.length > 20) essayTerjawab++;
+    }
+    if (essayTerjawab < 5) {
+      alertError.style.display = 'block';
+      alertError.textContent = `⚠️ Mohon isi semua 5 soal essay dengan jawaban yang lengkap (minimal 20 karakter)!`;
+      window.scrollTo({ top: document.getElementById('quiz').offsetTop, behavior: 'smooth' });
+      return;
+    }
+    
+    // Tampilkan hasil
+    alertError.style.display = 'none';
+    alertSuccess.style.display = 'block';
+    
+    const resultBox = document.getElementById('resultBox');
+    const totalScore = document.getElementById('totalScore');
+    const resultDetail = document.getElementById('resultDetail');
+    
+    resultBox.style.display = 'block';
+    totalScore.textContent = skorPG + '/100';
+    resultDetail.textContent = `Bagian A (PG): ${skorPG}/100 | Bagian B (Essay): dinilai manual (maks 100) | Total Maksimal: 200`;
+    
+    // Tambahkan skor ke form untuk dikirim via email
+    const inputSkor = document.createElement('input');
+    inputSkor.type = 'hidden';
+    inputSkor.name = 'Skor Pilihan Ganda';
+    inputSkor.value = skorPG + '/100';
+    this.appendChild(inputSkor);
+    
+    const inputTotal = document.createElement('input');
+    inputTotal.type = 'hidden';
+    inputTotal.name = 'Total Skor (PG + Essay Manual)';
+    inputTotal.value = skorPG + '/100 + Essay (dinilai guru)';
+    this.appendChild(inputTotal);
+    
+    // Submit form ke FormSubmit.co
+    const formData = new FormData(this);
+    fetch('https://formsubmit.co/ajax/fitriwulandari.4985@guru.smp.belajar.id', {
+      method: 'POST',
+      body: formData
+    })
+    .then(response => response.json())
+    .then(data => {
+      console.log('Sukses:', data);
+      alertSuccess.textContent = '✅ Jawaban berhasil dikirim ke email guru! Terima kasih telah mengerjakan uji formatif.';
+    })
+    .catch(error => {
+      console.error('Error:', error);
+      alertSuccess.textContent = '⚠️ Jawaban tersimpan lokal. Silakan coba kirim ulang atau screenshot hasil.';
+    });
+    
+    window.scrollTo({ top: resultBox.offsetTop, behavior: 'smooth' });
+  });
+
+  // Unduh PDF (simulasi - membuka print dialog)
+  function unduhPDF() {
+    window.print();
+  }
+
+  // Unduh Skor saja
+  function unduhSkor() {
+    const { skor } = hitungSkorPG();
+    const nama = document.getElementById('nama').value || 'Belum diisi';
+    const nis = document.getElementById('nis').value || 'Belum diisi';
+    const kelas = document.getElementById('kelas').value || 'Belum diisi';
+    
+    const content = `
+HASIL UJI FORMATIF 5
+PRINSIP GEOGRAFI
+==========================
+Nama: ${nama}
+NIS: ${nis}
+Kelas: ${kelas}
+Tanggal: ${document.getElementById('tanggal').value}
+
+SKOR PILIHAN GANDA: ${skor}/100
+SKOR ESSAY: dinilai manual (maks 100)
+TOTAL MAKSIMAL: 200
+
+Detail Jawaban PG:
+${Array.from({length: 10}, (_, i) => {
+  const jwbn = document.querySelector(`input[name="PG${i+1}"]:checked`);
+  return `PG${i+1}: ${jwbn ? jwbn.value.toUpperCase() : 'Belum dijawab'} (Kunci: ${kunciJawaban[`PG${i+1}`].toUpperCase()})`;
+}).join('\n')}
+    `.trim();
+    
+    const blob = new Blob([content], { type: 'text/plain' });
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement('a');
+    a.href = url;
+    a.download = `Skor_UjiFormatif5_${nama.replace(/\s+/g, '_')}.txt`;
+    a.click();
+    URL.revokeObjectURL(url);
+  }
+
+  // Kirim Email Guru (mailto)
+  function kirimEmailGuru() {
+    const nama = document.getElementById('nama').value || 'Belum diisi';
+    const nis = document.getElementById('nis').value || 'Belum diisi';
+    const kelas = document.getElementById('kelas').value || 'Belum diisi';
+    const { skor } = hitungSkorPG();
+    
+    const subject = encodeURIComponent(`Uji Formatif 5 - ${nama} - Kelas ${kelas}`);
+    const body = encodeURIComponent(
+      `Yth. Ibu Fitri Wulandari,\n\n` +
+      `Berikut hasil Uji Formatif 5 saya:\n\n` +
+      `Nama: ${nama}\n` +
+      `NIS: ${nis}\n` +
+      `Kelas: ${kelas}\n` +
+      `Tanggal: ${document.getElementById('tanggal').value}\n` +
+      `Skor PG: ${skor}/100\n\n` +
+      `Mohon penilaian untuk bagian essay.\n\n` +
+      `Terima kasih.`
+    );
+    
+    window.location.href = `mailto:fitriwulandari.4985@guru.smp.belajar.id?subject=${subject}&body=${body}`;
+  }
+
+  // Mulai Ulang
+  function mulaiUlang() {
+    if (confirm('Apakah Anda yakin ingin mengulang uji formatif? Semua jawaban akan dihapus.')) {
+      document.getElementById('quizForm').reset();
+      document.getElementById('resultBox').style.display = 'none';
+      document.getElementById('alertError').style.display = 'none';
+      document.getElementById('alertSuccess').style.display = 'none';
+      document.getElementById('sekolah').value = 'SMA IT ABI CENTER';
+      document.getElementById('tanggal').valueAsDate = new Date();
+      window.scrollTo({ top: document.getElementById('quiz').offsetTop, behavior: 'smooth' });
+    }
+  }
+</script>
+
+</body>
+</html>
